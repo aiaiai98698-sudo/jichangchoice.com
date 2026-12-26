@@ -1,0 +1,2943 @@
+{
+  "generatedAt": "2026-12-26",
+  "totalPages": 130,
+  "mainContentLinkCount": 3788,
+  "brokenLinkCount": 0,
+  "orphanPageCount": 0,
+  "orphans": [],
+  "brokenLinks": [],
+  "inDegree": {
+    "/404.html": 0,
+    "/about/": 130,
+    "/ai-network/": 152,
+    "/ai/audio/": 9,
+    "/ai/chat/": 9,
+    "/ai/coding/": 10,
+    "/ai/images/": 9,
+    "/ai/": 152,
+    "/ai/office/": 9,
+    "/ai/short-drama/": 12,
+    "/ai/video/": 9,
+    "/backup/": 137,
+    "/beginners/": 136,
+    "/brands/breezenet/": 83,
+    "/brands/civetnet/": 9,
+    "/brands/dalaoyun/": 20,
+    "/brands/edgenova/": 5,
+    "/brands/ermaoyun/": 23,
+    "/brands/firefly/": 11,
+    "/brands/flashleap/": 11,
+    "/brands/flycat/": 92,
+    "/brands/globalcloud/": 19,
+    "/brands/guangnianti/": 15,
+    "/brands/guangsuyun/": 172,
+    "/brands/huanqiuti/": 6,
+    "/brands/": 169,
+    "/brands/invisible/": 36,
+    "/brands/jilianyun/": 27,
+    "/brands/kexinyun/": 20,
+    "/brands/kuaili/": 21,
+    "/brands/lingdongcloud/": 4,
+    "/brands/liulianyun/": 6,
+    "/brands/roxi/": 12,
+    "/brands/shandianshu/": 6,
+    "/brands/shenxing/": 6,
+    "/brands/sogoyun/": 17,
+    "/brands/speedworld/": 21,
+    "/brands/tiziyun/": 6,
+    "/brands/twilight/": 97,
+    "/brands/u1s1/": 35,
+    "/brands/wavenet/": 4,
+    "/brands/weitu/": 52,
+    "/brands/worryfree/": 24,
+    "/brands/xiaoming-cloud/": 30,
+    "/brands/xingdaomeng/": 69,
+    "/brands/yifanyun/": 19,
+    "/brands/yunjiexian/": 6,
+    "/brands/yuzoucloud/": 6,
+    "/budget/": 141,
+    "/clash/": 149,
+    "/clients/android/": 7,
+    "/clients/clash-meta-for-android/": 8,
+    "/clients/clash-mi/": 16,
+    "/clients/clash-nyanpasu/": 12,
+    "/clients/clash-party/": 12,
+    "/clients/clash-verge-rev/": 13,
+    "/clients/flclash/": 16,
+    "/clients/hiddify/": 14,
+    "/clients/homeproxy/": 6,
+    "/clients/": 178,
+    "/clients/ios/": 7,
+    "/clients/karing/": 14,
+    "/clients/linux/": 8,
+    "/clients/macos/": 9,
+    "/clients/nekobox-android/": 6,
+    "/clients/nikki/": 8,
+    "/clients/oneclick/": 6,
+    "/clients/openclash/": 8,
+    "/clients/openwrt/": 10,
+    "/clients/passwall2/": 6,
+    "/clients/potatso/": 7,
+    "/clients/quantumult-x/": 7,
+    "/clients/shadowrocket/": 8,
+    "/clients/sing-box-android/": 6,
+    "/clients/sing-box-desktop/": 8,
+    "/clients/sing-box-ios/": 6,
+    "/clients/sing-box-macos/": 6,
+    "/clients/stash/": 8,
+    "/clients/streisand/": 6,
+    "/clients/surge-ios/": 7,
+    "/clients/surge-mac/": 6,
+    "/clients/v2raya/": 10,
+    "/clients/v2rayn/": 11,
+    "/clients/v2rayng/": 6,
+    "/clients/windows/": 8,
+    "/compare/flycat-vs-breezenet/": 8,
+    "/compare/guangsuyun-vs-twilight/": 7,
+    "/compare/guangsuyun-vs-xingdaomeng/": 7,
+    "/compare/": 328,
+    "/compare/jilianyun-vs-guangnianti/": 10,
+    "/contact/": 131,
+    "/deals/": 133,
+    "/disclosure/": 136,
+    "/evidence/": 178,
+    "/guide/choosing-an-airport/": 160,
+    "/high-data/": 140,
+    "/": 388,
+    "/methodology/": 284,
+    "/monthly/": 143,
+    "/multi-device/": 140,
+    "/network/": 134,
+    "/plans/": 138,
+    "/pricing/": 139,
+    "/privacy/": 133,
+    "/research/": 133,
+    "/research/monthly-vs-annual/": 41,
+    "/resources/": 133,
+    "/reviews/": 131,
+    "/risks/": 153,
+    "/routes/": 141,
+    "/search/": 260,
+    "/selector/": 377,
+    "/sitemap/": 130,
+    "/software/": 132,
+    "/streaming/": 135,
+    "/subscriptions/": 172,
+    "/tools/break-even/": 211,
+    "/tools/budget/": 23,
+    "/tools/compatibility/": 325,
+    "/tools/devices/": 5,
+    "/tools/diagnostics/": 52,
+    "/tools/": 289,
+    "/tools/multiplier/": 18,
+    "/tools/one-time-lifespan/": 27,
+    "/tools/price-history/": 14,
+    "/tools/risk-check/": 55,
+    "/tools/traffic/": 277,
+    "/troubleshooting/": 133,
+    "/usage-based/": 147,
+    "/vpn/": 130
+  },
+  "sampleEdges": [
+    {
+      "sourceURL": "/404.html",
+      "targetURL": "/",
+      "anchorText": "机场选择 jichangchoice.com",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/404.html",
+      "targetURL": "/selector/",
+      "anchorText": "条件筛选",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/404.html",
+      "targetURL": "/",
+      "anchorText": "机场怎么选",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/404.html",
+      "targetURL": "/search/",
+      "anchorText": "前往独立搜索页 →",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/404.html",
+      "targetURL": "/",
+      "anchorText": "返回机场选择首页",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/404.html",
+      "targetURL": "/selector/",
+      "anchorText": "打开条件筛选器",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/404.html",
+      "targetURL": "/search/",
+      "anchorText": "全站搜索",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/404.html",
+      "targetURL": "/sitemap/",
+      "anchorText": "查看网站地图",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/404.html",
+      "targetURL": "/selector/",
+      "anchorText": "条件筛选",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/404.html",
+      "targetURL": "/search/",
+      "anchorText": "全站搜索",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/404.html",
+      "targetURL": "/sitemap/",
+      "anchorText": "网站地图",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/about/",
+      "targetURL": "/",
+      "anchorText": "机场选择 jichangchoice.com",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/about/",
+      "targetURL": "/",
+      "anchorText": "机场怎么选",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/about/",
+      "targetURL": "/",
+      "anchorText": "首页",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/about/",
+      "targetURL": "/contact/",
+      "anchorText": "联系方式",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/about/",
+      "targetURL": "/contact/",
+      "anchorText": "联系方式",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/",
+      "anchorText": "机场选择 jichangchoice.com",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/selector/",
+      "anchorText": "条件筛选",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/tools/traffic/",
+      "anchorText": "流量估算",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/tools/compatibility/",
+      "anchorText": "兼容查询",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/",
+      "anchorText": "机场怎么选",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/clash/",
+      "anchorText": "Clash专区",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/routes/",
+      "anchorText": "线路选择",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/ai/",
+      "anchorText": "AI工具",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/",
+      "anchorText": "首页",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/evidence/",
+      "anchorText": "查看含 OpenAI/Gemini 检测的实测快照",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/ai/",
+      "anchorText": "浏览 45 款 AI 工具知识库",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/brands/worryfree/",
+      "anchorText": "无忧链接",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/brands/guangsuyun/",
+      "anchorText": "光速云",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/brands/guangsuyun/",
+      "anchorText": "光速云",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/brands/guangsuyun/",
+      "anchorText": "光速云",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/brands/guangsuyun/",
+      "anchorText": "光速云",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/ai/",
+      "anchorText": "AI工具知识库",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/selector/",
+      "anchorText": "三态条件筛选器",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/ai/",
+      "anchorText": "AI工具知识库",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/ai/chat/",
+      "anchorText": "AI对话助手",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/ai/coding/",
+      "anchorText": "AI编程工具",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/routes/",
+      "anchorText": "线路选择专题",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/evidence/",
+      "anchorText": "实测证据浏览器",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/brands/guangsuyun/",
+      "anchorText": "光速云深度研究",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/brands/speedworld/",
+      "anchorText": "速界档案",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/ai/coding/",
+      "anchorText": "AI编程工具",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/tools/compatibility/",
+      "anchorText": "客户端兼容查询",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/clash/",
+      "anchorText": "Clash专区",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/tools/traffic/",
+      "anchorText": "月度流量估算器",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/ai/",
+      "anchorText": "AI工具知识库",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/ai/short-drama/",
+      "anchorText": "AI短剧专题",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/tools/traffic/",
+      "anchorText": "月度流量估算器",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/clash/",
+      "anchorText": "Clash专区",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/ai/",
+      "anchorText": "AI工具知识库",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/brands/guangsuyun/",
+      "anchorText": "光速云深度研究",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/selector/",
+      "anchorText": "三态条件筛选器",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/brands/speedworld/",
+      "anchorText": "速界档案",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/tools/diagnostics/",
+      "anchorText": "故障诊断助手",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/ai/",
+      "anchorText": "AI工具知识库",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/evidence/",
+      "anchorText": "实测证据浏览器",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/selector/",
+      "anchorText": "三态条件筛选器",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/tools/traffic/",
+      "anchorText": "月度流量估算器",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/tools/diagnostics/",
+      "anchorText": "故障诊断助手",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/evidence/",
+      "anchorText": "查看含 OpenAI/Gemini 检测的实测快照",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/ai/",
+      "anchorText": "浏览 45 款 AI 工具知识库",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/guide/choosing-an-airport/",
+      "anchorText": "完整选购指南",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/research/monthly-vs-annual/",
+      "anchorText": "付款临界点研究",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/brands/guangsuyun/",
+      "anchorText": "光速云深度研究",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/tools/",
+      "anchorText": "全部 13 个决策工具",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/methodology/",
+      "anchorText": "方法论与三态说明",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/selector/",
+      "anchorText": "条件筛选",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/tools/traffic/",
+      "anchorText": "流量估算",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/tools/compatibility/",
+      "anchorText": "兼容查询",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/tools/",
+      "anchorText": "全部 13 个决策工具",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/guide/choosing-an-airport/",
+      "anchorText": "完整选购指南",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/tools/",
+      "anchorText": "全部决策工具",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/evidence/",
+      "anchorText": "实测证据库",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/methodology/",
+      "anchorText": "研究与筛选方法",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai-network/",
+      "targetURL": "/methodology/",
+      "anchorText": "选择方法",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/audio/",
+      "targetURL": "/",
+      "anchorText": "机场选择 jichangchoice.com",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/audio/",
+      "targetURL": "/",
+      "anchorText": "机场怎么选",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/audio/",
+      "targetURL": "/ai-network/",
+      "anchorText": "AI机场",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/audio/",
+      "targetURL": "/ai/",
+      "anchorText": "AI工具",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/audio/",
+      "targetURL": "/",
+      "anchorText": "首页",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/audio/",
+      "targetURL": "/ai/",
+      "anchorText": "AI 工具",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/audio/",
+      "targetURL": "/ai-network/",
+      "anchorText": "核对 AI 网络访问条件",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/audio/",
+      "targetURL": "/ai/",
+      "anchorText": "AI 工具总索引",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/audio/",
+      "targetURL": "/ai/chat/",
+      "anchorText": "对话与研究",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/audio/",
+      "targetURL": "/ai/office/",
+      "anchorText": "办公与自动化",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/audio/",
+      "targetURL": "/ai/coding/",
+      "anchorText": "AI 编程",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/audio/",
+      "targetURL": "/ai/images/",
+      "anchorText": "AI 图像设计",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/audio/",
+      "targetURL": "/ai/video/",
+      "anchorText": "AI 视频生成",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/audio/",
+      "targetURL": "/ai/audio/",
+      "anchorText": "AI 语音音频",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/audio/",
+      "targetURL": "/ai/short-drama/",
+      "anchorText": "AI 短剧专题",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/audio/",
+      "targetURL": "/ai-network/",
+      "anchorText": "AI 机场网络条件指南",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/chat/",
+      "targetURL": "/",
+      "anchorText": "机场选择 jichangchoice.com",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/chat/",
+      "targetURL": "/",
+      "anchorText": "机场怎么选",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/chat/",
+      "targetURL": "/ai-network/",
+      "anchorText": "AI机场",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/chat/",
+      "targetURL": "/ai/",
+      "anchorText": "AI工具",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/chat/",
+      "targetURL": "/",
+      "anchorText": "首页",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/chat/",
+      "targetURL": "/ai/",
+      "anchorText": "AI 工具",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/chat/",
+      "targetURL": "/ai-network/",
+      "anchorText": "核对 AI 网络访问条件",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/chat/",
+      "targetURL": "/ai/",
+      "anchorText": "AI 工具总索引",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/chat/",
+      "targetURL": "/ai/chat/",
+      "anchorText": "对话与研究",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/chat/",
+      "targetURL": "/ai/office/",
+      "anchorText": "办公与自动化",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/chat/",
+      "targetURL": "/ai/coding/",
+      "anchorText": "AI 编程",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/chat/",
+      "targetURL": "/ai/images/",
+      "anchorText": "AI 图像设计",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/chat/",
+      "targetURL": "/ai/video/",
+      "anchorText": "AI 视频生成",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/chat/",
+      "targetURL": "/ai/audio/",
+      "anchorText": "AI 语音音频",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/chat/",
+      "targetURL": "/ai/short-drama/",
+      "anchorText": "AI 短剧专题",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/chat/",
+      "targetURL": "/ai-network/",
+      "anchorText": "AI 机场网络条件指南",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/coding/",
+      "targetURL": "/",
+      "anchorText": "机场选择 jichangchoice.com",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/coding/",
+      "targetURL": "/",
+      "anchorText": "机场怎么选",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/coding/",
+      "targetURL": "/ai-network/",
+      "anchorText": "AI机场",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/coding/",
+      "targetURL": "/ai/",
+      "anchorText": "AI工具",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/coding/",
+      "targetURL": "/",
+      "anchorText": "首页",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/coding/",
+      "targetURL": "/ai/",
+      "anchorText": "AI 工具",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/coding/",
+      "targetURL": "/ai-network/",
+      "anchorText": "核对 AI 网络访问条件",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/coding/",
+      "targetURL": "/ai/",
+      "anchorText": "AI 工具总索引",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/coding/",
+      "targetURL": "/ai/chat/",
+      "anchorText": "对话与研究",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/coding/",
+      "targetURL": "/ai/office/",
+      "anchorText": "办公与自动化",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/coding/",
+      "targetURL": "/ai/coding/",
+      "anchorText": "AI 编程",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/coding/",
+      "targetURL": "/ai/images/",
+      "anchorText": "AI 图像设计",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/coding/",
+      "targetURL": "/ai/video/",
+      "anchorText": "AI 视频生成",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/coding/",
+      "targetURL": "/ai/audio/",
+      "anchorText": "AI 语音音频",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/coding/",
+      "targetURL": "/ai/short-drama/",
+      "anchorText": "AI 短剧专题",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/coding/",
+      "targetURL": "/ai-network/",
+      "anchorText": "AI 机场网络条件指南",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/images/",
+      "targetURL": "/",
+      "anchorText": "机场选择 jichangchoice.com",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/images/",
+      "targetURL": "/",
+      "anchorText": "机场怎么选",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/images/",
+      "targetURL": "/ai-network/",
+      "anchorText": "AI机场",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/images/",
+      "targetURL": "/ai/",
+      "anchorText": "AI工具",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/images/",
+      "targetURL": "/",
+      "anchorText": "首页",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/images/",
+      "targetURL": "/ai/",
+      "anchorText": "AI 工具",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/images/",
+      "targetURL": "/ai-network/",
+      "anchorText": "核对 AI 网络访问条件",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/images/",
+      "targetURL": "/ai/",
+      "anchorText": "AI 工具总索引",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/images/",
+      "targetURL": "/ai/chat/",
+      "anchorText": "对话与研究",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/images/",
+      "targetURL": "/ai/office/",
+      "anchorText": "办公与自动化",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/images/",
+      "targetURL": "/ai/coding/",
+      "anchorText": "AI 编程",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/images/",
+      "targetURL": "/ai/images/",
+      "anchorText": "AI 图像设计",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/images/",
+      "targetURL": "/ai/video/",
+      "anchorText": "AI 视频生成",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/images/",
+      "targetURL": "/ai/audio/",
+      "anchorText": "AI 语音音频",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/images/",
+      "targetURL": "/ai/short-drama/",
+      "anchorText": "AI 短剧专题",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/images/",
+      "targetURL": "/ai-network/",
+      "anchorText": "AI 机场网络条件指南",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/",
+      "targetURL": "/",
+      "anchorText": "机场选择 jichangchoice.com",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/",
+      "targetURL": "/",
+      "anchorText": "机场怎么选",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/",
+      "targetURL": "/ai-network/",
+      "anchorText": "AI机场",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/",
+      "targetURL": "/",
+      "anchorText": "首页",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/",
+      "targetURL": "/ai/short-drama/",
+      "anchorText": "进入 AI 短剧专题",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/",
+      "targetURL": "/ai-network/",
+      "anchorText": "AI 机场网络条件矩阵",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/",
+      "targetURL": "/ai/chat/",
+      "anchorText": "19 款工具 对话与研究助手 ChatGPT、Claude、Gemini、Grok、DeepSeek、Kimi 等通用对",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/",
+      "targetURL": "/ai/office/",
+      "anchorText": "5 款工具 办公与工作流自动化 Copilot、文档分析、知识管理与自动化工作流产品",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/",
+      "targetURL": "/ai/coding/",
+      "anchorText": "7 款工具 AI 编程与开发工具 Codex、Claude Code、Google Antigravity、Cursor",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/",
+      "targetURL": "/ai/images/",
+      "anchorText": "6 款工具 AI 图像生成与设计 Midjourney、Firefly、图像编辑与参考图创作工具",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/",
+      "targetURL": "/ai/video/",
+      "anchorText": "5 款工具 AI 视频生成 Sora、Runway、Kling、Veo、即梦等视频生成工具档案",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/",
+      "targetURL": "/ai/audio/",
+      "anchorText": "3 款工具 AI 语音与音频 语音合成、播客、配音与音乐创作工具档案",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/",
+      "targetURL": "/ai/short-drama/",
+      "anchorText": "40 款短剧档案 AI 短剧与漫剧垂直专题 40 款短剧工具、9 阶段工作流与返工成本计算器",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/",
+      "targetURL": "/ai/chat/",
+      "anchorText": "对话与检索研究",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/",
+      "targetURL": "/ai/office/",
+      "anchorText": "办公自动化",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/",
+      "targetURL": "/ai/coding/",
+      "anchorText": "AI 编程开发",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/",
+      "targetURL": "/ai/images/",
+      "anchorText": "AI 图像设计",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/",
+      "targetURL": "/ai/video/",
+      "anchorText": "AI 视频生成",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/",
+      "targetURL": "/ai/audio/",
+      "anchorText": "AI 语音与音频",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/",
+      "targetURL": "/ai/short-drama/",
+      "anchorText": "AI 短剧工作流",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/office/",
+      "targetURL": "/",
+      "anchorText": "机场选择 jichangchoice.com",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/office/",
+      "targetURL": "/",
+      "anchorText": "机场怎么选",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/office/",
+      "targetURL": "/ai-network/",
+      "anchorText": "AI机场",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/office/",
+      "targetURL": "/ai/",
+      "anchorText": "AI工具",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/office/",
+      "targetURL": "/",
+      "anchorText": "首页",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/office/",
+      "targetURL": "/ai/",
+      "anchorText": "AI 工具",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/office/",
+      "targetURL": "/ai-network/",
+      "anchorText": "核对 AI 网络访问条件",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/office/",
+      "targetURL": "/ai/",
+      "anchorText": "AI 工具总索引",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/office/",
+      "targetURL": "/ai/chat/",
+      "anchorText": "对话与研究",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/office/",
+      "targetURL": "/ai/office/",
+      "anchorText": "办公与自动化",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/office/",
+      "targetURL": "/ai/coding/",
+      "anchorText": "AI 编程",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/office/",
+      "targetURL": "/ai/images/",
+      "anchorText": "AI 图像设计",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/office/",
+      "targetURL": "/ai/video/",
+      "anchorText": "AI 视频生成",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/office/",
+      "targetURL": "/ai/audio/",
+      "anchorText": "AI 语音音频",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/office/",
+      "targetURL": "/ai/short-drama/",
+      "anchorText": "AI 短剧专题",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/office/",
+      "targetURL": "/ai-network/",
+      "anchorText": "AI 机场网络条件指南",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/short-drama/",
+      "targetURL": "/",
+      "anchorText": "机场选择 jichangchoice.com",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/short-drama/",
+      "targetURL": "/",
+      "anchorText": "机场怎么选",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/short-drama/",
+      "targetURL": "/ai/",
+      "anchorText": "AI工具",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/short-drama/",
+      "targetURL": "/",
+      "anchorText": "首页",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/short-drama/",
+      "targetURL": "/ai/",
+      "anchorText": "AI 工具",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/video/",
+      "targetURL": "/",
+      "anchorText": "机场选择 jichangchoice.com",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/video/",
+      "targetURL": "/",
+      "anchorText": "机场怎么选",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/video/",
+      "targetURL": "/ai-network/",
+      "anchorText": "AI机场",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/video/",
+      "targetURL": "/ai/",
+      "anchorText": "AI工具",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/video/",
+      "targetURL": "/",
+      "anchorText": "首页",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/video/",
+      "targetURL": "/ai/",
+      "anchorText": "AI 工具",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/video/",
+      "targetURL": "/ai-network/",
+      "anchorText": "核对 AI 网络访问条件",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/video/",
+      "targetURL": "/ai/",
+      "anchorText": "AI 工具总索引",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/video/",
+      "targetURL": "/ai/chat/",
+      "anchorText": "对话与研究",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/video/",
+      "targetURL": "/ai/office/",
+      "anchorText": "办公与自动化",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/video/",
+      "targetURL": "/ai/coding/",
+      "anchorText": "AI 编程",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/video/",
+      "targetURL": "/ai/images/",
+      "anchorText": "AI 图像设计",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/video/",
+      "targetURL": "/ai/video/",
+      "anchorText": "AI 视频生成",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/video/",
+      "targetURL": "/ai/audio/",
+      "anchorText": "AI 语音音频",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/video/",
+      "targetURL": "/ai/short-drama/",
+      "anchorText": "AI 短剧专题",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/ai/video/",
+      "targetURL": "/ai-network/",
+      "anchorText": "AI 机场网络条件指南",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/",
+      "anchorText": "机场选择 jichangchoice.com",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/selector/",
+      "anchorText": "条件筛选",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/compare/",
+      "anchorText": "方案对比",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/",
+      "anchorText": "机场怎么选",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/risks/",
+      "anchorText": "机场避坑",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/monthly/",
+      "anchorText": "月付机场",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/usage-based/",
+      "anchorText": "不限时机场",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/subscriptions/",
+      "anchorText": "订阅教程",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/",
+      "anchorText": "首页",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/tools/one-time-lifespan/",
+      "anchorText": "测算备用一次性流量寿命",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/compare/",
+      "anchorText": "打开多套餐对比器",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/brands/ermaoyun/",
+      "anchorText": "二猫云",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/brands/xingdaomeng/",
+      "anchorText": "星岛梦",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/brands/weitu/",
+      "anchorText": "唯兔云",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/brands/firefly/",
+      "anchorText": "Firefly",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/brands/yifanyun/",
+      "anchorText": "一翻云",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/brands/globalcloud/",
+      "anchorText": "全球云",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/brands/worryfree/",
+      "anchorText": "无忧链接",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/brands/sogoyun/",
+      "anchorText": "SOGO云",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/brands/guangsuyun/",
+      "anchorText": "光速云",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/brands/weitu/",
+      "anchorText": "唯兔云",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/brands/breezenet/",
+      "anchorText": "微风网络",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/brands/yifanyun/",
+      "anchorText": "一翻云",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/brands/twilight/",
+      "anchorText": "暮光加速",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/brands/sogoyun/",
+      "anchorText": "SOGO云",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/brands/invisible/",
+      "anchorText": "隐形人",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/brands/worryfree/",
+      "anchorText": "无忧链接",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/brands/xingdaomeng/",
+      "anchorText": "星岛梦",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/brands/weitu/",
+      "anchorText": "唯兔云",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/brands/globalcloud/",
+      "anchorText": "全球云",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/brands/breezenet/",
+      "anchorText": "微风网络",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/brands/yifanyun/",
+      "anchorText": "一翻云",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/brands/sogoyun/",
+      "anchorText": "SOGO云",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/brands/twilight/",
+      "anchorText": "暮光加速",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/brands/invisible/",
+      "anchorText": "隐形人",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/brands/xingdaomeng/",
+      "anchorText": "星岛梦",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/brands/flycat/",
+      "anchorText": "飞猫云",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/brands/globalcloud/",
+      "anchorText": "全球云",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/brands/sogoyun/",
+      "anchorText": "SOGO云",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/brands/twilight/",
+      "anchorText": "暮光加速",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/brands/invisible/",
+      "anchorText": "隐形人",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/usage-based/",
+      "anchorText": "不限时机场专题",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/tools/one-time-lifespan/",
+      "anchorText": "一次性流量寿命计算器",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/monthly/",
+      "anchorText": "月付机场专题",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/tools/break-even/",
+      "anchorText": "付款临界点计算器",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/compare/",
+      "anchorText": "多套餐方案对比器",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/selector/",
+      "anchorText": "三态条件筛选器",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/brands/guangsuyun/",
+      "anchorText": "光速云深度研究",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/brands/xingdaomeng/",
+      "anchorText": "星岛梦档案",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/brands/ermaoyun/",
+      "anchorText": "二猫云档案",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/selector/",
+      "anchorText": "三态条件筛选器",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/tools/diagnostics/",
+      "anchorText": "故障诊断助手",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/subscriptions/",
+      "anchorText": "订阅教程",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/risks/",
+      "anchorText": "机场避坑专题",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/tools/one-time-lifespan/",
+      "anchorText": "测算备用一次性流量寿命",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/compare/",
+      "anchorText": "打开多套餐对比器",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/guide/choosing-an-airport/",
+      "anchorText": "完整选购指南",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/research/monthly-vs-annual/",
+      "anchorText": "付款临界点研究",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/brands/guangsuyun/",
+      "anchorText": "光速云深度研究",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/tools/",
+      "anchorText": "全部 13 个决策工具",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/methodology/",
+      "anchorText": "方法论与三态说明",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/selector/",
+      "anchorText": "条件筛选",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/compare/",
+      "anchorText": "方案对比",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/tools/break-even/",
+      "anchorText": "月付年付临界点计算器",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/tools/",
+      "anchorText": "全部 13 个决策工具",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/guide/choosing-an-airport/",
+      "anchorText": "完整选购指南",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/tools/",
+      "anchorText": "全部决策工具",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/methodology/",
+      "anchorText": "研究与筛选方法",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/backup/",
+      "targetURL": "/methodology/",
+      "anchorText": "选择方法",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/",
+      "anchorText": "机场选择 jichangchoice.com",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/selector/",
+      "anchorText": "条件筛选",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/tools/traffic/",
+      "anchorText": "流量估算",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/tools/compatibility/",
+      "anchorText": "兼容查询",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/",
+      "anchorText": "机场怎么选",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/risks/",
+      "anchorText": "机场避坑",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/monthly/",
+      "anchorText": "月付机场",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/clash/",
+      "anchorText": "Clash专区",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/clients/",
+      "anchorText": "客户端",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/",
+      "anchorText": "首页",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/selector/",
+      "anchorText": "打开三态条件筛选器",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/tools/risk-check/",
+      "anchorText": "购前 10 项风险检查清单",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/brands/xiaoming-cloud/",
+      "anchorText": "小明Cloud",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/brands/xiaoming-cloud/",
+      "anchorText": "小明Cloud",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/brands/weitu/",
+      "anchorText": "唯兔云",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/brands/kuaili/",
+      "anchorText": "快狸",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/brands/xiaoming-cloud/",
+      "anchorText": "小明Cloud",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/brands/roxi/",
+      "anchorText": "Roxi",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/brands/worryfree/",
+      "anchorText": "无忧链接",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/brands/weitu/",
+      "anchorText": "唯兔云",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/brands/twilight/",
+      "anchorText": "暮光加速",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/brands/u1s1/",
+      "anchorText": "U1S1",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/brands/ermaoyun/",
+      "anchorText": "二猫云",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/brands/yifanyun/",
+      "anchorText": "一翻云",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/brands/globalcloud/",
+      "anchorText": "全球云",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/brands/kuaili/",
+      "anchorText": "快狸",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/brands/invisible/",
+      "anchorText": "隐形人",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/brands/flashleap/",
+      "anchorText": "闪跃",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/guide/choosing-an-airport/",
+      "anchorText": "机场怎么选完整指南",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/selector/",
+      "anchorText": "三态条件筛选器",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/tools/budget/",
+      "anchorText": "首次付款预算计算器",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/monthly/",
+      "anchorText": "月付机场专题",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/tools/traffic/",
+      "anchorText": "月度流量估算器",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/tools/compatibility/",
+      "anchorText": "客户端兼容查询",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/clients/",
+      "anchorText": "客户端知识库",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/clash/",
+      "anchorText": "Clash专区",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/brands/twilight/",
+      "anchorText": "暮光加速档案",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/brands/flycat/",
+      "anchorText": "飞猫云档案",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/brands/guangsuyun/",
+      "anchorText": "光速云深度研究",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/tools/risk-check/",
+      "anchorText": "购买前风险检查清单",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/risks/",
+      "anchorText": "机场避坑专题",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/tools/break-even/",
+      "anchorText": "付款临界点计算器",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/tools/diagnostics/",
+      "anchorText": "故障诊断助手",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/tools/budget/",
+      "anchorText": "首次付款预算计算器",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/tools/traffic/",
+      "anchorText": "月度流量估算器",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/tools/compatibility/",
+      "anchorText": "客户端兼容查询",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/selector/",
+      "anchorText": "三态条件筛选器",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/tools/risk-check/",
+      "anchorText": "购买前风险检查清单",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/tools/diagnostics/",
+      "anchorText": "故障诊断助手",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/selector/",
+      "anchorText": "打开三态条件筛选器",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/tools/risk-check/",
+      "anchorText": "购前 10 项风险检查清单",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/guide/choosing-an-airport/",
+      "anchorText": "完整选购指南",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/research/monthly-vs-annual/",
+      "anchorText": "付款临界点研究",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/brands/guangsuyun/",
+      "anchorText": "光速云深度研究",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/tools/",
+      "anchorText": "全部 13 个决策工具",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/methodology/",
+      "anchorText": "方法论与三态说明",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/selector/",
+      "anchorText": "条件筛选",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/tools/traffic/",
+      "anchorText": "流量估算",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/tools/compatibility/",
+      "anchorText": "兼容查询",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/tools/break-even/",
+      "anchorText": "月付年付临界点计算器",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/tools/",
+      "anchorText": "全部 13 个决策工具",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/guide/choosing-an-airport/",
+      "anchorText": "完整选购指南",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/tools/",
+      "anchorText": "全部决策工具",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/methodology/",
+      "anchorText": "研究与筛选方法",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/beginners/",
+      "targetURL": "/methodology/",
+      "anchorText": "选择方法",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/breezenet/",
+      "targetURL": "/",
+      "anchorText": "机场选择 jichangchoice.com",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/breezenet/",
+      "targetURL": "/selector/",
+      "anchorText": "条件筛选",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/breezenet/",
+      "targetURL": "/compare/",
+      "anchorText": "方案对比",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/breezenet/",
+      "targetURL": "/tools/compatibility/",
+      "anchorText": "兼容查询",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/breezenet/",
+      "targetURL": "/",
+      "anchorText": "机场怎么选",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/breezenet/",
+      "targetURL": "/high-data/",
+      "anchorText": "大流量机场",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/breezenet/",
+      "targetURL": "/",
+      "anchorText": "首页",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/breezenet/",
+      "targetURL": "/brands/",
+      "anchorText": "品牌数据库",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/breezenet/",
+      "targetURL": "/selector/",
+      "anchorText": "用条件筛选器检验",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/breezenet/",
+      "targetURL": "/compare/",
+      "anchorText": "加入横向对比",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/breezenet/",
+      "targetURL": "/tools/risk-check/",
+      "anchorText": "打开购买前 10 项核查清单 →",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/breezenet/",
+      "targetURL": "/tools/break-even/",
+      "anchorText": "核算月付年付临界点 →",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/breezenet/",
+      "targetURL": "/high-data/",
+      "anchorText": "大流量机场专题",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/breezenet/",
+      "targetURL": "/tools/break-even/",
+      "anchorText": "付款临界点计算器",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/breezenet/",
+      "targetURL": "/tools/one-time-lifespan/",
+      "anchorText": "一次性寿命计算器",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/breezenet/",
+      "targetURL": "/evidence/",
+      "anchorText": "研究证据浏览器",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/breezenet/",
+      "targetURL": "/brands/flycat/",
+      "anchorText": "飞猫云",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/breezenet/",
+      "targetURL": "/brands/guangsuyun/",
+      "anchorText": "光速云",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/breezenet/",
+      "targetURL": "/brands/flycat/",
+      "anchorText": "飞猫云",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/breezenet/",
+      "targetURL": "/compare/flycat-vs-breezenet/",
+      "anchorText": "飞猫云 vs 微风网络深度横评",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/breezenet/",
+      "targetURL": "/brands/guangsuyun/",
+      "anchorText": "光速云",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/breezenet/",
+      "targetURL": "/tools/compatibility/",
+      "anchorText": "客户端兼容查询",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/breezenet/",
+      "targetURL": "/brands/flycat/",
+      "anchorText": "飞猫云",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/breezenet/",
+      "targetURL": "/brands/guangsuyun/",
+      "anchorText": "光速云",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/breezenet/",
+      "targetURL": "/compare/flycat-vs-breezenet/",
+      "anchorText": "飞猫云 vs 微风网络 →",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/breezenet/",
+      "targetURL": "/brands/guangsuyun/",
+      "anchorText": "光速云 7 档价格记录 · 查看档案与核查条件 →",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/breezenet/",
+      "targetURL": "/brands/twilight/",
+      "anchorText": "暮光加速 9 档价格记录 · 查看档案与核查条件 →",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/breezenet/",
+      "targetURL": "/brands/flycat/",
+      "anchorText": "飞猫云 7 档价格记录 · 查看档案与核查条件 →",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/breezenet/",
+      "targetURL": "/brands/dalaoyun/",
+      "anchorText": "大佬云 0 档价格记录 · 查看档案与核查条件 →",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/breezenet/",
+      "targetURL": "/selector/",
+      "anchorText": "条件筛选",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/breezenet/",
+      "targetURL": "/compare/",
+      "anchorText": "方案对比",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/breezenet/",
+      "targetURL": "/tools/compatibility/",
+      "anchorText": "兼容查询",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/breezenet/",
+      "targetURL": "/tools/break-even/",
+      "anchorText": "月付年付临界点计算器",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/breezenet/",
+      "targetURL": "/brands/",
+      "anchorText": "品牌数据库",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/breezenet/",
+      "targetURL": "/evidence/",
+      "anchorText": "实测证据库",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/civetnet/",
+      "targetURL": "/",
+      "anchorText": "机场选择 jichangchoice.com",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/civetnet/",
+      "targetURL": "/selector/",
+      "anchorText": "条件筛选",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/civetnet/",
+      "targetURL": "/compare/",
+      "anchorText": "方案对比",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/civetnet/",
+      "targetURL": "/",
+      "anchorText": "机场怎么选",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/civetnet/",
+      "targetURL": "/",
+      "anchorText": "首页",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/civetnet/",
+      "targetURL": "/brands/",
+      "anchorText": "品牌数据库",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/civetnet/",
+      "targetURL": "/selector/",
+      "anchorText": "用条件筛选器检验",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/civetnet/",
+      "targetURL": "/compare/",
+      "anchorText": "加入横向对比",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/civetnet/",
+      "targetURL": "/tools/risk-check/",
+      "anchorText": "打开购买前 10 项核查清单 →",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/civetnet/",
+      "targetURL": "/tools/break-even/",
+      "anchorText": "核算月付年付临界点 →",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/civetnet/",
+      "targetURL": "/brands/guangsuyun/",
+      "anchorText": "光速云 7 档价格记录 · 查看档案与核查条件 →",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/civetnet/",
+      "targetURL": "/brands/twilight/",
+      "anchorText": "暮光加速 9 档价格记录 · 查看档案与核查条件 →",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/civetnet/",
+      "targetURL": "/brands/flycat/",
+      "anchorText": "飞猫云 7 档价格记录 · 查看档案与核查条件 →",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/civetnet/",
+      "targetURL": "/brands/breezenet/",
+      "anchorText": "微风网络 6 档价格记录 · 查看档案与核查条件 →",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/civetnet/",
+      "targetURL": "/selector/",
+      "anchorText": "条件筛选",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/civetnet/",
+      "targetURL": "/compare/",
+      "anchorText": "方案对比",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/civetnet/",
+      "targetURL": "/tools/break-even/",
+      "anchorText": "月付年付临界点计算器",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/civetnet/",
+      "targetURL": "/brands/",
+      "anchorText": "品牌数据库",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/dalaoyun/",
+      "targetURL": "/",
+      "anchorText": "机场选择 jichangchoice.com",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/dalaoyun/",
+      "targetURL": "/selector/",
+      "anchorText": "条件筛选",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/dalaoyun/",
+      "targetURL": "/compare/",
+      "anchorText": "方案对比",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/dalaoyun/",
+      "targetURL": "/",
+      "anchorText": "机场怎么选",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/dalaoyun/",
+      "targetURL": "/pricing/",
+      "anchorText": "机场价格",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/dalaoyun/",
+      "targetURL": "/risks/",
+      "anchorText": "机场避坑",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/dalaoyun/",
+      "targetURL": "/budget/",
+      "anchorText": "低价机场",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/dalaoyun/",
+      "targetURL": "/",
+      "anchorText": "首页",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/dalaoyun/",
+      "targetURL": "/brands/",
+      "anchorText": "品牌数据库",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/dalaoyun/",
+      "targetURL": "/selector/",
+      "anchorText": "用条件筛选器检验",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/dalaoyun/",
+      "targetURL": "/compare/",
+      "anchorText": "加入横向对比",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/dalaoyun/",
+      "targetURL": "/tools/risk-check/",
+      "anchorText": "打开购买前 10 项核查清单 →",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/dalaoyun/",
+      "targetURL": "/tools/break-even/",
+      "anchorText": "核算月付年付临界点 →",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/dalaoyun/",
+      "targetURL": "/selector/",
+      "anchorText": "三态条件筛选器",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/dalaoyun/",
+      "targetURL": "/pricing/",
+      "anchorText": "机场价格专题",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/dalaoyun/",
+      "targetURL": "/brands/flycat/",
+      "anchorText": "飞猫云",
+      "position": "main_content",
+      "valid": true
+    },
+    {
+      "sourceURL": "/brands/dalaoyun/",
+      "targetURL": "/brands/ermaoyun/",
+      "anchorText": "二猫云",
+      "position": "main_content",
+      "valid": true
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+
+const CHECKS = [
+  { id: 'c1', cat: '预算与周期', text: '已核对实际首次付款金额，未把年付折算月价误当成每月付费。' },
+  { id: 'c2', cat: '预算与周期', text: '若准备买年付，已用临界点计算器确认预计使用月数大于临界月份。' },
+  { id: 'c3', cat: '流量与倍率', text: '已确认月流量是按月重置还是年/一次性总量，并检查常用节点倍率。' },
+  { id: 'c4', cat: '流量与倍率', text: '若选购一次性不限时套餐，已知晓“不过期”不等于无限流量或永久运营保证。' },
+  { id: 'c5', cat: '设备与在线', text: '已确认同时在线设备数与同时在线 IP 上限，避免多端/路由器触发封禁。' },
+  { id: 'c6', cat: '客户端兼容', text: '已确认目标设备系统（Win/Mac/iOS/Android/OpenWrt）可安装的官方客户端及订阅格式。' },
+  { id: 'c7', cat: '线路与实测', text: '理解单次测速截图仅反映当时测试环境，不代表晚高峰长期稳定。' },
+  { id: 'c8', cat: 'AI 与流媒体', text: '理解 AI/流媒体可用性取决于节点、地区政策与账号资格，服务商宣传不等于永久承诺。' },
+  { id: 'c9', cat: '售后与退款', text: '购买前已查看退款政策、工单渠道与异常节点处理说明，并保留小额试错心态。' },
+  { id: 'c10', cat: '隐私与安全', text: '绝不在不可信网页粘贴个人订阅链接、账号密码，使用官方渠道下载客户端。' },
+];
+---
+
+<BaseLayout
+  title="机场购买前 10 项风险检查清单 - 机场选择 JichangChoice"
+  description="付款前逐项勾选 10 条核心核对项目，实时评估当前购前准备度，识别预付沉没成本、倍率扣量、设备并发与退款盲区。"
+  canonicalPath="/tools/risk-check/"
+  pageType="WebApplication"
+  breadcrumbs={[{ name: '首页', href: '/' }, { name: '全部工具', href: '/tools/' }, { name: '购买前风险检查', href: '/tools/risk-check/' }]}
+>
+  <section class="section" style="padding-top:28px;">
+    <div class="container">
+      <nav class="breadcrumbs"><a href="/">首页</a><span>/</span><a href="/tools/">工具</a><span>/</span><span>购买前风险检查清单</span></nav>
+      <div class="section-head">
+        <div>
+          <div class="section-eyebrow">核心工具 10 · 购前排雷清单</div>
+          <h1 class="section-title" style="font-size:clamp(26px,3.2vw,38px);">购买前 10 项风险检查清单</h1>
+          <p class="section-sub">付款前花 60 秒逐项核对，把事后踩坑提前变成购前透明决策。</p>
+        </div>
+        <a href="/risks/" class="btn btn-secondary">阅读机场避坑完整指南</a>
+      </div>
+
+      <div id="rc-status" class="disclosure-bar" style="margin-bottom:18px;" aria-live="polite">
+        已完成核对：<strong>0 / 10</strong> 项 — 建议至少完成 8 项核对后再支付大额年付或长期预付订单。
+      </div>
+
+      <div class="card">
+        <div style="display:flex;flex-direction:column;gap:12px;">
+          {CHECKS.map((item) => (
+            <label style="display:flex;align-items:flex-start;gap:12px;padding:12px;border:1px solid var(--jc-border);border-radius:10px;cursor:pointer;">
+              <input type="checkbox" class="rc-box" value={item.id} style="margin-top:4px;width:18px;height:18px;flex-shrink:0;" />
+              <span>
+                <span class="badge badge-blue" style="margin-right:6px;">{item.cat}</span>
+                <span>{item.text}</span>
+              </span>
+            </label>
+          ))}
+        </div>
+        <div style="margin-top:16px;display:flex;gap:10px;">
+          <button type="button" id="rc-reset" class="btn btn-secondary btn-sm">清空勾选</button>
+          <a href="/selector/" class="btn btn-primary btn-sm">返回条件筛选器</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<script>
+  const boxes = Array.from(document.querySelectorAll('.rc-box')) as HTMLInputElement[];
+  const status = document.getElementById('rc-status');
+  function update() {
+    if (!status) return;
+    const done = boxes.filter((b) => b.checked).length;
+    const msg = done >= 9 ? '购前核查充分，可按实际预算理性下单。' : done >= 6 ? '基础条件已确认，建议补齐剩余条款后再付款。' : '仍有较多未核查风险点，建议先用低首付月付验证。';
+    status.innerHTML = `已完成核对：<strong class="num">${done} / ${boxes.length}</strong> 项 — ${msg}`;
+  }
+  boxes.forEach((b) => b.addEventListener('change', update));
+  document.getElementById('rc-reset')?.addEventListener('click', () => { boxes.forEach((b) => { b.checked = false; }); update(); });
+</script>

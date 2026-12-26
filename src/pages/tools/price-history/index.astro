@@ -1,0 +1,145 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import ToolMethodBox from '../../../components/ToolMethodBox.astro';
+import { getPlans, getBrands, formatCycleZh } from '../../../lib/data';
+
+const plans = getPlans();
+const historicalBrands = getBrands().filter((b) => b.isHistorical);
+const limitedPromos = plans.filter((p) => p.isLimitedPromo);
+---
+
+<BaseLayout
+  title="机场价格、限时活动与历史归档查询 - 机场选择 JichangChoice"
+  description="透明检索全库 231 条原始含价套餐记录、4 家历史归档品牌（宇宙云、灵动云、浪网、边缘节点）与限时活动快照，杜绝历史价混入现行报价。"
+  canonicalPath="/tools/price-history/"
+  pageType="WebApplication"
+  breadcrumbs={[{ name: '首页', href: '/' }, { name: '全部工具', href: '/tools/' }, { name: '价格与权益历史查询', href: '/tools/price-history/' }]}
+>
+  <section class="section" style="padding-top:28px;">
+    <div class="container">
+      <nav class="breadcrumbs"><a href="/">首页</a><span>/</span><a href="/tools/">工具</a><span>/</span><span>价格与权益历史查询</span></nav>
+      <div class="section-head">
+        <div>
+          <div class="section-eyebrow">核心工具 12 · 历史归档与现行资料严格隔离</div>
+          <h1 class="section-title" style="font-size:clamp(26px,3.2vw,38px);">价格、限时活动与历史权益档案查询</h1>
+          <p class="section-sub">共收录 {plans.length} 条规范化价格记录，其中 {historicalBrands.length} 家历史归档品牌与 {limitedPromos.length} 项限时活动已清晰隔离。</p>
+        </div>
+      </div>
+
+      <div class="card" style="margin-bottom:20px;">
+        <div class="grid-3">
+          <div class="field">
+            <label for="ph-q">按品牌或套餐关键词检索</label>
+            <input id="ph-q" type="text" placeholder="例如：光速云、轻量版、宇宙云、限时" />
+          </div>
+          <div class="field">
+            <label for="ph-scope">档案范围</label>
+            <select id="ph-scope">
+              <option value="all" selected>全部记录（{plans.length} 条）</option>
+              <option value="active">非历史常规候选</option>
+              <option value="historical">仅历史归档品牌</option>
+              <option value="promo">仅限时/限量记录</option>
+            </select>
+          </div>
+          <div class="field" style="justify-content:flex-end;">
+            <span id="ph-count" style="font-size:14px;color:var(--jc-muted);">显示前 60 条记录</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>品牌</th>
+              <th>套餐名称</th>
+              <th>计费周期</th>
+              <th class="num">原始记录价</th>
+              <th class="num">流量口径</th>
+              <th>资料状态</th>
+              <th>来源日期</th>
+            </tr>
+          </thead>
+          <tbody id="ph-tbody">
+            {plans.slice(0, 60).map((p) => (
+              <tr
+                data-search={`${p.brandName} ${p.name}`.toLowerCase()}
+                data-hist={p.isHistorical ? '1' : '0'}
+                data-promo={p.isLimitedPromo ? '1' : '0'}
+              >
+                <td><a href={`/brands/${p.brandId}/`}><strong>{p.brandName}</strong></a></td>
+                <td>{p.name}</td>
+                <td>{formatCycleZh(p.billingCycle)}</td>
+                <td class="num">{p.priceCny !== null ? `¥${p.priceCny}` : (p.approxMonthlyCny ? `折约¥${p.approxMonthlyCny}/月` : '缺失')}</td>
+                <td class="num">{p.monthlyQuotaGb ? `${p.monthlyQuotaGb}GB/月` : p.totalQuotaGb ? `${p.totalQuotaGb}GB 总额` : '未注明'}</td>
+                <td>
+                  {p.isHistorical ? (
+                    <span class="badge badge-mismatch">历史归档</span>
+                  ) : p.isLimitedPromo ? (
+                    <span class="badge badge-unknown">限时/限量</span>
+                  ) : (
+                    <span style="font-size:13px;color:var(--jc-muted);">常规记录</span>
+                  )}
+                </td>
+                <td class="num">{p.sourceDate}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <ToolMethodBox
+        formula="完整保留原始 231 条含价表格记录与资料状态分类：现行常规候选、限时/限量活动档、以及 4 家历史归档品牌（宇宙云、灵动云、浪网、边缘节点）彼此严格隔离，防止历史或限时价混入常规在售比较。"
+        inputs="品牌/套餐搜索关键词以及档案范围过滤（全部 / 非历史常规候选 / 仅历史归档 / 仅限时限量）。"
+        limits="本工具反映的是资料归档快照价格而非实时结算页抓价；部分仅提供近似折算月价而缺实付总额的记录不会擅自乘以 12 倒推。"
+        relatedLinks={[
+          { label: '机场价格总览', href: '/pricing/' },
+          { label: '机场避坑 S++ 指南', href: '/risks/' },
+          { label: '首次付款预算计算器', href: '/tools/budget/' },
+          { label: '品牌数据库总索引', href: '/brands/' },
+        ]}
+      />
+    </div>
+  </section>
+</BaseLayout>
+
+<script type="application/json" id="ph-all-json" set:html={JSON.stringify(plans.map((p) => ({
+  brandId: p.brandId, brandName: p.brandName, name: p.name, billingCycle: p.billingCycle,
+  priceCny: p.priceCny, approxMonthlyCny: p.approxMonthlyCny, monthlyQuotaGb: p.monthlyQuotaGb,
+  totalQuotaGb: p.totalQuotaGb, isHistorical: p.isHistorical, isLimitedPromo: p.isLimitedPromo,
+  dataStatus: p.dataStatus, sourceDate: p.sourceDate,
+})))} />
+<script>
+  const all = JSON.parse(document.getElementById('ph-all-json')?.textContent || '[]');
+  const tbody = document.getElementById('ph-tbody');
+  const countEl = document.getElementById('ph-count');
+  const qIn = document.getElementById('ph-q') as HTMLInputElement | null;
+  const scopeSel = document.getElementById('ph-scope') as HTMLSelectElement | null;
+  const esc = (s: string) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  const cy: Record<string, string> = { monthly: '月付', quarterly: '季付', semiannual: '半年付', annual: '年付', one_time: '一次性总量', free: '免费', unknown: '未注明' };
+
+  function render() {
+    if (!tbody || !countEl) return;
+    const q = (qIn?.value || '').trim().toLowerCase();
+    const sc = scopeSel?.value || 'all';
+    const list = all.filter((p: any) => {
+      if (sc === 'active' && (p.isHistorical || p.isLimitedPromo)) return false;
+      if (sc === 'historical' && !p.isHistorical) return false;
+      if (sc === 'promo' && !p.isLimitedPromo) return false;
+      if (q && !`${p.brandName} ${p.name}`.toLowerCase().includes(q)) return false;
+      return true;
+    });
+    countEl.textContent = `命中 ${list.length} 条记录（展示前 ${Math.min(list.length, 100)} 条）`;
+    tbody.innerHTML = list.slice(0, 100).map((p: any) => `<tr>
+      <td><a href="/brands/${esc(p.brandId)}/"><strong>${esc(p.brandName)}</strong></a></td>
+      <td>${esc(p.name)}</td>
+      <td>${esc(cy[p.billingCycle] || p.billingCycle)}</td>
+      <td class="num">${p.priceCny !== null ? `¥${esc(String(p.priceCny))}` : (p.approxMonthlyCny ? `折约¥${esc(String(p.approxMonthlyCny))}/月` : '缺失')}</td>
+      <td class="num">${p.monthlyQuotaGb ? `${p.monthlyQuotaGb}GB/月` : p.totalQuotaGb ? `${p.totalQuotaGb}GB 总额` : '未注明'}</td>
+      <td>${p.isHistorical ? '<span class="badge badge-mismatch">历史归档</span>' : p.isLimitedPromo ? '<span class="badge badge-unknown">限时/限量</span>' : '<span style="font-size:13px;color:var(--jc-muted);">常规记录</span>'}</td>
+      <td class="num">${esc(p.sourceDate)}</td>
+    </tr>`).join('') || '<tr><td colspan="7">未找到匹配的价格记录。</td></tr>';
+  }
+  qIn?.addEventListener('input', render);
+  scopeSel?.addEventListener('change', render);
+</script>

@@ -1,0 +1,93 @@
+---
+import { getBreakEvenResearch } from '../lib/data';
+
+const research = getBreakEvenResearch();
+---
+
+<section class="section section-lab" aria-labelledby="choice-lab-heading">
+  <div class="container">
+    <div class="lab-banner-grid">
+      <div>
+        <div class="section-eyebrow">选择实验室 · 原创研究 01</div>
+        <h2 id="choice-lab-heading" class="section-title" style="color:#fff;">用几个月，年付才划算？</h2>
+        <p class="section-sub">
+          不要被“折合 ¥8.25/月”误导首次预算。在 1–12 个月区间内，当用户月需求不超过两档共同额度上限时，年付首次严格低于连续月付的临界月份为
+          <code style="background:#1E3A63;color:#CAFF66;padding:2px 8px;border-radius:6px;">floor(Y ÷ M) + 1</code>。
+        </p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin:20px 0 24px;">
+          <a href="/research/monthly-vs-annual/" class="btn btn-lime">阅读万字旗舰研究报告</a>
+          <a href="/tools/break-even/" class="btn btn-ghost-dark">打开付款临界点计算器</a>
+          <a href="/methodology/" class="btn btn-ghost-dark">查看复算脚本与口径</a>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>首批研究样本</th>
+                <th class="num">月付 (M)</th>
+                <th class="num">年付 (Y)</th>
+                <th class="num">共同月流量上限</th>
+                <th class="num">年付严格更省月份</th>
+              </tr>
+            </thead>
+            <tbody>
+              {research.samples.map((s: any) => (
+                <tr>
+                  <td><a href={`/brands/${s.brandId}/`} style="color:#CAFF66;font-weight:700;">{s.brandName}</a></td>
+                  <td class="num">¥{s.monthlyPrice}（{s.monthlyQuotaGb}GB）</td>
+                  <td class="num">¥{s.annualPrice}（{s.annualMonthlyQuotaGb}GB/月）</td>
+                  <td class="num">{s.commonQuotaCapGb}GB / 月</td>
+                  <td class="num"><strong style="color:#CAFF66;">第 {s.strictCheaperMonth} 个月</strong></td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p style="font-size:12.5px;color:#8FA8C9;margin:10px 0 0;">
+          口径说明：以上 5 组样本源自原始价格资料条件复算（不含未核实折扣，不假定月付与年付线路权益相同）；当用户月流量超过共同上限时，临界结论自动失效。
+        </p>
+      </div>
+
+      <!-- 右侧：原创翻页日历 + 青柠绿选择球深色数据面板视觉 -->
+      <div class="lab-visual-panel">
+        <svg viewBox="0 0 380 340" width="380" height="340" fill="none" role="img" aria-label="付款周期临界点翻页日历与青柠绿选择球图示">
+          <rect x="10" y="10" width="360" height="320" rx="20" fill="#172D4A" stroke="#2D4D79" stroke-width="1.5" />
+          <!-- 网格 -->
+          <g stroke="#28466F" stroke-width="1">
+            <line x1="36" y1="86" x2="344" y2="86" />
+            <line x1="36" y1="156" x2="344" y2="156" />
+            <line x1="36" y1="226" x2="344" y2="226" />
+          </g>
+          <!-- 翻页日历主体 -->
+          <rect x="64" y="46" width="166" height="170" rx="16" fill="#0E1F38" stroke="#3B6299" stroke-width="2" />
+          <rect x="64" y="46" width="166" height="44" rx="14" fill="#224BEE" />
+          <circle cx="104" cy="68" r="6" fill="#CAFF66" />
+          <circle cx="190" cy="68" r="6" fill="#CAFF66" />
+          <text x="147" y="73" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="700">BREAK-EVEN</text>
+          <line x1="64" y1="152" x2="230" y2="152" stroke="#27436B" stroke-width="2" />
+          <text x="147" y="168" text-anchor="middle" fill="#FFFFFF" font-size="70" font-weight="800">04</text>
+          <text x="147" y="200" text-anchor="middle" fill="#9BB3FF" font-size="13" font-weight="700">第 4 个月临界拐点</text>
+
+          <!-- 曲线与青柠球 -->
+          <path d="M 48 288 L 160 250 L 245 210 L 332 142" stroke="#5D84FF" stroke-width="4" stroke-linecap="round" />
+          <path d="M 48 228 L 332 228" stroke="#CAFF66" stroke-width="3.5" stroke-dasharray="8 6" />
+          <circle cx="204" cy="228" r="20" fill="#CAFF66" />
+          <circle cx="204" cy="228" r="30" stroke="#CAFF66" stroke-opacity="0.35" stroke-width="3" />
+          <text x="204" y="233" text-anchor="middle" fill="#102534" font-size="13" font-weight="800">拐点</text>
+
+          <text x="250" y="106" fill="#CAFF66" font-size="12" font-weight="700">月付累计 M×N</text>
+          <text x="250" y="128" fill="#B9CDE8" font-size="11.5">¥25 → ¥50 → ¥75 → ¥100</text>
+          <text x="250" y="254" fill="#FFFFFF" font-size="12" font-weight="700">年付首期 Y = ¥99</text>
+          <text x="250" y="274" fill="#9BB3FF" font-size="11">机场选择 · jichangchoice.com</text>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .lab-banner-grid { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.75fr); gap: 28px; align-items: center; }
+  .lab-visual-panel { display: flex; justify-content: center; }
+  @media (max-width: 1024px) { .lab-banner-grid { grid-template-columns: 1fr; } }
+</style>

@@ -1,0 +1,90 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { TOPIC_GROUPS, UTILITY_NAV, EXTRA_SECTIONS, FOOTER_LINKS } from '../../lib/navigation';
+import { getBrands, getClients } from '../../lib/data';
+
+const brands = getBrands();
+const clients = getClients();
+---
+
+<BaseLayout
+  title="HTML 网站地图 - 机场选择 JichangChoice"
+  description="机场选择全站公开页面完整目录索引：24 个 SEO 核心专题、13 个交互决策工具、34 家机场品牌档案、28 款客户端与知识库入口。"
+  canonicalPath="/sitemap/"
+  pageType="CollectionPage"
+  breadcrumbs={[{ name: '首页', href: '/' }, { name: '网站地图', href: '/sitemap/' }]}
+>
+  <section class="section" style="padding-top:28px;">
+    <div class="container">
+      <nav class="breadcrumbs"><a href="/">首页</a><span>/</span><span>HTML 网站地图</span></nav>
+      <h1 class="section-title" style="margin-bottom:24px;">全站目录与 HTML 网站地图</h1>
+
+      <div class="grid-3" style="margin-bottom:28px;">
+        {TOPIC_GROUPS.map((g) => (
+          <div class="card">
+            <h2>{g.title}（8 个专题）</h2>
+            <ul style="padding-left:18px;margin:10px 0 0;">
+              {g.items.map((it) => <li><a href={it.href}>{it.label}</a></li>)}
+            </ul>
+          </div>
+        ))}
+      </div>
+
+      <div class="grid-2" style="margin-bottom:28px;">
+        <div class="card">
+          <h2>核心工具与研究入口</h2>
+          <ul style="padding-left:18px;margin:10px 0 0;columns:2;">
+            {UTILITY_NAV.map((u) => <li><a href={u.href}>{u.label}</a></li>)}
+            {EXTRA_SECTIONS.map((e) => <li><a href={e.href}>{e.label}</a></li>)}
+            <li><a href="/research/monthly-vs-annual/">月付年付临界点研究</a></li>
+            <li><a href="/tools/break-even/">临界点计算器</a></li>
+            <li><a href="/tools/budget/">首次预算计算器</a></li>
+            <li><a href="/tools/multiplier/">流量倍率计算器</a></li>
+            <li><a href="/tools/one-time-lifespan/">一次性寿命计算器</a></li>
+            <li><a href="/tools/devices/">多设备核查器</a></li>
+            <li><a href="/tools/risk-check/">购前风险检查</a></li>
+            <li><a href="/tools/diagnostics/">故障诊断助手</a></li>
+            <li><a href="/tools/price-history/">价格历史查询</a></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h2>站点治理与扩展知识库</h2>
+          <ul style="padding-left:18px;margin:10px 0 0;columns:2;">
+            {FOOTER_LINKS.map((f) => <li><a href={f.href}>{f.label}</a></li>)}
+            <li><a href="/ai/short-drama/">AI 短剧专题</a></li>
+            <li><a href="/ai/chat/">AI 对话助手</a></li>
+            <li><a href="/ai/coding/">AI 编程工具</a></li>
+            <li><a href="/ai/office/">AI 办公自动化</a></li>
+            <li><a href="/ai/images/">AI 图像设计</a></li>
+            <li><a href="/ai/video/">AI 视频生成</a></li>
+            <li><a href="/ai/audio/">AI 语音音频</a></li>
+            <li><a href="/clients/windows/">Windows 客户端</a></li>
+            <li><a href="/clients/android/">Android 客户端</a></li>
+            <li><a href="/clients/ios/">iOS 客户端</a></li>
+            <li><a href="/clients/macos/">macOS 客户端</a></li>
+            <li><a href="/clients/linux/">Linux 客户端</a></li>
+            <li><a href="/clients/openwrt/">OpenWrt 客户端</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="card" style="margin-bottom:24px;">
+        <h2>全部 34 家机场品牌档案</h2>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;">
+          {brands.map((b) => (
+            <a href={b.canonicalUrl} class="badge badge-blue" style="padding:6px 12px;font-size:13px;">{b.name}</a>
+          ))}
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>全部 28 款代理客户端档案</h2>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;">
+          {clients.map((c) => (
+            <a href={c.canonicalUrl} class="badge badge-muted" style="padding:6px 12px;font-size:13px;">{c.name}</a>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

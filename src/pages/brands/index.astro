@@ -1,0 +1,96 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getBrands } from '../../lib/data';
+
+const brands = getBrands();
+const activeBrands = brands.filter((b) => !b.isHistorical);
+const historicalBrands = brands.filter((b) => b.isHistorical);
+---
+
+<BaseLayout
+  title="34 家机场品牌数据库与事实档案总索引 - 机场选择 JichangChoice"
+  description="浏览机场选择收录的全部 34 家机场品牌实体档案：按原始目录顺序呈现套餐数量、线路协议、客户端兼容、实测证据与商业冲突披露，历史归档品牌严格隔离。"
+  canonicalPath="/brands/"
+  pageType="CollectionPage"
+  breadcrumbs={[{ name: '首页', href: '/' }, { name: '品牌数据库', href: '/brands/' }]}
+>
+  <section class="section" style="padding-top:28px;">
+    <div class="container">
+      <nav class="breadcrumbs"><a href="/">首页</a><span>/</span><span>品牌数据库</span></nav>
+      <div class="section-head">
+        <div>
+          <div class="section-eyebrow">统一实体库 · 共 {brands.length} 家品牌</div>
+          <h1 class="section-title" style="font-size:clamp(26px,3.2vw,38px);">机场品牌数据库（34 家完整档案）</h1>
+          <p class="section-sub">
+            按品牌总索引顺序展示，不代表性能排名。价格与额度整理自原始品牌资料，实时在售状态以各官网为准；按个人条件筛选请使用三态条件筛选器。
+          </p>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <a href="/selector/" class="btn btn-primary">按条件筛选</a>
+          <a href="/compare/" class="btn btn-secondary">多套餐对比</a>
+        </div>
+      </div>
+
+      <h2 style="font-size:21px;margin:0 0 14px;">一、现行候选品牌档案（{activeBrands.length} 家）</h2>
+      <div class="table-wrap" style="margin-bottom:32px;">
+        <table>
+          <thead>
+            <tr>
+              <th class="num">序号</th>
+              <th>品牌名称</th>
+              <th class="num">套餐记录</th>
+              <th>线路与协议摘要</th>
+              <th>客户端与订阅</th>
+              <th>实测证据</th>
+            </tr>
+          </thead>
+          <tbody>
+            {activeBrands.map((b) => (
+              <tr>
+                <td class="num">#{String(b.indexOrder).padStart(2, '0')}</td>
+                <td>
+                  <a href={b.canonicalUrl}><strong>{b.name}</strong></a>
+                  {b.slug === 'guangsuyun' && <span class="badge badge-lime" style="margin-left:6px;">第一主推</span>}
+                  {b.tier === 'conflict_review' && <span class="badge badge-unknown" style="margin-left:6px;">排位待复核</span>}
+                </td>
+                <td class="num">{b.planCount} 档</td>
+                <td style="font-size:13px;color:var(--jc-muted);">{b.networkSummary.slice(0, 68)}{b.networkSummary.length > 68 ? '…' : ''}</td>
+                <td style="font-size:13px;">{b.supportsClash === 'supported' ? '含 Clash/第三方' : b.supportsProprietary === 'supported' ? '自研/待核第三方' : '待确认'}</td>
+                <td>
+                  {b.evidenceIds.length > 0 ? (
+                    <a href={`${b.canonicalUrl}#evidence`} class="badge badge-match">{b.evidenceIds.length} 张快照</a>
+                  ) : (
+                    <span class="badge badge-muted">暂无快照</span>
+                  )}
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <h2 style="font-size:21px;margin:0 0 12px;">二、历史归档品牌（{historicalBrands.length} 家 · 不纳入在售比较）</h2>
+      <div class="notice-warn" style="margin-bottom:14px;">
+        以下 4 家品牌在原始资料中明确归类为历史档案，缺少现行在售与运营核验依据。本站保留其历史档案以供检索追溯，但默认关闭其推广入口并从在售筛选中排除。
+      </div>
+      <div class="grid-4">
+        {historicalBrands.map((b) => (
+          <a href={b.canonicalUrl} class="card" style="display:block;text-decoration:none;color:inherit;">
+            <span class="badge badge-mismatch" style="margin-bottom:8px;">历史归档</span>
+            <h3 style="margin:0 0 6px;color:var(--jc-ink);">{b.name}</h3>
+            <p style="font-size:13px;margin:0;">{b.planCount} 条历史价格记录 · {b.evidenceIds.length > 0 ? `含 ${b.evidenceIds.length} 张历史测速图` : '无现行核验'}</p>
+          </a>
+        ))}
+      </div>
+      <div class="card" style="margin-top:28px;background:#FAFBFD;">
+        <h2 style="font-size:19px;margin:0 0 10px;">如何使用这 34 家品牌档案进行独立消费决策？</h2>
+        <p style="font-size:14.5px;color:var(--jc-ink);margin:0;line-height:1.78;">
+          本目录序号仅继承原始品牌总索引的初始展示顺序，不代表速度排名、稳定性名次或编辑综合打分。建议按三步使用：首先点击进入目标品牌档案，核查实际首付金额、流量重置口径（月度重置 vs 全年总量 vs 一次性总量）、设备限制与客户端开放范围；其次对含实测快照的品牌核对测试时间、运营商后端与异常节点记录；最后将候选档位放入<a href="/selector/">三态条件筛选器</a>或<a href="/compare/">多套餐方案对比器</a>，用你自己的首次预算与每月计费流量检验是否真正匹配。
+        </p>
+        <p style="font-size:13.5px;color:var(--jc-muted);margin:10px 0 0;">
+          延伸核查：<a href="/pricing/">机场价格总览</a> · <a href="/deals/">优惠码与折扣核查</a> · <a href="/reviews/">评测方法与 24 张证据解读</a> · <a href="/disclosure/">商业关系与冲突披露</a>
+        </p>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,61 @@
+# Apache 静态部署参考配置 (.htaccess)
+# 适用站点：https://jichangchoice.com/
+# 说明：请确认虚拟主机已启用 AllowOverride All、mod_rewrite、mod_headers、mod_deflate、mod_expires、mod_mime
+
+DirectoryIndex index.html
+Options -Indexes
+
+# 1. Pagefind WebAssembly 与现代静态资源 MIME
+<IfModule mod_mime.c>
+  AddType application/wasm .wasm
+  AddType image/webp .webp
+  AddType application/json .json
+  AddType text/xml .xml
+</IfModule>
+
+# 2. 规范域名与 HTTPS 重定向（禁用将所有未知路径重写为首页 200 的 SPA 规则）
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # 强制 HTTPS
+  RewriteCond %{HTTPS} !=on
+  RewriteRule ^ https://jichangchoice.com%{REQUEST_URI} [R=301,L]
+
+  # 统一去 www 至主域名
+  RewriteCond %{HTTP_HOST} ^www\.jichangchoice\.com$ [NC]
+  RewriteRule ^ https://jichangchoice.com%{REQUEST_URI} [R=301,L]
+</IfModule>
+
+# 3. 真实 404 页面（返回 HTTP 404，严禁返回 200）
+ErrorDocument 404 /404.html
+
+# 4. 安全响应头（严禁在此对正式站设置 X-Robots-Tag: noindex）
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+
+  <FilesMatch "^robots\.txt$">
+    Header set Cache-Control "public, max-age=300, must-revalidate"
+  </FilesMatch>
+  <FilesMatch "^(sitemap|rss)\.xml$">
+    Header set Cache-Control "public, max-age=0, must-revalidate"
+  </FilesMatch>
+</IfModule>
+
+# 5. 静态资源缓存
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/html "access plus 5 minutes"
+  ExpiresByType text/css "access plus 1 year"
+  ExpiresByType application/javascript "access plus 1 year"
+  ExpiresByType application/wasm "access plus 1 week"
+  ExpiresByType image/webp "access plus 30 days"
+  ExpiresByType image/svg+xml "access plus 30 days"
+</IfModule>
+
+# 6. Gzip 压缩
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css application/javascript application/json application/xml image/svg+xml application/wasm
+</IfModule>

@@ -1,0 +1,27 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="隐私政策与本地计算声明 - 机场选择 JichangChoice"
+  description="机场选择隐私政策：所有筛选器、对比器、流量与临界点计算器均在浏览器本地运行，不上传个人需求，不收集任何订阅链接、账号密码或节点密钥。"
+  canonicalPath="/privacy/"
+  pageType="WebPage"
+  breadcrumbs={[{ name: '首页', href: '/' }, { name: '隐私政策', href: '/privacy/' }]}
+>
+  <section class="section" style="padding-top:28px;">
+    <div class="container">
+      <nav class="breadcrumbs"><a href="/">首页</a><span>/</span><span>隐私政策</span></nav>
+      <div class="prose" style="max-width:80ch;">
+        <h1>隐私政策与零凭据收集声明</h1>
+        <p>机场选择（JichangChoice）是一个静态构建的消费决策知识门户。我们严格执行最小化数据原则：</p>
+        <ul>
+          <li><strong>本地运算</strong>：条件筛选器、多套餐对比器、流量估算器、临界点计算器、风险清单与故障诊断助手全部在你的浏览器本地运行，不会把你输入的预算、流量或使用习惯上传至任何后端服务器。</li>
+          <li><strong>严禁收集敏感凭据</strong>：本站绝不要求、也不提供任何输入框收集用户的个人机场订阅链接、登录账号、密码、支付凭据或节点密钥。</li>
+          <li><strong>第三方外链</strong>：当你主动点击本站标注的官方软件入口或推广链接跳转至第三方站点后，你与该第三方站点的交互受其独立隐私政策约束。</li>
+          <li><strong>公开产物脱敏</strong>：本站构建与发布流程内置自动化隐私审计脚本，确保任何内部原始资料、测试日志或未脱敏私有信息不会进入公开静态目录。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

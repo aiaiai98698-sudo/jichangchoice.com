@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-12-26",
+  "primarySite": {
+    "domain": "jichangchoice.com",
+    "canonicalOrigin": "https://jichangchoice.com/",
+    "brandZh": "机场选择",
+    "brandEn": "JichangChoice",
+    "shortCode": "JC",
+    "positioning": "需求驱动的机场消费决策、条件筛选、付款周期研究与客户端兼容门户",
+    "primaryCommercialBrand": "guangsuyun",
+    "contactTelegram": "@XXFF555333",
+    "visualTheme": "Choice Track（选择轨道：#224BEE + #CAFF66 + 透明浅蓝亚克力分岔轨）"
+  },
+  "adjacentSites": [
+    {
+      "domain": "airporttop.com",
+      "brandZh": "顶级机场",
+      "positioning": "综合排行榜、多维评价、排名变化与榜单研究",
+      "localCorpusAccess": false,
+      "crossSiteTextAuditStatus": "NOT_RUN",
+      "notes": "按授权隔离原则不访问无关站点目录；在视觉、关键词意图与内容框架上执行严格差异化隔离。"
+    }
+  ]
+}

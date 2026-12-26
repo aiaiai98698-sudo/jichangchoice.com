@@ -1,0 +1,9 @@
+{
+  "generatedAt": "2026-12-26",
+  "internalPagesSampled": 128,
+  "exactDuplicateCount": 0,
+  "highOverlapCount": 0,
+  "crossSiteAuditStatus": "NOT_RUN",
+  "status": "PASS",
+  "highOverlapPairs": []
+}

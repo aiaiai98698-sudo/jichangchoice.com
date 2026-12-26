@@ -1,0 +1,4 @@
+checkDate,brandId,planId,previousPrice,currentPrice,changeStatus,note
+2026-12-26,guangsuyun,guangsuyun-plan-1,25,25,unchanged,基线快照已锁定
+2026-12-26,guangsuyun,guangsuyun-plan-6,99,99,unchanged,基线快照已锁定
+2026-12-26,guangsuyun,guangsuyun-plan-7,147,147,unchanged,基线快照已锁定

@@ -1,0 +1,780 @@
+{
+  "generatedAt": "2026-12-26",
+  "algorithm": "normalized-cjk-sha256 + 8-gram-shingling-jaccard",
+  "threshold": 0.55,
+  "crossSiteAuditStatus": "NOT_RUN",
+  "crossSiteReason": "按严格授权隔离策略未读取外部站点正文语料，严禁虚构跨站通过率。",
+  "internalPagesSampled": 128,
+  "exactDuplicates": [],
+  "highOverlapPairs": [],
+  "pages": [
+    {
+      "url": "/about/",
+      "charCount": 394,
+      "sha256": "ea4d7b6848660b12cb3de3a7826c2ce7e6b24133889936915400db87b742b489",
+      "shingleCount": 194
+    },
+    {
+      "url": "/ai-network/",
+      "charCount": 16275,
+      "sha256": "85485e66301520edadd841f4eb3594b52f4efacf0cede1593331d302cb0ce6f0",
+      "shingleCount": 7783
+    },
+    {
+      "url": "/ai/audio/",
+      "charCount": 595,
+      "sha256": "a8cfb2086ce1e67b8c273c6714413e85a2d6a8ad3c62e2cb44139439ddf25a02",
+      "shingleCount": 275
+    },
+    {
+      "url": "/ai/chat/",
+      "charCount": 3263,
+      "sha256": "76c724e937fa235a0ea42524da21df2e36c8cc84b9a2c9f47b33b02498bfb4f6",
+      "shingleCount": 1299
+    },
+    {
+      "url": "/ai/coding/",
+      "charCount": 1440,
+      "sha256": "3fb2bff086c2096bb16f854a538dd9fab22c5fd3acd0df75c56dbc1e4892e568",
+      "shingleCount": 610
+    },
+    {
+      "url": "/ai/images/",
+      "charCount": 1119,
+      "sha256": "0da14c93e71cb7ccf4f4db9898d50bc7164c2148ede8478d6ea4cd87e2190367",
+      "shingleCount": 466
+    },
+    {
+      "url": "/ai/",
+      "charCount": 3183,
+      "sha256": "463dd4e4b13c97d0b355453eda244ed21864cf2ffbdefe9331dbea44bf5e4817",
+      "shingleCount": 1548
+    },
+    {
+      "url": "/ai/office/",
+      "charCount": 951,
+      "sha256": "7f3c4a353a791a2ed3a6ed6be0c1b7c039aaab86f373d4351ff192479a75c8e4",
+      "shingleCount": 409
+    },
+    {
+      "url": "/ai/short-drama/",
+      "charCount": 4843,
+      "sha256": "055e1fef65571bc1dbde025896f7f559d6f8e3b1c2d448c7f9abdac7b050b8e0",
+      "shingleCount": 2027
+    },
+    {
+      "url": "/ai/video/",
+      "charCount": 921,
+      "sha256": "a75f869b917926bc7b11c580d23bcb6a53fcf88911138169eb7d6d0f55c53f3f",
+      "shingleCount": 395
+    },
+    {
+      "url": "/backup/",
+      "charCount": 9941,
+      "sha256": "c0fa03c8cbf1f4f34a833f2828d240a7923cb2f67cdb7bfeaaa819aedae8dd5c",
+      "shingleCount": 4838
+    },
+    {
+      "url": "/beginners/",
+      "charCount": 18852,
+      "sha256": "5220a89b9eb62459579d18ab66bd21410d21f24f4291ebb0ac6e6f6d988a2afc",
+      "shingleCount": 9299
+    },
+    {
+      "url": "/brands/breezenet/",
+      "charCount": 8007,
+      "sha256": "6c094d67ef9bbfdd8d6d0890fcbc408ed187c8a0fe1ffa1fc1e9781dc62d7b57",
+      "shingleCount": 3832
+    },
+    {
+      "url": "/brands/civetnet/",
+      "charCount": 1701,
+      "sha256": "4797188aa46b265c5797245cabc6e03d3b33963cc087a857561b9f3fed7426ac",
+      "shingleCount": 793
+    },
+    {
+      "url": "/brands/dalaoyun/",
+      "charCount": 6330,
+      "sha256": "8e2d7e2528a3c434fe6229416b7b2b161adf819e7f52b3f477f539740e1be49c",
+      "shingleCount": 3034
+    },
+    {
+      "url": "/brands/edgenova/",
+      "charCount": 1520,
+      "sha256": "fdbccef359029076b56ccfeea5321a23ff1658a5501cb7b707cae6407a4b811b",
+      "shingleCount": 694
+    },
+    {
+      "url": "/brands/ermaoyun/",
+      "charCount": 7818,
+      "sha256": "850bdb04540a395930f1cfc86af70ec6569cc819b381585e5a08f64fd5189096",
+      "shingleCount": 3770
+    },
+    {
+      "url": "/brands/firefly/",
+      "charCount": 2102,
+      "sha256": "72bbbe63f611b791f488823e69482dd2134f2ccfa78f3c8443b44206a861a592",
+      "shingleCount": 897
+    },
+    {
+      "url": "/brands/flashleap/",
+      "charCount": 1402,
+      "sha256": "3d5dc95d226a194f215f61c4768ae025cf6694f8816aa9a1d9dfbc258808e29f",
+      "shingleCount": 647
+    },
+    {
+      "url": "/brands/flycat/",
+      "charCount": 8157,
+      "sha256": "1c8e046012290feeb818d5795b41717d1f4c743718408e9facb55f7c69c0b3dd",
+      "shingleCount": 3858
+    },
+    {
+      "url": "/brands/globalcloud/",
+      "charCount": 1840,
+      "sha256": "6cc671974c1ea9b030975bf46587de85be9c8730576e9cffc48f8218f6a9e0f8",
+      "shingleCount": 857
+    },
+    {
+      "url": "/brands/guangnianti/",
+      "charCount": 6499,
+      "sha256": "df306313a8f25a0709a3b343a6626388fa76f6dc800f06031122f98ec2b6cea6",
+      "shingleCount": 3120
+    },
+    {
+      "url": "/brands/guangsuyun/",
+      "charCount": 17219,
+      "sha256": "a646622cc207d309b5e54dd87623534a1c47ede85717063e9ba9536b6b918df7",
+      "shingleCount": 8185
+    },
+    {
+      "url": "/brands/huanqiuti/",
+      "charCount": 1121,
+      "sha256": "b70a580459f11a54bcb588999020ec0cf26bbe40f1e6a2f2aab6e3f66faaf6f6",
+      "shingleCount": 510
+    },
+    {
+      "url": "/brands/",
+      "charCount": 1873,
+      "sha256": "085d2d035b121ee26d7cf03c30976b924a13811e26cfec764c78b7046b409715",
+      "shingleCount": 791
+    },
+    {
+      "url": "/brands/invisible/",
+      "charCount": 7564,
+      "sha256": "3c174ac6f764f0778a5e8105b80ba1e2982917fc678480f7beb45d623151edc3",
+      "shingleCount": 3614
+    },
+    {
+      "url": "/brands/jilianyun/",
+      "charCount": 6754,
+      "sha256": "8a8219cd13b90839700d7ee71207663e7ceb6e16b2c4332da388c5eedf99deef",
+      "shingleCount": 3243
+    },
+    {
+      "url": "/brands/kexinyun/",
+      "charCount": 7267,
+      "sha256": "c823425621a950ea97b9c53db48050b667ce53548940e02daeead412d93490e9",
+      "shingleCount": 3449
+    },
+    {
+      "url": "/brands/kuaili/",
+      "charCount": 7706,
+      "sha256": "c629bc54330643a4b073975afe3f9fabb6d0ab549fd739cb54887170346a105a",
+      "shingleCount": 3632
+    },
+    {
+      "url": "/brands/lingdongcloud/",
+      "charCount": 1852,
+      "sha256": "72eceeccd43f95bebd664b86631576b977cb664e992ef9218bf0c600c3923011",
+      "shingleCount": 849
+    },
+    {
+      "url": "/brands/liulianyun/",
+      "charCount": 1140,
+      "sha256": "1e7e263d852a548e989515f107520e6655493c1f40f250e497372180143a081d",
+      "shingleCount": 529
+    },
+    {
+      "url": "/brands/roxi/",
+      "charCount": 1565,
+      "sha256": "4467f6eb3a9ed711a63f7582621f2a4a653553aa8246d316af5c0d1d994f2e58",
+      "shingleCount": 681
+    },
+    {
+      "url": "/brands/shandianshu/",
+      "charCount": 1096,
+      "sha256": "557dde44762a3d8908855600ae66e5430dc3d8e2fb6d29b8356984210528b31b",
+      "shingleCount": 509
+    },
+    {
+      "url": "/brands/shenxing/",
+      "charCount": 1165,
+      "sha256": "59ecc5080124cba21143cbc9be1ceeddd4b146fb42f8b3105b2659e329e6225e",
+      "shingleCount": 535
+    },
+    {
+      "url": "/brands/sogoyun/",
+      "charCount": 1829,
+      "sha256": "ad05bbdf2e8646780a3e163c4891e72cfbe466941af7b34b566db8e1a91d60f3",
+      "shingleCount": 848
+    },
+    {
+      "url": "/brands/speedworld/",
+      "charCount": 6847,
+      "sha256": "0380a498e84f559758218fdab0902b0a4f00b30536d3383cc8a589a3ed09eb81",
+      "shingleCount": 3260
+    },
+    {
+      "url": "/brands/tiziyun/",
+      "charCount": 1181,
+      "sha256": "d32f68fbde2b2a8f084334148a4d53318fc1eb684cbb2e4d29b104bc515687ac",
+      "shingleCount": 546
+    },
+    {
+      "url": "/brands/twilight/",
+      "charCount": 8997,
+      "sha256": "bc465648b446b2d89e7d383240ad5ffeb990dcd42afd9dd49b567802c31e56d7",
+      "shingleCount": 4255
+    },
+    {
+      "url": "/brands/u1s1/",
+      "charCount": 7311,
+      "sha256": "1b4cadc24f469048587b343f66f8a427a00c0e41c272d92544a27b32f47c190e",
+      "shingleCount": 3448
+    },
+    {
+      "url": "/brands/wavenet/",
+      "charCount": 1672,
+      "sha256": "7176b5551ca6d8f18995371f49341d2ba49eaafa5a80e89c76914cb01fec9d3b",
+      "shingleCount": 758
+    },
+    {
+      "url": "/brands/weitu/",
+      "charCount": 8434,
+      "sha256": "981557a8a8e40d4f5c4193bba877fd0dfa06dc95af5b8d6e67f122b6d57ad29b",
+      "shingleCount": 3994
+    },
+    {
+      "url": "/brands/worryfree/",
+      "charCount": 1823,
+      "sha256": "8a36c7759e1fdec34f991f2bdbef947c2faa5fddc314ea92065f2552fcdd21f8",
+      "shingleCount": 835
+    },
+    {
+      "url": "/brands/xiaoming-cloud/",
+      "charCount": 1535,
+      "sha256": "a532662e940a98731f854dcd8d33a968b9453008017b9910379376a6c24e29e8",
+      "shingleCount": 709
+    },
+    {
+      "url": "/brands/xingdaomeng/",
+      "charCount": 7834,
+      "sha256": "7aa4409f57c111ffee898ad4c1cfe3c0e92f93939256bb242ac184cc76fe64c7",
+      "shingleCount": 3796
+    },
+    {
+      "url": "/brands/yifanyun/",
+      "charCount": 1807,
+      "sha256": "04a4ace73e0f516b6ee48ce41f10ab7a88abe1a2054782fa8a6c1325d649e365",
+      "shingleCount": 823
+    },
+    {
+      "url": "/brands/yunjiexian/",
+      "charCount": 1149,
+      "sha256": "04b3ca18a60b573f26c1b4c2b89d610900af6d8428c15deabdac5bc087a3c9aa",
+      "shingleCount": 530
+    },
+    {
+      "url": "/brands/yuzoucloud/",
+      "charCount": 1341,
+      "sha256": "bba6a2d0f80bc47e4e81cd2fa8d0be3788a4f552bbf9329416f1ae2243e743f1",
+      "shingleCount": 638
+    },
+    {
+      "url": "/budget/",
+      "charCount": 18576,
+      "sha256": "017010b3b2dce0d8eccca626bafa86f4b58a4fd811729e65d7966d26fe73f5f0",
+      "shingleCount": 9063
+    },
+    {
+      "url": "/clash/",
+      "charCount": 21022,
+      "sha256": "c7a826161376d4920674e74a7c152732d5a8e064d229e203876bec8f33162920",
+      "shingleCount": 9830
+    },
+    {
+      "url": "/clients/android/",
+      "charCount": 1968,
+      "sha256": "7af6cbf6e927a0732cbf73afd18a05422c336ead732a58632b4271bd33f0d43a",
+      "shingleCount": 747
+    },
+    {
+      "url": "/clients/clash-meta-for-android/",
+      "charCount": 710,
+      "sha256": "dc03ac9ad08c10a4fdfa7d890216cfe19b802fec773732613620369360a15d1c",
+      "shingleCount": 295
+    },
+    {
+      "url": "/clients/clash-mi/",
+      "charCount": 652,
+      "sha256": "0157e24741f48175b0ded9251b095ddfbaf448efed2437726004443203ff76f6",
+      "shingleCount": 297
+    },
+    {
+      "url": "/clients/clash-nyanpasu/",
+      "charCount": 639,
+      "sha256": "635f81230f28c88ad6b792f5f1de6b7448b09914c57133418367d47d4699aacb",
+      "shingleCount": 283
+    },
+    {
+      "url": "/clients/clash-party/",
+      "charCount": 707,
+      "sha256": "f7f81fe37da483da7f65904f89eb1a8889b222c57280074b6a893b0f87c97499",
+      "shingleCount": 295
+    },
+    {
+      "url": "/clients/clash-verge-rev/",
+      "charCount": 705,
+      "sha256": "02d03730a42f06b80590dae2a81fc44c08c2c6ec22871dfbe28fdb9ba5853dcd",
+      "shingleCount": 319
+    },
+    {
+      "url": "/clients/flclash/",
+      "charCount": 701,
+      "sha256": "702709380b744d25e25039bcf9471e6c8562daaadfbcf38f8cf1717c61e4d340",
+      "shingleCount": 332
+    },
+    {
+      "url": "/clients/hiddify/",
+      "charCount": 658,
+      "sha256": "026f1666fcf3509a9fd2b4fbc3d62b55715b612d2eb3efeba1b618052c1d0072",
+      "shingleCount": 310
+    },
+    {
+      "url": "/clients/homeproxy/",
+      "charCount": 687,
+      "sha256": "cc605434bae45d688e37356ce4e56b193fc3a1533522f238d225d77bf68c2bd2",
+      "shingleCount": 290
+    },
+    {
+      "url": "/clients/",
+      "charCount": 2866,
+      "sha256": "503d44be64002561f634b00065791f4c790d2dae13c74109ffc8f432b2deb98d",
+      "shingleCount": 1172
+    },
+    {
+      "url": "/clients/ios/",
+      "charCount": 2569,
+      "sha256": "915bd8a5f23d3cc79ed3a5d2071160d5b367991f9ecb4072893db1434d9559a9",
+      "shingleCount": 917
+    },
+    {
+      "url": "/clients/karing/",
+      "charCount": 693,
+      "sha256": "5e590d704425b4de287743f4e6204e9edcda6c29103d502e0ea87c50308c5de7",
+      "shingleCount": 310
+    },
+    {
+      "url": "/clients/linux/",
+      "charCount": 2430,
+      "sha256": "1c59484acc8c9e2930897e7bd8c1ce78c8c2d83bfc07cda3c5daea729384be9f",
+      "shingleCount": 874
+    },
+    {
+      "url": "/clients/macos/",
+      "charCount": 2836,
+      "sha256": "01219dc5340db57050da23b8dad874b40913a16b9138c8ccea4989a98a688b56",
+      "shingleCount": 1050
+    },
+    {
+      "url": "/clients/nekobox-android/",
+      "charCount": 666,
+      "sha256": "3ee962683e4c207674dda3ed964ed92b152a49a6beb31285ecec3fb5305ebd36",
+      "shingleCount": 306
+    },
+    {
+      "url": "/clients/nikki/",
+      "charCount": 646,
+      "sha256": "a2b52397801a5f190580ea1109aedf9fb05f99ffbaf4d3c0a6f046fdcb7ce813",
+      "shingleCount": 293
+    },
+    {
+      "url": "/clients/oneclick/",
+      "charCount": 669,
+      "sha256": "ff0b9142df00453732454fd892fcf49bc833c4ced6676442dbb50661ec34b194",
+      "shingleCount": 295
+    },
+    {
+      "url": "/clients/openclash/",
+      "charCount": 623,
+      "sha256": "adb8d393077ecf16a3dac766a8f636f8494cae009f48e7e48d3f5c38ffc73c97",
+      "shingleCount": 300
+    },
+    {
+      "url": "/clients/openwrt/",
+      "charCount": 1194,
+      "sha256": "1f3c7b14e9fbf436004701c9744a6c8084ed5f88c644ec1dc6471d61f0c2a6ff",
+      "shingleCount": 492
+    },
+    {
+      "url": "/clients/passwall2/",
+      "charCount": 640,
+      "sha256": "8f1fd8b9d072fbac5b9c930887b006528ab59bf4cb14878d1eb0693f2cbe3062",
+      "shingleCount": 285
+    },
+    {
+      "url": "/clients/potatso/",
+      "charCount": 654,
+      "sha256": "faae77d5149cc09eb2888e232307da9f0d2576f8cfc66baf383c5d9b2b156896",
+      "shingleCount": 317
+    },
+    {
+      "url": "/clients/quantumult-x/",
+      "charCount": 661,
+      "sha256": "fd896993401e803485f3f81a5c746be3009239919dee87cfa4e3804cda99a167",
+      "shingleCount": 291
+    },
+    {
+      "url": "/clients/shadowrocket/",
+      "charCount": 682,
+      "sha256": "8974ddf074050202393c894227d755503befafa27b8f574f47e5c6a142f69377",
+      "shingleCount": 297
+    },
+    {
+      "url": "/clients/sing-box-android/",
+      "charCount": 648,
+      "sha256": "5a1aa0ce03cde00b31811299f899c0f95813a224a37b47554cfe05d16d624dde",
+      "shingleCount": 282
+    },
+    {
+      "url": "/clients/sing-box-desktop/",
+      "charCount": 726,
+      "sha256": "bb9333cb51ef32a89c8103aa53f6444266cf7324f71c99d4dc66e59a67500bf8",
+      "shingleCount": 310
+    },
+    {
+      "url": "/clients/sing-box-ios/",
+      "charCount": 676,
+      "sha256": "27474dd6a3349f42495a8f69d44cf65aa58d57f651fee1485fee184201267888",
+      "shingleCount": 322
+    },
+    {
+      "url": "/clients/sing-box-macos/",
+      "charCount": 640,
+      "sha256": "128d4ad1f72b9002c8e28a6ff0a1471ca55801ee652582e325c67843e47b4698",
+      "shingleCount": 296
+    },
+    {
+      "url": "/clients/stash/",
+      "charCount": 624,
+      "sha256": "a66cd4b1f5a6bf78c7fe425b89bfc287503f01285b5692e299730ebc9639da51",
+      "shingleCount": 283
+    },
+    {
+      "url": "/clients/streisand/",
+      "charCount": 644,
+      "sha256": "a48d7edb0612f3e2367ac6c4adeabb9ce1d98cdd33f6321117253d7b87157d83",
+      "shingleCount": 312
+    },
+    {
+      "url": "/clients/surge-ios/",
+      "charCount": 588,
+      "sha256": "dbd1a44eff15547ee846c87958442d7d96f376de1b4c16e1cec709685a1f388c",
+      "shingleCount": 270
+    },
+    {
+      "url": "/clients/surge-mac/",
+      "charCount": 593,
+      "sha256": "c93b9286a39b314fddab0f5ab6819914c7ddee4f753a30a81c4d8b6fc482c1bb",
+      "shingleCount": 271
+    },
+    {
+      "url": "/clients/v2raya/",
+      "charCount": 688,
+      "sha256": "b7e24a3692ae473555a4a96123daaee2457ca09b304d6fe2030d6da467e8433b",
+      "shingleCount": 303
+    },
+    {
+      "url": "/clients/v2rayn/",
+      "charCount": 624,
+      "sha256": "f45f1405a1f01ea338982deae50bcf5b6cc2e92bc0a615d3062653b56c6eef70",
+      "shingleCount": 283
+    },
+    {
+      "url": "/clients/v2rayng/",
+      "charCount": 605,
+      "sha256": "b0c07bba6b97be65da5e04e62f614fa55654bd4208a38cd60c5786f9d27ab829",
+      "shingleCount": 291
+    },
+    {
+      "url": "/clients/windows/",
+      "charCount": 2673,
+      "sha256": "526e0f756e63acf99c32ff075312834250192c3ee0b445e1ba3dffb390659138",
+      "shingleCount": 995
+    },
+    {
+      "url": "/compare/flycat-vs-breezenet/",
+      "charCount": 2416,
+      "sha256": "bc0faa7a06b4fe7b4b0eccdc5ea98a93868a24112f056dbcc936699bc7d32251",
+      "shingleCount": 1178
+    },
+    {
+      "url": "/compare/guangsuyun-vs-twilight/",
+      "charCount": 2725,
+      "sha256": "d70585434e4fe4f1a0981c2becf38641441da975a7f88da1889da616d68a48bf",
+      "shingleCount": 1345
+    },
+    {
+      "url": "/compare/guangsuyun-vs-xingdaomeng/",
+      "charCount": 2479,
+      "sha256": "a88665c3418f09f604f360d344c978659580a1b94c0a7ea4c332cfaf22eada78",
+      "shingleCount": 1210
+    },
+    {
+      "url": "/compare/",
+      "charCount": 10233,
+      "sha256": "f1ba111f848bee7af4cc3b1dd4450af3cbe69e78fd4846364fc033ce2a441965",
+      "shingleCount": 2419
+    },
+    {
+      "url": "/compare/jilianyun-vs-guangnianti/",
+      "charCount": 2109,
+      "sha256": "516a5966791b106ad965ccdbfe17ad1b661376f0b8257a07fb76224b1fc3696d",
+      "shingleCount": 1030
+    },
+    {
+      "url": "/contact/",
+      "charCount": 186,
+      "sha256": "3c1384a05c7f7058e4597cb431ab7a0caaf3dc6b94493191725e559eb00bedef",
+      "shingleCount": 90
+    },
+    {
+      "url": "/deals/",
+      "charCount": 10307,
+      "sha256": "ac871934601d758dc5cf3b8c2bc9a6f992a733b8b92cd79b93adf9f460ff237f",
+      "shingleCount": 4858
+    },
+    {
+      "url": "/disclosure/",
+      "charCount": 1312,
+      "sha256": "da336ad9961e9ca7c06ecdde5ca2d5fe4a0c615a967538a3f9bdb114dd7093d3",
+      "shingleCount": 588
+    },
+    {
+      "url": "/evidence/",
+      "charCount": 3678,
+      "sha256": "84ceff81ddb55a5bb4c5990e9b0ff1e0988b286334fd5d94233286bc92b6b1dc",
+      "shingleCount": 852
+    },
+    {
+      "url": "/guide/choosing-an-airport/",
+      "charCount": 18417,
+      "sha256": "5f6014a14517b5a4e54dcbb6571e4c3c57680701486c084a24ea6e1236ab3078",
+      "shingleCount": 9060
+    },
+    {
+      "url": "/high-data/",
+      "charCount": 10376,
+      "sha256": "230eb42165405e76f7b85b6ba5e7444125562ad74bf9f213a13b89bd8c084563",
+      "shingleCount": 5074
+    },
+    {
+      "url": "/",
+      "charCount": 5210,
+      "sha256": "edb5c88e918b7fb871fc97ffdc28cff9038d52c04f1271ebfc9bd1474f1209fa",
+      "shingleCount": 2509
+    },
+    {
+      "url": "/methodology/",
+      "charCount": 794,
+      "sha256": "be0da4d1c0c138db843a84e4bb6d7ba13deff5321022bd0fdc57fc7bfff51d49",
+      "shingleCount": 394
+    },
+    {
+      "url": "/monthly/",
+      "charCount": 11263,
+      "sha256": "6a1c32d7bc70264795bb5838ccddfb519af8958d6c7048c92e8b2eb85b897ed6",
+      "shingleCount": 5509
+    },
+    {
+      "url": "/multi-device/",
+      "charCount": 13845,
+      "sha256": "8c774266b97327638d2f491bea2470d1861fcaa659e144cd12e6ad77bca921cf",
+      "shingleCount": 6806
+    },
+    {
+      "url": "/network/",
+      "charCount": 860,
+      "sha256": "04c16cd8444f9127a1bad0918fe40536d673ac9a1e42a1b259af022f5e316a2a",
+      "shingleCount": 426
+    },
+    {
+      "url": "/plans/",
+      "charCount": 25367,
+      "sha256": "b6b9a2c0d59673014303aa3ebb7cdd5f613557e0de23d7dcafe64b4b8a0aa826",
+      "shingleCount": 12317
+    },
+    {
+      "url": "/pricing/",
+      "charCount": 11126,
+      "sha256": "a215c07d836b38de02dfb986b9bd90877b2dafdc219e6733480151dd21e1d12e",
+      "shingleCount": 5495
+    },
+    {
+      "url": "/privacy/",
+      "charCount": 299,
+      "sha256": "4202de9ebd30875a204ee1b38f24cac911388a0aa6c08acbfdde414b82b98335",
+      "shingleCount": 146
+    },
+    {
+      "url": "/research/",
+      "charCount": 570,
+      "sha256": "74a9ce3203a7b8260c6eac9006f8d24db25e5575b83760857dff1e6d84dcca82",
+      "shingleCount": 282
+    },
+    {
+      "url": "/research/monthly-vs-annual/",
+      "charCount": 17869,
+      "sha256": "bec61f5735a9576434f4e03d347346cba51a8d064e132eedfda5ba8f4f0ec4d9",
+      "shingleCount": 8789
+    },
+    {
+      "url": "/resources/",
+      "charCount": 4822,
+      "sha256": "49b2c95bcf26cc98165b4733e11bb01ca2dfdcb71ed7c9b4ecc391371fa42f17",
+      "shingleCount": 2308
+    },
+    {
+      "url": "/reviews/",
+      "charCount": 10030,
+      "sha256": "0abc8844e1c27685e95168ca1f34eaae1f799b1e603a2f20a4e314ce2debdc5f",
+      "shingleCount": 4961
+    },
+    {
+      "url": "/risks/",
+      "charCount": 16748,
+      "sha256": "22a138a4bb52ecfa153460952359c8bb589d96160f84620b0362891e3c23b3d5",
+      "shingleCount": 8303
+    },
+    {
+      "url": "/routes/",
+      "charCount": 18747,
+      "sha256": "95fd75f65ca702edc016a6a2d26aa3c92a87d0b74d9718cda2c93cc39d4fd32e",
+      "shingleCount": 9275
+    },
+    {
+      "url": "/selector/",
+      "charCount": 3059,
+      "sha256": "1ce28f0a04ebc47308afd48cb5ee8c420230721b40e3a8efd2a218ca218d67a6",
+      "shingleCount": 1059
+    },
+    {
+      "url": "/sitemap/",
+      "charCount": 914,
+      "sha256": "b452a6ab87f9083123241a8031c5a231d51effce7abed649b8dfaa70a90b95d8",
+      "shingleCount": 450
+    },
+    {
+      "url": "/software/",
+      "charCount": 7543,
+      "sha256": "5c11dcb38a164df51bf03737f3de14e457bec8b28922e26626068b40c74517e3",
+      "shingleCount": 3732
+    },
+    {
+      "url": "/streaming/",
+      "charCount": 11441,
+      "sha256": "18f77b3822ff98daaae3e5a4bc4d4a1ab3d1af55a9f467a00b2d93513b96f44f",
+      "shingleCount": 5446
+    },
+    {
+      "url": "/subscriptions/",
+      "charCount": 11411,
+      "sha256": "2dfddb6325cd90a1cf7b12c55f1c9d37cf8e8466c571bc6b50a786421b289eea",
+      "shingleCount": 5565
+    },
+    {
+      "url": "/tools/break-even/",
+      "charCount": 900,
+      "sha256": "4aa07a9ceff4f8ce03b66a0b22fe45114372a749a7eaf0612a83672351929047",
+      "shingleCount": 445
+    },
+    {
+      "url": "/tools/budget/",
+      "charCount": 1112,
+      "sha256": "5c0f43bbc3a804d70f4668b54d02a4a8ca156869c32a9126f9a44f436931fed6",
+      "shingleCount": 524
+    },
+    {
+      "url": "/tools/compatibility/",
+      "charCount": 3342,
+      "sha256": "cada9795b9f584af3fbdc029f28d8b0faf9852d3674fc8f26e5cfe7ba23d1458",
+      "shingleCount": 1229
+    },
+    {
+      "url": "/tools/devices/",
+      "charCount": 1623,
+      "sha256": "acafd1bc6303f670ee23295d68fc2c4a58f4ca444b1430048fce37985c07ce98",
+      "shingleCount": 413
+    },
+    {
+      "url": "/tools/diagnostics/",
+      "charCount": 1013,
+      "sha256": "b7520a5f4ce393cc645ac86b2dd17aac7a2c3a5b56ab2ef98027136d725c5191",
+      "shingleCount": 488
+    },
+    {
+      "url": "/tools/",
+      "charCount": 825,
+      "sha256": "c58674e44615c32fc6f25f3a46f673c6c26196daad9aac61ca93638abf1b2b90",
+      "shingleCount": 409
+    },
+    {
+      "url": "/tools/multiplier/",
+      "charCount": 420,
+      "sha256": "96c0c602b9229bbf3f0db3c3711901ca7bce966bf69e589bd379552fb94d33b7",
+      "shingleCount": 205
+    },
+    {
+      "url": "/tools/one-time-lifespan/",
+      "charCount": 478,
+      "sha256": "2b1ff9a15b605fa26da63bc9f884bd21e0a980ab37b9ad1851814841193c58b5",
+      "shingleCount": 235
+    },
+    {
+      "url": "/tools/price-history/",
+      "charCount": 2458,
+      "sha256": "91a2130d8b8e906735c9f344ac0a81762f32c8916a6274b0c5e4acdca7b9d440",
+      "shingleCount": 804
+    },
+    {
+      "url": "/tools/risk-check/",
+      "charCount": 471,
+      "sha256": "3beceb3432d2bfb7721e77a7febf2d5a99a605302226ccaf521ce62d0703f752",
+      "shingleCount": 232
+    },
+    {
+      "url": "/tools/traffic/",
+      "charCount": 512,
+      "sha256": "b6867a1468669761a8dd658f940acb34c181f24ffbefe5f53146fb2234369440",
+      "shingleCount": 253
+    },
+    {
+      "url": "/troubleshooting/",
+      "charCount": 9442,
+      "sha256": "521626df6048038a41adeadd039a63a045d6c12462edda116774b98db6ce6c9d",
+      "shingleCount": 4710
+    },
+    {
+      "url": "/usage-based/",
+      "charCount": 20604,
+      "sha256": "9131c60e71ee24ac771fc1eafe9318d9164455109db5119c115e917cd09dcd83",
+      "shingleCount": 10091
+    },
+    {
+      "url": "/vpn/",
+      "charCount": 10330,
+      "sha256": "111008792578308e59b2615825ba6b0c9f8114277f3606f845df9113a2d65a0a",
+      "shingleCount": 5122
+    }
+  ]
+}

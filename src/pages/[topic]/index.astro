@@ -1,0 +1,368 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { TOPIC_HUBS, type TopicHubSpec } from '../../lib/topic-hubs';
+import { getBrands, getPlans, getClients, getEvidence, getAffiliateConfig, formatCycleZh, formatDataStatusZh } from '../../lib/data';
+import { SITE } from '../../lib/navigation';
+
+import * as beginnersMd from '../../content/flagships/beginners.md';
+import * as plansMd from '../../content/flagships/plans.md';
+import * as budgetMd from '../../content/flagships/budget.md';
+import * as multiDeviceMd from '../../content/flagships/multi-device.md';
+import * as usageBasedMd from '../../content/flagships/usage-based.md';
+import * as risksMd from '../../content/flagships/risks.md';
+import * as clashMd from '../../content/flagships/clash.md';
+import * as routesMd from '../../content/flagships/routes.md';
+import * as aiNetworkMd from '../../content/flagships/ai-network.md';
+import * as monthlyMd from '../../content/flagships/monthly.md';
+import * as pricingMd from '../../content/flagships/pricing.md';
+import * as dealsMd from '../../content/flagships/deals.md';
+import * as vpnMd from '../../content/flagships/vpn.md';
+import * as reviewsMd from '../../content/flagships/reviews.md';
+import * as highDataMd from '../../content/flagships/high-data.md';
+import * as backupMd from '../../content/flagships/backup.md';
+import * as streamingMd from '../../content/flagships/streaming.md';
+import * as subscriptionsMd from '../../content/flagships/subscriptions.md';
+import * as troubleshootingMd from '../../content/flagships/troubleshooting.md';
+
+const FLAGSHIP_MAP: Record<string, { Content: any; getHeadings: () => Array<{ depth: number; slug: string; text: string }> }> = {
+  beginners: beginnersMd,
+  plans: plansMd,
+  budget: budgetMd,
+  'multi-device': multiDeviceMd,
+  'usage-based': usageBasedMd,
+  risks: risksMd,
+  clash: clashMd,
+  routes: routesMd,
+  'ai-network': aiNetworkMd,
+  monthly: monthlyMd,
+  pricing: pricingMd,
+  deals: dealsMd,
+  vpn: vpnMd,
+  reviews: reviewsMd,
+  'high-data': highDataMd,
+  backup: backupMd,
+  streaming: streamingMd,
+  subscriptions: subscriptionsMd,
+  troubleshooting: troubleshootingMd,
+};
+
+export function getStaticPaths() {
+  return TOPIC_HUBS.map((hub) => ({
+    params: { topic: hub.slug },
+    props: { hub },
+  }));
+}
+
+const { hub } = Astro.props as { hub: TopicHubSpec };
+const flagship = FLAGSHIP_MAP[hub.slug] || null;
+const FlagshipContent = flagship?.Content;
+const flagshipHeadings = flagship ? flagship.getHeadings().filter((h) => h.depth === 2) : [];
+
+const brands = getBrands();
+const activeBrands = brands.filter((b) => !b.isHistorical);
+const historicalBrands = brands.filter((b) => b.isHistorical);
+const plans = getPlans();
+const activePlans = plans.filter((p) => !p.isHistorical);
+const clients = getClients();
+const evidence = getEvidence();
+const aff = getAffiliateConfig();
+
+const monthlyPlans = activePlans.filter((p) => p.billingCycle === 'monthly' && p.priceCny !== null).sort((a, b) => (a.priceCny ?? 999) - (b.priceCny ?? 999)).slice(0, 16);
+const oneTimePlans = activePlans.filter((p) => p.billingCycle === 'one_time' && p.priceCny !== null).sort((a, b) => (a.priceCny ?? 999) - (b.priceCny ?? 999));
+const budgetPlans = activePlans.filter((p) => p.priceCny !== null && p.priceCny <= 25).sort((a, b) => (a.priceCny ?? 999) - (b.priceCny ?? 999)).slice(0, 18);
+const highDataPlans = activePlans.filter((p) => (p.monthlyQuotaGb ?? 0) >= 300 || (p.totalQuotaGb ?? 0) >= 500).slice(0, 18);
+const clashClients = clients.filter((c) => /Clash|Mihomo|Stash|OpenClash|Nikki/i.test(c.name + c.core));
+const couponLinks = aff.links.filter((l) => l.couponCode);
+const unlockEvidence = evidence.filter((e) => e.category !== 'speedtest');
+
+const faqJsonLd =
+  hub.faqs.length > 0
+    ? {
+        '@type': 'FAQPage',
+        '@id': `${SITE.origin}/${hub.slug}/#faq`,
+        mainEntity: hub.faqs.map((f) => ({
+          '@type': 'Question',
+          name: f.q,
+          acceptedAnswer: { '@type': 'Answer', text: f.a },
+        })),
+      }
+    : undefined;
+---
+
+<BaseLayout
+  title={hub.seoTitle}
+  description={hub.description}
+  canonicalPath={`/${hub.slug}/`}
+  pageType="Article"
+  breadcrumbs={[{ name: '首页', href: '/' }, { name: hub.title.split('：')[0], href: `/${hub.slug}/` }]}
+  extraJsonLd={faqJsonLd}
+>
+  <section class="section" style="padding-top:28px;">
+    <div class="container">
+      <nav class="breadcrumbs"><a href="/">首页</a><span>/</span><span>{hub.groupName}</span><span>/</span><span>{hub.primaryKeyword}</span></nav>
+
+      <div class="section-head">
+        <div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px;">
+            <span class:list={['badge', flagship ? 'badge-lime' : 'badge-blue']}>
+              {hub.groupName} · {hub.grade}{flagship ? ' 万字旗舰专题' : ''}
+            </span>
+            <span class="badge badge-muted">核心词：{hub.primaryKeyword}</span>
+            <span class="badge badge-muted">更新：{SITE.updatedAt}</span>
+          </div>
+          <h1 class="section-title" style="font-size:clamp(26px,3.4vw,40px);">{hub.title}</h1>
+          <p class="section-sub">{hub.description}</p>
+        </div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;">
+          <a href={hub.primaryTool.href} class="btn btn-primary">{hub.primaryTool.label}</a>
+          <a href={hub.secondaryTool.href} class="btn btn-secondary">{hub.secondaryTool.label}</a>
+        </div>
+      </div>
+
+      <!-- Answer-First 核心结论 -->
+      <div class="card" style="margin-bottom:28px;border-left:4px solid var(--jc-blue);">
+        <div class="section-eyebrow">Answer-First 核心结论</div>
+        <p style="font-size:16px;color:var(--jc-ink);margin:6px 0 0;line-height:1.8;">{hub.answerFirst}</p>
+      </div>
+
+      <!-- 专题专属实时数据库切片（置前供读者快速检索数据） -->
+      {(hub.dataMode === 'beginners' || hub.dataMode === 'monthly' || hub.dataMode === 'budget') && (
+        <section style="margin-bottom:32px;">
+          <h2 style="font-size:21px;margin:0 0 12px;">
+            {hub.dataMode === 'budget' ? '首付 ≤ 25 元的非历史真实套餐记录（按首付升序）' : '主流月付套餐实付门槛与月流量对照'}
+          </h2>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>品牌</th><th>套餐</th><th>周期</th><th class="num">实际首付</th><th class="num">流量口径</th></tr>
+              </thead>
+              <tbody>
+                {(hub.dataMode === 'budget' ? budgetPlans : monthlyPlans).map((p) => (
+                  <tr>
+                    <td><a href={`/brands/${p.brandId}/`}><strong>{p.brandName}</strong></a></td>
+                    <td>{p.name}</td>
+                    <td>{formatCycleZh(p.billingCycle)}</td>
+                    <td class="num"><strong>¥{p.priceCny}</strong></td>
+                    <td class="num">{p.monthlyQuotaGb ? `${p.monthlyQuotaGb}GB/月` : p.totalQuotaGb ? `${p.totalQuotaGb}GB 总量` : '未注明'}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p style="font-size:12.5px;color:var(--jc-muted);margin:8px 0 0;">数据口径：以上价格整理自原始品牌资料，实时在售状态与折扣请以各品牌结算页为准。</p>
+        </section>
+      )}
+
+      {(hub.dataMode === 'one_time' || hub.dataMode === 'backup') && (
+        <section style="margin-bottom:32px;">
+          <h2 style="font-size:21px;margin:0 0 12px;">本库收录的一次性总量套餐记录（不按月重置）</h2>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>品牌</th><th>套餐名称</th><th class="num">一次性实付</th><th class="num">总额度</th><th class="num">50GB/月理论寿命</th></tr>
+              </thead>
+              <tbody>
+                {oneTimePlans.map((p) => (
+                  <tr>
+                    <td><a href={`/brands/${p.brandId}/`}><strong>{p.brandName}</strong></a></td>
+                    <td>{p.name}</td>
+                    <td class="num"><strong>¥{p.priceCny}</strong></td>
+                    <td class="num">{p.totalQuotaGb ? `${p.totalQuotaGb}GB 总量` : '未注明'}</td>
+                    <td class="num">{p.totalQuotaGb ? `${(p.totalQuotaGb / 50).toFixed(2)} 个月` : '—'}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p style="font-size:12.5px;color:var(--jc-muted);margin:8px 0 0;">数据口径：以上为原始资料记录的一次性总量套餐，实际有效期与保活规则请以各品牌结算页为准。</p>
+        </section>
+      )}
+
+      {hub.dataMode === 'high_data' && (
+        <section style="margin-bottom:32px;">
+          <h2 style="font-size:21px;margin:0 0 12px;">300GB 及以上大流量套餐记录（区分月重置与全年总额）</h2>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>品牌</th><th>套餐</th><th>周期</th><th class="num">实际付款</th><th class="num">流量口径</th><th>备注</th></tr>
+              </thead>
+              <tbody>
+                {highDataPlans.map((p) => (
+                  <tr>
+                    <td><a href={`/brands/${p.brandId}/`}><strong>{p.brandName}</strong></a></td>
+                    <td>{p.name}</td>
+                    <td>{formatCycleZh(p.billingCycle)}</td>
+                    <td class="num">¥{p.priceCny ?? '待核'}</td>
+                    <td class="num">{p.monthlyQuotaGb ? `${p.monthlyQuotaGb}GB/月` : `${p.totalQuotaGb}GB 总额`}</td>
+                    <td style="font-size:13px;color:var(--jc-muted);">{p.resetCycle === 'annual_total' ? '全年总量（非每月）' : '月度重置/见详情'}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+      )}
+
+      {hub.dataMode === 'deals' && (
+        <section style="margin-bottom:32px;">
+          <h2 style="font-size:21px;margin:0 0 12px;">原始资料记载的优惠码与核验状态</h2>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>品牌</th><th>记录优惠码</th><th>推广入口状态</th><th>核对说明</th></tr>
+              </thead>
+              <tbody>
+                {couponLinks.map((l) => (
+                  <tr>
+                    <td><a href={`/brands/${l.brandId}/`}><strong>{l.brandName}</strong></a></td>
+                    <td><code>{l.couponCode}</code></td>
+                    <td><span class:list={['badge', l.enabled ? 'badge-match' : 'badge-unknown']}>{formatDataStatusZh(l.status)}</span></td>
+                    <td style="font-size:13px;color:var(--jc-muted);">{l.note}（实时折扣及适用范围以结算页为准）</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+      )}
+
+      {hub.dataMode === 'clash' && (
+        <section style="margin-bottom:32px;">
+          <h2 style="font-size:21px;margin:0 0 12px;">Clash / Mihomo 生态核心客户端清单</h2>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>客户端</th><th>运行平台</th><th>内核</th><th>核心研究方向</th><th>档案</th></tr>
+              </thead>
+              <tbody>
+                {clashClients.map((c) => (
+                  <tr>
+                    <td><strong>{c.name}</strong></td>
+                    <td>{c.platformsRaw}</td>
+                    <td>{c.core}</td>
+                    <td style="font-size:13px;color:var(--jc-muted);">{c.researchFocus}</td>
+                    <td><a href={c.canonicalUrl}>查看档案 →</a></td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+      )}
+
+      {(hub.dataMode === 'ai_network' || hub.dataMode === 'streaming') && (
+        <section style="margin-bottom:32px;">
+          <h2 style="font-size:21px;margin:0 0 12px;">站内保留的 AI / 流媒体实测检测快照（共 {unlockEvidence.length} 张）</h2>
+          <div class="grid-2">
+            {unlockEvidence.map((ev) => (
+              <div class="card">
+                <strong><a href={`/brands/${ev.brandId}/`}>{ev.brandName}</a> · {ev.title}</strong>
+                <p style="font-size:13px;margin:6px 0 10px;">协议：{ev.protocolDisplayed} · {ev.backendNote}</p>
+                <a href={ev.publicPath} target="_blank" rel="noopener noreferrer">
+                  <img
+                    src={`/evidence/thumbs/${ev.fileName}`}
+                    srcset={`/evidence/thumbs/${ev.fileName} 560w, ${ev.publicPath} ${ev.width}w`}
+                    sizes="(max-width: 680px) 92vw, 560px"
+                    alt={ev.alt}
+                    width={ev.width}
+                    height={ev.height}
+                    loading="lazy"
+                    decoding="async"
+                    style="border-radius:10px;border:1px solid var(--jc-border);"
+                  />
+                </a>
+                <p style="font-size:12.5px;margin:8px 0 0;">{ev.caption}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {hub.dataMode === 'risks' && (
+        <section style="margin-bottom:32px;">
+          <h2 style="font-size:21px;margin:0 0 12px;">历史归档品牌隔离名单（不纳入在售推荐）</h2>
+          <div class="grid-4">
+            {historicalBrands.map((b) => (
+              <a href={b.canonicalUrl} class="card" style="display:block;text-decoration:none;color:inherit;">
+                <span class="badge badge-mismatch">历史归档</span>
+                <h3 style="margin:8px 0 4px;color:var(--jc-ink);">{b.name}</h3>
+                <p style="font-size:13px;margin:0;">保留历史档案供检索，已停用推广入口。</p>
+              </a>
+            ))}
+          </div>
+        </section>
+      )}
+
+      <!-- 万字级旗舰正文（含右侧目录）或标准专题正文 -->
+      {flagship && FlagshipContent ? (
+        <div class="article-layout" style="margin-bottom:36px;">
+          <article class="prose">
+            <FlagshipContent />
+          </article>
+          <aside class="toc-box" aria-label="专题深度目录">
+            <h3>本专题章节目录</h3>
+            <ul>
+              {flagshipHeadings.map((h) => (
+                <li><a href={`#${h.slug}`}>{h.text}</a></li>
+              ))}
+            </ul>
+            <div style="margin-top:16px;padding-top:14px;border-top:1px solid var(--jc-border);display:flex;flex-direction:column;gap:8px;">
+              <a href={hub.primaryTool.href} class="btn btn-primary btn-sm">{hub.primaryTool.label}</a>
+              <a href={hub.secondaryTool.href} class="btn btn-secondary btn-sm">{hub.secondaryTool.label}</a>
+            </div>
+          </aside>
+        </div>
+      ) : (
+        <div class="prose" style="max-width:86ch;margin-bottom:32px;">
+          {hub.sections.map((sec) => (
+            <section>
+              <h2>{sec.heading}</h2>
+              {sec.paragraphs.map((p) => <p>{p}</p>)}
+              {sec.bullets && (
+                <ul>
+                  {sec.bullets.map((b) => <li>{b}</li>)}
+                </ul>
+              )}
+            </section>
+          ))}
+        </div>
+      )}
+
+      {(hub.dataMode === 'reviews' || hub.dataMode === 'plans' || hub.dataMode === 'pricing' || hub.dataMode === 'multi_device' || hub.dataMode === 'vpn' || hub.dataMode === 'subscriptions' || hub.dataMode === 'routes' || hub.dataMode === 'troubleshooting') && (
+        <section style="margin-bottom:32px;">
+          <h2 style="font-size:21px;margin:0 0 12px;">核心候选品牌快速索引（点击进入完整核查档案）</h2>
+          <div class="grid-4">
+            {activeBrands.slice(0, 12).map((b) => (
+              <a href={b.canonicalUrl} class="card" style="display:block;text-decoration:none;color:inherit;">
+                <strong style="color:var(--jc-ink);">{b.name}</strong>
+                <p style="font-size:13px;margin:6px 0 0;">{b.planCount} 档记录 · {b.evidenceIds.length > 0 ? `${b.evidenceIds.length} 张快照` : '资料待核'}</p>
+              </a>
+            ))}
+          </div>
+        </section>
+      )}
+
+      <!-- AEO 常见问答（与 JSON-LD 逐字一致） -->
+      <section style="margin-bottom:28px;">
+        <h2 style="font-size:22px;margin:0 0 14px;">{hub.primaryKeyword}常见决策问答</h2>
+        <div class="grid-2">
+          {hub.faqs.map((f) => (
+            <div class="card">
+              <h3 style="font-size:16.5px;margin:0 0 8px;">{f.q}</h3>
+              <p style="margin:0;font-size:14px;color:var(--jc-muted);">{f.a}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <div class="disclosure-bar">
+        <strong>延伸导航：</strong>
+        <a href="/guide/choosing-an-airport/">完整选购指南</a> ·
+        <a href="/research/monthly-vs-annual/">付款临界点研究</a> ·
+        <a href="/brands/guangsuyun/">光速云深度研究</a> ·
+        <a href="/tools/">全部 13 个决策工具</a> ·
+        <a href="/methodology/">方法论与三态说明</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

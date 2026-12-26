@@ -1,0 +1,62 @@
+{
+  "name": "jichangchoice-com",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "机场选择 JichangChoice — 以用户实际需求为核心的机场选购、套餐对比与消费决策独立知识门户",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "astro dev --host 127.0.0.1",
+    "check": "astro check",
+    "test": "node --test tests/*.test.mjs",
+    "data:import": "node scripts/data-import.mjs",
+    "data:validate": "node scripts/data-validate.mjs",
+    "data:audit": "node scripts/data-audit.mjs",
+    "selector:test": "node --test tests/selector.test.mjs",
+    "comparison:test": "node --test tests/comparison.test.mjs",
+    "calculator:test": "node --test tests/calculator.test.mjs",
+    "research:recalculate": "node scripts/research-recalculate.mjs",
+    "research:audit": "node scripts/research-audit.mjs",
+    "content:count": "node scripts/content-count.mjs",
+    "content:audit": "node scripts/content-audit.mjs",
+    "content:duplicates": "node scripts/content-duplicates.mjs",
+    "keywords:discover": "node scripts/keywords-discover.mjs",
+    "keywords:cluster": "node scripts/keywords-cluster.mjs",
+    "keywords:audit": "node scripts/keywords-audit.mjs",
+    "pages:matrix": "node scripts/pages-matrix.mjs",
+    "pages:upgrade-plan": "node scripts/pages-upgrade-plan.mjs",
+    "v3:manifests": "node scripts/build-v3-manifests.mjs",
+    "links:recommend": "node scripts/links-recommend.mjs",
+    "links:graph": "node scripts/links-graph.mjs",
+    "links:audit": "node scripts/links-audit.mjs",
+    "seo:audit": "node scripts/seo-audit.mjs",
+    "schema:audit": "node scripts/schema-audit.mjs",
+    "perf:audit": "node scripts/perf-audit.mjs",
+    "preview:test": "node scripts/preview-noindex-test.mjs",
+    "privacy:audit": "node scripts/privacy-audit.mjs",
+    "build": "astro build && node scripts/postbuild.mjs",
+    "build:preview": "INDEXABLE=false astro build && INDEXABLE=false node scripts/postbuild.mjs && npx pagefind --site dist --output-subdir pagefind",
+    "search:index": "npx pagefind --site dist --output-subdir pagefind",
+    "test:e2e": "node scripts/test-e2e.mjs",
+    "release:check": "node scripts/release-check.mjs",
+    "build:production": "INDEXABLE=true astro build && INDEXABLE=true node scripts/postbuild.mjs && npx pagefind --site dist --output-subdir pagefind",
+    "growth:weekly": "node scripts/growth-weekly.mjs",
+    "indexnow:dry": "node scripts/indexnow.mjs --dry-run",
+    "verify": "npm run data:validate && npm run test && npm run research:recalculate && npm run build:production && npm run content:count && npm run content:audit && npm run content:duplicates && npm run keywords:audit && npm run pages:matrix && npm run links:graph && npm run links:audit && npm run seo:audit && npm run schema:audit && npm run privacy:audit && npm run v3:manifests && npm run release:check"
+  },
+  "dependencies": {
+    "@astrojs/mdx": "^4.3.0",
+    "astro": "^5.10.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.4",
+    "@types/node": "^26.6.12",
+    "pagefind": "^1.3.0",
+    "playwright": "^1.52.0",
+    "sharp": "^0.34.2",
+    "typescript": "^5.8.3"
+  }
+}

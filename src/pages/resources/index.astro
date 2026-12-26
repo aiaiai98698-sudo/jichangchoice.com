@@ -1,0 +1,81 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getFreeResources } from '../../lib/data';
+
+const resources = getFreeResources();
+const categories = [...new Set(resources.map((r) => r.category))];
+---
+
+<BaseLayout
+  title="免费资源与开源工具知识库（48 项核查档案） - 机场选择 JichangChoice"
+  description="收录 48 项涵盖网络诊断、SEO 检测、静态建站、免费素材、在线办公与开源工具的免费资源档案，逐一核对官方入口、免费类型与使用限制，不强制绑定机场购买。"
+  canonicalPath="/resources/"
+  pageType="CollectionPage"
+  breadcrumbs={[{ name: '首页', href: '/' }, { name: '免费资源', href: '/resources/' }]}
+>
+  <section class="section" style="padding-top:28px;">
+    <div class="container">
+      <nav class="breadcrumbs"><a href="/">首页</a><span>/</span><span>免费资源</span></nav>
+      <div class="section-head">
+        <div>
+          <div class="section-eyebrow">扩展知识库 · 共 {resources.length} 项免费资源</div>
+          <h1 class="section-title" style="font-size:clamp(26px,3.2vw,38px);">免费资源与开源实用工具库</h1>
+          <p class="section-sub">
+            免费不等于永久免费、无限制或自动可商用。每项资源均独立登记官方入口、免费类型与关键限制，且与机场购买完全解耦。
+          </p>
+        </div>
+      </div>
+
+      <div class="card" style="margin-bottom:28px;background:#FAFBFD;">
+        <h2 style="font-size:19px;margin:0 0 10px;">使用免费资源与开源工具的五项核查准则</h2>
+        <div class="grid-2">
+          <p style="font-size:14.5px;color:var(--jc-ink);margin:0;line-height:1.78;">
+            第一，区分“免费个人版”与“可商用开源许可”（MIT / Apache-2.0 / GPL / CC 许可各有约束），切勿把免费网页工具默认等同于无水印、无额度上限或永久免费。对于字体、图标、图库与模板类素材，商业项目发布前请保留授权页面截图与获取日期，以免后续条款调整引发版权纠纷。第二，核对官方主域名与仓库归属，警惕搜索引擎竞价广告中的仿冒下载站与捆绑安装器。第三，对于测速、DNS、WebRTC 与 IP 检测类免费站点，明确其仅反映测试当刻的出口与连接表现，不能用来推断账号地区资格或流媒体永久解锁。
+          </p>
+          <p style="font-size:14.5px;color:var(--jc-muted);margin:0;line-height:1.78;">
+            第四，本站整理的所有免费资源均与机场订阅完全独立，不要求购买任何套餐才能查阅或使用。我们建议优先收藏具有长期开源维护记录、公开隐私政策且明确区分免费额度与付费边界的工具，并在首次下载前核对官方发布页版本说明与社区维护状态。第五，若你在开发建站、图像处理或音频剪辑任务中需要配合 AI 工作流，可进一步查阅<a href="/ai/">AI 工具知识库</a>、<a href="/ai/audio/">AI 语音音频</a>、<a href="/ai/images/">AI 图像设计</a>、<a href="/ai/video/">AI 视频生成</a>、<a href="/ai/office/">AI 办公自动化</a>以及<a href="/software/">50 项软件实操任务库</a>。
+          </p>
+        </div>
+      </div>
+
+      {categories.map((cat) => {
+        const items = resources.filter((r) => r.category === cat);
+        return (
+          <section style="margin-bottom:32px;">
+            <h2 style="font-size:21px;margin:0 0 12px;">{cat}（{items.length} 项）</h2>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>编号</th>
+                    <th>资源名称</th>
+                    <th>免费类型</th>
+                    <th>核心用途</th>
+                    <th>使用条件与限制</th>
+                    <th>官方入口</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {items.map((r) => (
+                    <tr id={r.entityId}>
+                      <td class="num">{r.code}</td>
+                      <td><strong>{r.name}</strong></td>
+                      <td><span class="badge badge-muted">{r.freeType || '免费/开源'}</span></td>
+                      <td style="font-size:13.5px;">{r.intro}</td>
+                      <td style="font-size:13px;color:var(--jc-muted);">{r.limits}</td>
+                      <td>
+                        {r.officialUrl ? (
+                          <a href={r.officialUrl} target="_blank" rel="noopener noreferrer">官方入口 →</a>
+                        ) : '—'}
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </section>
+        );
+      })}
+    </div>
+  </section>
+</BaseLayout>

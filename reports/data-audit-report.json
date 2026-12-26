@@ -1,0 +1,21 @@
+{
+  "auditedAt": "2026-12-26",
+  "brandsCount": 34,
+  "historicalBrands": [
+    "yuzoucloud",
+    "lingdongcloud",
+    "wavenet",
+    "edgenova"
+  ],
+  "rawPriceRowsCount": 231,
+  "normalizedPlansCount": 231,
+  "plansWithNullPrice": 0,
+  "plansWithNullQuota": 13,
+  "plansWithUnknownDevice": 103,
+  "activeAffiliateCount": 14,
+  "disabledAffiliateCount": 20,
+  "evidenceAssets": 24,
+  "evidenceFilesPresent": 24,
+  "conflictsRecorded": 7,
+  "status": "PASS"
+}

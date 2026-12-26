@@ -1,0 +1,142 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import * as paper from '../../../content/flagships/monthly-vs-annual.md';
+import { getBreakEvenResearch } from '../../../lib/data';
+import { SITE } from '../../../lib/navigation';
+
+const Content = paper.Content;
+const headings = paper.getHeadings().filter((h) => h.depth === 2);
+const data = getBreakEvenResearch();
+
+const datasetJsonLd = {
+  '@type': 'Dataset',
+  '@id': `${SITE.origin}/research/monthly-vs-annual/#dataset`,
+  name: '机场月付 vs 年付付款周期临界点首批 5 组复算样本数据集',
+  description: data.methodology,
+  creator: { '@id': `${SITE.origin}/#organization` },
+  dateModified: data.generatedAt,
+  isAccessibleForFree: true,
+};
+---
+
+<BaseLayout
+  title="用几个月，年付才划算？月付、年付与一次性流量临界点研究 - 机场选择"
+  description="机场选择 S++ 万字原创研究：公开 floor(Y÷M)+1 临界点公式、5 组品牌可复算样本、流量上限击穿边界与一次性 247GB 寿命测算。"
+  canonicalPath="/research/monthly-vs-annual/"
+  pageType="Article"
+  breadcrumbs={[
+    { name: '首页', href: '/' },
+    { name: '选择实验室', href: '/research/' },
+    { name: '付款周期临界点研究', href: '/research/monthly-vs-annual/' },
+  ]}
+  extraJsonLd={datasetJsonLd}
+>
+  <section class="section section-lab" style="padding-top:30px;padding-bottom:36px;">
+    <div class="container">
+      <nav class="breadcrumbs" style="color:#9BB3FF;">
+        <a href="/" style="color:#9BB3FF;">首页</a><span>/</span><a href="/research/" style="color:#9BB3FF;">选择实验室</a><span>/</span><span>付款周期临界点研究</span>
+      </nav>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px;">
+        <span class="badge badge-lime">S++ 万字原创研究 01</span>
+        <span class="badge badge-blue">可复算脚本验证通过</span>
+        <span class="badge badge-muted">复算日期：{data.generatedAt}</span>
+      </div>
+      <h1 class="section-title" style="color:#fff;font-size:clamp(28px,3.6vw,42px);">用几个月，年付才划算？月付、年付与一次性流量临界点研究</h1>
+      <p class="section-sub">
+        严格区分首次实付现金流、折合月价与流量上限约束；禁止仅凭“折合月均价”直接推荐年付套餐。
+      </p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px;">
+        <a href="/tools/break-even/" class="btn btn-lime">打开交互式临界点计算器</a>
+        <a href="/tools/one-time-lifespan/" class="btn btn-ghost-dark">一次性流量寿命计算器</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <!-- 静态数据与可视化图表 -->
+      <div class="card" style="margin-bottom:30px;">
+        <h2 style="font-size:21px;margin:0 0 8px;">首批 5 组品牌样本可复算总表与 12 个月累计成本曲线</h2>
+        <p style="font-size:13.5px;color:var(--jc-muted);margin:0 0 14px;">
+          数据属性：基于原始资料条件复算 · 样本量：5 组双周期 + 5 组一次性寿命 · 口径：<code>floor(Y ÷ M) + 1</code>，不含未核实折扣，不假定两档线路权益一致。
+        </p>
+
+        <figure style="margin:0 0 18px;background:var(--jc-lab-bg);padding:18px;border-radius:14px;">
+          <svg viewBox="0 0 760 270" width="760" height="270" fill="none" role="img" aria-label="光速云 25 元月付累计成本与 99 元年付首期成本 12 个月对照折线图">
+            <rect width="760" height="270" rx="12" fill="#10223E" />
+            <g stroke="#243E63" stroke-width="1">
+              <line x1="70" y1="40" x2="720" y2="40" />
+              <line x1="70" y1="95" x2="720" y2="95" />
+              <line x1="70" y1="150" x2="720" y2="150" />
+              <line x1="70" y1="205" x2="720" y2="205" />
+            </g>
+            <text x="58" y="45" text-anchor="end" fill="#9BB3FF" font-size="11">¥300</text>
+            <text x="58" y="100" text-anchor="end" fill="#9BB3FF" font-size="11">¥200</text>
+            <text x="58" y="155" text-anchor="end" fill="#9BB3FF" font-size="11">¥100</text>
+            <text x="58" y="210" text-anchor="end" fill="#9BB3FF" font-size="11">¥0</text>
+            <!-- 月付 25*N 从 M1(25) 到 M12(300) -->
+            <polyline points="90,191 147,177 204,164 261,150 318,136 375,122 432,109 489,95 546,81 603,67 660,54 717,40" stroke="#5D84FF" stroke-width="3.5" fill="none" />
+            <!-- 年付 Y=99 水平线 -->
+            <line x1="90" y1="151" x2="717" y2="151" stroke="#CAFF66" stroke-width="3" stroke-dasharray="8 6" />
+            <!-- 第4个月临界点标记 -->
+            <circle cx="261" cy="150" r="8" fill="#CAFF66" stroke="#10223E" stroke-width="2" />
+            <rect x="275" y="114" width="186" height="30" rx="8" fill="#172D4A" stroke="#CAFF66" />
+            <text x="368" y="134" text-anchor="middle" fill="#CAFF66" font-size="12" font-weight="700">第 4 个月：¥100 &gt; ¥99</text>
+            <!-- X轴月份 -->
+            {[1,2,3,4,5,6,7,8,9,10,11,12].map((m, idx) => (
+              <text x={90 + idx * 57} y="232" text-anchor="middle" fill="#B9CDE8" font-size="11">M{m}</text>
+            ))}
+            <text x="720" y="256" text-anchor="end" fill="#7D98BE" font-size="11">机场选择 · jichangchoice.com（光速云 25元月付 vs 99元年付示例，共同上限 69GB/月）</text>
+          </svg>
+        </figure>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>样本品牌</th>
+                <th class="num">月付 M（月流量）</th>
+                <th class="num">年付 Y（月流量）</th>
+                <th class="num">共同月流量上限</th>
+                <th class="num">严格更省月份</th>
+                <th class="num">年付月均折算</th>
+                <th class="num">用满 12 月差额</th>
+              </tr>
+            </thead>
+            <tbody>
+              {data.samples.map((s: any) => (
+                <tr>
+                  <td><a href={`/brands/${s.brandId}/`}><strong>{s.brandName}</strong></a></td>
+                  <td class="num">¥{s.monthlyPrice}（{s.monthlyQuotaGb}GB）</td>
+                  <td class="num">¥{s.annualPrice}（{s.annualMonthlyQuotaGb}GB）</td>
+                  <td class="num">{s.commonQuotaCapGb}GB / 月</td>
+                  <td class="num"><strong style="color:var(--jc-ok);">第 {s.strictCheaperMonth} 个月</strong></td>
+                  <td class="num">¥{s.monthlyEquivOfAnnual}/月</td>
+                  <td class="num">省 ¥{s.savingAt12MonthsCny}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="article-layout">
+        <article class="prose">
+          <Content />
+        </article>
+        <aside class="toc-box" aria-label="研究报告目录">
+          <h3>研究目录</h3>
+          <ul>
+            {headings.map((h) => (
+              <li><a href={`#${h.slug}`}>{h.text}</a></li>
+            ))}
+          </ul>
+          <div style="margin-top:16px;padding-top:14px;border-top:1px solid var(--jc-border);display:flex;flex-direction:column;gap:8px;">
+            <a href="/tools/break-even/" class="btn btn-primary btn-sm">自己输入价格复算</a>
+            <a href="/selector/" class="btn btn-secondary btn-sm">去筛选符合条件的套餐</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

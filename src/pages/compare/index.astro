@@ -1,0 +1,190 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ToolMethodBox from '../../components/ToolMethodBox.astro';
+import { getPlans } from '../../lib/data';
+import { comparePlans } from '../../lib/selector-engine.mjs';
+import { CURATED_COMPARISONS } from '../../lib/brand-comparisons';
+
+const activePlans = getPlans().filter((p) => !p.isHistorical && p.priceCny !== null);
+const defaultIds = [
+  activePlans.find((p) => p.brandId === 'guangsuyun' && p.name.includes('极速版'))?.planId,
+  activePlans.find((p) => p.brandId === 'guangsuyun' && p.name.includes('轻量版'))?.planId,
+  activePlans.find((p) => p.brandId === 'guangsuyun' && p.name.includes('147'))?.planId,
+  activePlans.find((p) => p.brandId === 'twilight' && p.billingCycle === 'monthly')?.planId,
+].filter(Boolean) as string[];
+
+const defaultSelected = defaultIds.map((id) => activePlans.find((p) => p.planId === id)!);
+const initialCmp = comparePlans(defaultSelected, 50, 6);
+---
+
+<BaseLayout
+  title="机场多套餐横向方案对比器 - 机场选择 JichangChoice"
+  description="自由选择 2 至 4 档不同机场或不同付款周期的套餐，统一按实际使用月份与每月计费流量核算累计支出、覆盖量、缺口与有效单位成本。"
+  canonicalPath="/compare/"
+  pageType="WebApplication"
+  breadcrumbs={[{ name: '首页', href: '/' }, { name: '方案对比', href: '/compare/' }]}
+>
+  <section class="section" style="padding-top:28px;">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="面包屑">
+        <a href="/">首页</a><span>/</span><span>多套餐方案对比</span>
+      </nav>
+      <div class="section-head">
+        <div>
+          <div class="section-eyebrow">核心工具 02 · 同口径成本与覆盖对比</div>
+          <h1 class="section-title" style="font-size:clamp(26px,3.2vw,38px);">多套餐横向方案对比</h1>
+          <p class="section-sub">把月付、年付和一次性总量放进同一个使用时长（月数）与流量标尺里，看清真实支出、闲置量与缺口。</p>
+        </div>
+      </div>
+
+      <div class="card" style="margin-bottom:24px;">
+        <div class="grid-3" style="margin-bottom:16px;">
+          <div class="field">
+            <label for="cmp-usage">你的每月计费流量（GB）</label>
+            <input id="cmp-usage" type="number" min="1" max="3000" value="50" />
+          </div>
+          <div class="field">
+            <label for="cmp-months">预计使用时长（个月）</label>
+            <input id="cmp-months" type="number" min="1" max="36" value="6" />
+          </div>
+          <div class="field" style="justify-content:flex-end;">
+            <button type="button" id="cmp-run-btn" class="btn btn-primary">重新计算对比</button>
+          </div>
+        </div>
+
+        <div class="grid-4">
+          {[0, 1, 2, 3].map((slot) => (
+            <div class="field">
+              <label for={`cmp-plan-${slot}`}>对比槽位 {slot + 1}</label>
+              <select id={`cmp-plan-${slot}`}>
+                <option value="">（留空）</option>
+                {activePlans.map((p) => (
+                  <option value={p.planId} selected={defaultIds[slot] === p.planId}>
+                    {p.brandName} · {p.name}（¥{p.priceCny}）
+                  </option>
+                ))}
+              </select>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      <div id="cmp-warn" class="notice-warn" style="margin-bottom:18px;">
+        提示：当前包含不同付款周期（月付 / 年付 / 一次性总量）混合比较，一次性套餐按总额度扣减、不按月重置。
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>套餐名称</th>
+              <th>周期</th>
+              <th class="num">首次实付</th>
+              <th class="num">周期累计支出</th>
+              <th class="num">覆盖 / 缺口 / 闲置</th>
+              <th class="num">实际覆盖单价</th>
+              <th>Clash 兼容</th>
+            </tr>
+          </thead>
+          <tbody id="cmp-tbody">
+            {initialCmp.items.map((it: any) => (
+              <tr>
+                <td><a href={`/brands/${it.brandId}/`}><strong>{it.brandName}</strong></a> · {it.planName}</td>
+                <td>{it.billingCycleZh}</td>
+                <td class="num">¥{it.firstPaymentCny}</td>
+                <td class="num"><strong>¥{it.estimatedTotalCostForMonths}</strong></td>
+                <td class="num">覆盖 {it.coveredGb}GB / 缺口 {it.deficitGb}GB / 闲置 {it.idleGb}GB</td>
+                <td class="num">{it.effectiveUnitCostCnyPerGb !== null ? `¥${it.effectiveUnitCostCnyPerGb}/GB` : '待核实'}</td>
+                <td>{it.supportsClash === 'supported' ? '资料记载支持' : it.supportsClash === 'conditional' ? '仅特定档' : '待确认'}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <div style="margin-top:32px;">
+        <h2 style="font-size:22px;margin:0 0 14px;">精选高意图双品牌深度横评（非批量拼凑）</h2>
+        <div class="grid-2">
+          {CURATED_COMPARISONS.map((c) => (
+            <a href={`/compare/${c.pair}/`} class="card" style="display:block;text-decoration:none;color:inherit;">
+              <span class="badge badge-blue">{c.eyebrow.split(' · ')[1]}</span>
+              <h3 style="margin:8px 0 6px;font-size:17.5px;color:var(--jc-ink);">{c.title}</h3>
+              <p style="margin:0;font-size:13.5px;color:var(--jc-muted);">{c.commonQuestion}</p>
+            </a>
+          ))}
+        </div>
+      </div>
+
+      <ToolMethodBox
+        formula="累计支出按各计费周期向上取整续期计算：月付 = M × N，季付 = Q × ceil(N÷3)，年付 = Y × ceil(N÷12)，一次性总量 = P。实际覆盖流量 = min(需求总额, 可用总额)；流量缺口 = max(需求总额 − 可用总额, 0)；闲置额度 = max(可用总额 − 需求总额, 0)；实际覆盖单位成本 = 累计支出 ÷ 实际覆盖流量。"
+        inputs="每月计费流量（GB）、预计连续使用月份（1–36）以及最多 4 档待对比的非历史套餐（支持跨品牌与跨计费周期混合比较）。"
+        limits="不同付款周期混合对比时，一次性总量按总额度池扣减且不按月重置；工具不假定不同套餐的底层线路、节点倍率或 IP 质量完全相同。"
+        faqs={[
+          { q: '为什么要看“实际覆盖单位成本”而不是标称单价？', a: '因为买大用小会产生大量月底清零的闲置流量。用实际花费除以真正用掉的覆盖流量，才能看出哪一档对你真正更省钱。' },
+        ]}
+        relatedLinks={[
+          { label: '三态条件筛选器', href: '/selector/' },
+          { label: '套餐对比 S++ 旗舰', href: '/plans/' },
+          { label: '付款临界点研究', href: '/research/monthly-vs-annual/' },
+          { label: '首次付款预算计算器', href: '/tools/budget/' },
+        ]}
+      />
+    </div>
+  </section>
+</BaseLayout>
+
+<script type="application/json" id="cmp-plans-json" set:html={JSON.stringify(activePlans.map((p) => ({
+  planId: p.planId,
+  brandId: p.brandId,
+  brandName: p.brandName,
+  name: p.name,
+  billingCycle: p.billingCycle,
+  priceCny: p.priceCny,
+  currency: p.currency,
+  monthlyQuotaGb: p.monthlyQuotaGb,
+  totalQuotaGb: p.totalQuotaGb,
+  deviceLimit: p.deviceLimit,
+  supportsClash: p.supportsClash,
+  isHistorical: p.isHistorical,
+})))} />
+<script>
+  import { comparePlans } from '../../lib/selector-engine.mjs';
+
+  const plans = JSON.parse(document.getElementById('cmp-plans-json')?.textContent || '[]');
+  const byId = new Map(plans.map((p: any) => [p.planId, p]));
+  const tbody = document.getElementById('cmp-tbody');
+  const warn = document.getElementById('cmp-warn');
+
+  const esc = (s: string) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+
+  function update() {
+    if (!tbody || !warn) return;
+    const usage = Number((document.getElementById('cmp-usage') as HTMLInputElement).value) || 50;
+    const months = Number((document.getElementById('cmp-months') as HTMLInputElement).value) || 6;
+    const selected = [0, 1, 2, 3]
+      .map((i) => byId.get((document.getElementById(`cmp-plan-${i}`) as HTMLSelectElement).value))
+      .filter(Boolean);
+    const out = comparePlans(selected, usage, months);
+    if (!out.valid) {
+      tbody.innerHTML = `<tr><td colspan="7">${esc(out.reason || '请选择对比套餐')}</td></tr>`;
+      return;
+    }
+    warn.style.display = out.hasMixedBillingCycles ? 'block' : 'none';
+    tbody.innerHTML = out.items
+      .map((it: any) => `<tr>
+        <td><a href="/brands/${esc(it.brandId)}/"><strong>${esc(it.brandName)}</strong></a> · ${esc(it.planName)}</td>
+        <td>${esc(it.billingCycleZh)}</td>
+        <td class="num">¥${esc(String(it.firstPaymentCny))}</td>
+        <td class="num"><strong>¥${esc(String(it.estimatedTotalCostForMonths))}</strong></td>
+        <td class="num">覆盖 ${esc(String(it.coveredGb ?? '未知'))}GB / 缺口 ${esc(String(it.deficitGb ?? '未知'))}GB / 闲置 ${esc(String(it.idleGb ?? '未知'))}GB</td>
+        <td class="num">${it.effectiveUnitCostCnyPerGb !== null ? `¥${esc(String(it.effectiveUnitCostCnyPerGb))}/GB` : '待核实'}</td>
+        <td>${it.supportsClash === 'supported' ? '资料记载支持' : it.supportsClash === 'conditional' ? '仅特定档' : '待确认'}</td>
+      </tr>`)
+      .join('');
+  }
+
+  document.getElementById('cmp-run-btn')?.addEventListener('click', update);
+  ['cmp-usage', 'cmp-months', 'cmp-plan-0', 'cmp-plan-1', 'cmp-plan-2', 'cmp-plan-3'].forEach((id) => {
+    document.getElementById(id)?.addEventListener('change', update);
+  });
+</script>

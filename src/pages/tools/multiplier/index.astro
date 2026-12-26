@@ -1,0 +1,81 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import ToolMethodBox from '../../../components/ToolMethodBox.astro';
+---
+
+<BaseLayout
+  title="机场节点流量倍率计算器 - 机场选择 JichangChoice"
+  description="计算传输流量乘以节点倍率后的真实计费消耗，自动防止已计费流量重复乘倍率，并核对单月套餐实际可承载的原始传输量。"
+  canonicalPath="/tools/multiplier/"
+  pageType="WebApplication"
+  breadcrumbs={[{ name: '首页', href: '/' }, { name: '全部工具', href: '/tools/' }, { name: '流量倍率计算器', href: '/tools/multiplier/' }]}
+>
+  <section class="section" style="padding-top:28px;">
+    <div class="container">
+      <nav class="breadcrumbs"><a href="/">首页</a><span>/</span><a href="/tools/">工具</a><span>/</span><span>流量倍率计算器</span></nav>
+      <div class="section-head">
+        <div>
+          <div class="section-eyebrow">核心工具 06 · 计费流量 = 传输流量 × 流量倍率</div>
+          <h1 class="section-title" style="font-size:clamp(26px,3.2vw,38px);">流量倍率与实际扣量计算器</h1>
+          <p class="section-sub">10GB 真实传输经过 2 倍率节点计为 20GB 计费流量；若你的输入已是面板统计的计费流量，勾选“已计费”绝不二次乘倍率。</p>
+        </div>
+      </div>
+
+      <div class="grid-2" style="align-items:start;">
+        <form id="ml-form" class="card">
+          <div class="field" style="margin-bottom:14px;">
+            <label for="ml-raw">输入流量数值（GB）</label>
+            <input id="ml-raw" type="number" step="0.1" min="0" value="10" />
+          </div>
+          <div class="field" style="margin-bottom:14px;">
+            <label for="ml-mult">节点流量倍率（例如 0.5 / 1 / 1.5 / 2 / 3）</label>
+            <input id="ml-mult" type="number" step="0.1" min="0.1" max="20" value="2" />
+          </div>
+          <label style="display:flex;align-items:center;gap:8px;font-size:14px;cursor:pointer;margin-bottom:16px;">
+            <input id="ml-already" type="checkbox" /> 我输入的数值已经是“计费流量”（不要再乘倍率）
+          </label>
+          <button type="submit" class="btn btn-primary">计算计费流量</button>
+        </form>
+
+        <div class="card-lab" style="background:var(--jc-lab-bg);" aria-live="polite">
+          <div class="section-eyebrow">扣量结果</div>
+          <div id="ml-out" style="font-size:36px;font-weight:800;color:var(--jc-lime);margin:8px 0;">20 GB 计费流量</div>
+          <p id="ml-formula" style="color:#D8E6FA;margin:0;">10GB × 2 倍率 = 20GB 计费流量</p>
+        </div>
+      </div>
+
+      <ToolMethodBox
+        formula="计费流量 = 原始传输流量 × 节点流量倍率。例如 10GB 真实传输经过 2 倍率节点扣减 20GB 套餐额度；若勾选“输入值已为计费流量”，系统直接返回原值，绝不二次乘以倍率。"
+        inputs="输入流量（GB，非负）、节点倍率（例如 0.5 / 1 / 1.5 / 2 / 3）以及是否已计费标记。"
+        limits="部分机场同一套餐内不同节点倍率各异，且上游维护期可能调整倍率；若想核实真实消耗，请在客户端面板核对节点名称尾缀与后台账单。选择自动测速分组前，建议把高于 1 倍率的线路单独隔离，防止低频或一次性流量包被静默超额扣减。"
+        relatedLinks={[
+          { label: '月度流量估算器', href: '/tools/traffic/' },
+          { label: '一次性寿命计算器', href: '/tools/one-time-lifespan/' },
+          { label: '不限时机场 S++ 指南', href: '/usage-based/' },
+          { label: '大流量机场专题', href: '/high-data/' },
+        ]}
+      />
+    </div>
+  </section>
+</BaseLayout>
+
+<script>
+  import { calcBilledTraffic } from '../../../lib/calculator-engine.mjs';
+
+  function run() {
+    const res = calcBilledTraffic({
+      rawTransferGb: Number((document.getElementById('ml-raw') as HTMLInputElement).value),
+      multiplier: Number((document.getElementById('ml-mult') as HTMLInputElement).value),
+      alreadyBilled: (document.getElementById('ml-already') as HTMLInputElement).checked,
+    });
+    const out = document.getElementById('ml-out');
+    const f = document.getElementById('ml-formula');
+    if (!out || !f) return;
+    if (!res.valid) { out.textContent = '输入无效'; f.textContent = res.error || ''; return; }
+    out.textContent = `${res.billedGb} GB 计费流量`;
+    f.textContent = res.formula || '';
+  }
+  document.getElementById('ml-form')?.addEventListener('submit', (e) => { e.preventDefault(); run(); });
+  ['ml-raw', 'ml-mult', 'ml-already'].forEach((id) => document.getElementById(id)?.addEventListener('input', run));
+  document.getElementById('ml-already')?.addEventListener('change', run);
+</script>

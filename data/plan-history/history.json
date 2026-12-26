@@ -1,0 +1,241 @@
+{
+  "snapshotDate": "2026-12-26",
+  "historicalBrands": [
+    {
+      "brandId": "yuzoucloud",
+      "name": "宇宙云",
+      "status": "historical_archived",
+      "reason": "原始资料明确标注为历史档案，缺少现行核验依据，不纳入在售比较。"
+    },
+    {
+      "brandId": "lingdongcloud",
+      "name": "灵动云",
+      "status": "historical_archived",
+      "reason": "原始资料明确标注为历史档案，缺少现行核验依据，不纳入在售比较。"
+    },
+    {
+      "brandId": "wavenet",
+      "name": "浪网",
+      "status": "historical_archived",
+      "reason": "原始资料明确标注为历史档案，缺少现行核验依据，不纳入在售比较。"
+    },
+    {
+      "brandId": "edgenova",
+      "name": "边缘节点",
+      "status": "historical_archived",
+      "reason": "原始资料明确标注为历史档案，缺少现行核验依据，不纳入在售比较。"
+    }
+  ],
+  "limitedPromos": [
+    {
+      "planId": "twilight-plan-7",
+      "brandId": "twilight",
+      "name": "【暮光·不限时轻量包】",
+      "priceCny": 219,
+      "note": "限时/限量活动价，单独归档不作为常规在售报价。"
+    },
+    {
+      "planId": "twilight-plan-8",
+      "brandId": "twilight",
+      "name": "【暮光·不限时标准包】",
+      "priceCny": 529,
+      "note": "限时/限量活动价，单独归档不作为常规在售报价。"
+    },
+    {
+      "planId": "twilight-plan-9",
+      "brandId": "twilight",
+      "name": "【暮光·不限时大容量包】",
+      "priceCny": 959,
+      "note": "限时/限量活动价，单独归档不作为常规在售报价。"
+    },
+    {
+      "planId": "flycat-plan-7",
+      "brandId": "flycat",
+      "name": "飞猫·不限时套餐",
+      "priceCny": 680,
+      "note": "限时/限量活动价，单独归档不作为常规在售报价。"
+    },
+    {
+      "planId": "breezenet-plan-5",
+      "brandId": "breezenet",
+      "name": "信风·不限时",
+      "priceCny": 200,
+      "note": "限时/限量活动价，单独归档不作为常规在售报价。"
+    },
+    {
+      "planId": "breezenet-plan-6",
+      "brandId": "breezenet",
+      "name": "长风·不限时",
+      "priceCny": 370,
+      "note": "限时/限量活动价，单独归档不作为常规在售报价。"
+    },
+    {
+      "planId": "xingdaomeng-plan-7",
+      "brandId": "xingdaomeng",
+      "name": "星岛梦·永久不限时100",
+      "priceCny": 100,
+      "note": "限时/限量活动价，单独归档不作为常规在售报价。"
+    },
+    {
+      "planId": "xingdaomeng-plan-8",
+      "brandId": "xingdaomeng",
+      "name": "星岛梦·永久不限时300",
+      "priceCny": 300,
+      "note": "限时/限量活动价，单独归档不作为常规在售报价。"
+    },
+    {
+      "planId": "xingdaomeng-plan-9",
+      "brandId": "xingdaomeng",
+      "name": "星岛梦·永久不限时1TB",
+      "priceCny": 600,
+      "note": "限时/限量活动价，单独归档不作为常规在售报价。"
+    },
+    {
+      "planId": "weitu-plan-1",
+      "brandId": "weitu",
+      "name": "唯兔云·节假日限时开启（14.9元）",
+      "priceCny": 14.9,
+      "note": "限时/限量活动价，单独归档不作为常规在售报价。"
+    },
+    {
+      "planId": "weitu-plan-7",
+      "brandId": "weitu",
+      "name": "唯兔云·年付版限量款",
+      "priceCny": 79.9,
+      "note": "限时/限量活动价，单独归档不作为常规在售报价。"
+    },
+    {
+      "planId": "weitu-plan-8",
+      "brandId": "weitu",
+      "name": "唯兔云·永久不限时",
+      "priceCny": 100,
+      "note": "限时/限量活动价，单独归档不作为常规在售报价。"
+    },
+    {
+      "planId": "weitu-plan-9",
+      "brandId": "weitu",
+      "name": "唯兔云·永久不限时",
+      "priceCny": 160,
+      "note": "限时/限量活动价，单独归档不作为常规在售报价。"
+    },
+    {
+      "planId": "weitu-plan-10",
+      "brandId": "weitu",
+      "name": "唯兔云·永久不限时",
+      "priceCny": 340,
+      "note": "限时/限量活动价，单独归档不作为常规在售报价。"
+    },
+    {
+      "planId": "ermaoyun-plan-6",
+      "brandId": "ermaoyun",
+      "name": "二猫云·不限时套餐",
+      "priceCny": 99,
+      "note": "限时/限量活动价，单独归档不作为常规在售报价。"
+    },
+    {
+      "planId": "worryfree-plan-6",
+      "brandId": "worryfree",
+      "name": "100G永久不限时 无忧链接",
+      "priceCny": 108,
+      "note": "限时/限量活动价，单独归档不作为常规在售报价。"
+    },
+    {
+      "planId": "worryfree-plan-7",
+      "brandId": "worryfree",
+      "name": "300G永久不限时 无忧链接",
+      "priceCny": 298,
+      "note": "限时/限量活动价，单独归档不作为常规在售报价。"
+    },
+    {
+      "planId": "firefly-plan-6",
+      "brandId": "firefly",
+      "name": "Firefly 不限时",
+      "priceCny": 100,
+      "note": "限时/限量活动价，单独归档不作为常规在售报价。"
+    },
+    {
+      "planId": "yifanyun-plan-6",
+      "brandId": "yifanyun",
+      "name": "轻享版·不限时包",
+      "priceCny": 100,
+      "note": "限时/限量活动价，单独归档不作为常规在售报价。"
+    },
+    {
+      "planId": "yifanyun-plan-7",
+      "brandId": "yifanyun",
+      "name": "舒享版·不限时包",
+      "priceCny": 200,
+      "note": "限时/限量活动价，单独归档不作为常规在售报价。"
+    },
+    {
+      "planId": "yifanyun-plan-8",
+      "brandId": "yifanyun",
+      "name": "尊享版·不限时包",
+      "priceCny": 400,
+      "note": "限时/限量活动价，单独归档不作为常规在售报价。"
+    },
+    {
+      "planId": "sogoyun-plan-6",
+      "brandId": "sogoyun",
+      "name": "SOGO基础餐不限时版",
+      "priceCny": 120,
+      "note": "限时/限量活动价，单独归档不作为常规在售报价。"
+    },
+    {
+      "planId": "sogoyun-plan-7",
+      "brandId": "sogoyun",
+      "name": "SOGO优选餐不限时版",
+      "priceCny": 220,
+      "note": "限时/限量活动价，单独归档不作为常规在售报价。"
+    },
+    {
+      "planId": "sogoyun-plan-8",
+      "brandId": "sogoyun",
+      "name": "SOGO强化餐不限时版",
+      "priceCny": 450,
+      "note": "限时/限量活动价，单独归档不作为常规在售报价。"
+    },
+    {
+      "planId": "sogoyun-plan-9",
+      "brandId": "sogoyun",
+      "name": "SOGO至尊餐不限时版",
+      "priceCny": 850,
+      "note": "限时/限量活动价，单独归档不作为常规在售报价。"
+    },
+    {
+      "planId": "globalcloud-plan-7",
+      "brandId": "globalcloud",
+      "name": "BGP 智能优化·不限时轻量包",
+      "priceCny": 100,
+      "note": "限时/限量活动价，单独归档不作为常规在售报价。"
+    },
+    {
+      "planId": "globalcloud-plan-8",
+      "brandId": "globalcloud",
+      "name": "BGP 智能优化·不限时标准包",
+      "priceCny": 360,
+      "note": "限时/限量活动价，单独归档不作为常规在售报价。"
+    },
+    {
+      "planId": "globalcloud-plan-9",
+      "brandId": "globalcloud",
+      "name": "BGP 智能优化·不限时大容量包",
+      "priceCny": 700,
+      "note": "限时/限量活动价，单独归档不作为常规在售报价。"
+    },
+    {
+      "planId": "edgenova-plan-1",
+      "brandId": "edgenova",
+      "name": "限时月付",
+      "priceCny": 15,
+      "note": "限时/限量活动价，单独归档不作为常规在售报价。"
+    },
+    {
+      "planId": "edgenova-plan-14",
+      "brandId": "edgenova",
+      "name": "限时年付",
+      "priceCny": 108,
+      "note": "限时/限量活动价，单独归档不作为常规在售报价。"
+    }
+  ]
+}

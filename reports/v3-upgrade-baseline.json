@@ -1,0 +1,946 @@
+{
+  "capturedAt": "2026-12-26",
+  "version": "v1.1.1-pre-v3-upgrade",
+  "totalBuiltPages": 125,
+  "byLevel": {
+    "L1": 37,
+    "L2": 87,
+    "L0": 1
+  },
+  "byGrade": {
+    "S+": 28,
+    "S++": 12,
+    "A": 34,
+    "B": 35,
+    "T": 16
+  },
+  "totalPureHanAcrossSite": 266153,
+  "belowTargetCount": 32,
+  "keywords": {
+    "generatedAt": "2026-12-26",
+    "totalCandidates": 5207,
+    "clusters": 112
+  },
+  "mainContentLinks": 3006,
+  "brokenLinks": 0,
+  "orphanPages": 0,
+  "lowestInDegree": [
+    [
+      "/ai/audio/",
+      2
+    ],
+    [
+      "/ai/images/",
+      2
+    ],
+    [
+      "/ai/office/",
+      2
+    ],
+    [
+      "/ai/video/",
+      2
+    ],
+    [
+      "/ai/chat/",
+      3
+    ],
+    [
+      "/clients/linux/",
+      3
+    ],
+    [
+      "/ai/coding/",
+      4
+    ],
+    [
+      "/brands/lingdongcloud/",
+      4
+    ],
+    [
+      "/brands/wavenet/",
+      4
+    ],
+    [
+      "/clients/android/",
+      4
+    ]
+  ],
+  "pages": [
+    {
+      "url": "/about/",
+      "grade": "S+",
+      "actualHanChars": 341,
+      "committedHanChars": 600,
+      "depthStatus": "BELOW_TARGET"
+    },
+    {
+      "url": "/ai-network/",
+      "grade": "S++",
+      "actualHanChars": 12019,
+      "committedHanChars": 10000,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/ai/audio/",
+      "grade": "S+",
+      "actualHanChars": 440,
+      "committedHanChars": 600,
+      "depthStatus": "BELOW_TARGET"
+    },
+    {
+      "url": "/ai/chat/",
+      "grade": "S+",
+      "actualHanChars": 2612,
+      "committedHanChars": 600,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/ai/coding/",
+      "grade": "S+",
+      "actualHanChars": 988,
+      "committedHanChars": 600,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/ai/images/",
+      "grade": "S+",
+      "actualHanChars": 825,
+      "committedHanChars": 600,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/ai/",
+      "grade": "S+",
+      "actualHanChars": 279,
+      "committedHanChars": 600,
+      "depthStatus": "BELOW_TARGET"
+    },
+    {
+      "url": "/ai/office/",
+      "grade": "S+",
+      "actualHanChars": 680,
+      "committedHanChars": 600,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/ai/short-drama/",
+      "grade": "S+",
+      "actualHanChars": 582,
+      "committedHanChars": 600,
+      "depthStatus": "BELOW_TARGET"
+    },
+    {
+      "url": "/ai/video/",
+      "grade": "S+",
+      "actualHanChars": 720,
+      "committedHanChars": 600,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/backup/",
+      "grade": "S+",
+      "actualHanChars": 401,
+      "committedHanChars": 600,
+      "depthStatus": "BELOW_TARGET"
+    },
+    {
+      "url": "/beginners/",
+      "grade": "S++",
+      "actualHanChars": 15692,
+      "committedHanChars": 12000,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/brands/breezenet/",
+      "grade": "A",
+      "actualHanChars": 1208,
+      "committedHanChars": 500,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/brands/civetnet/",
+      "grade": "A",
+      "actualHanChars": 1144,
+      "committedHanChars": 500,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/brands/dalaoyun/",
+      "grade": "A",
+      "actualHanChars": 1037,
+      "committedHanChars": 500,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/brands/edgenova/",
+      "grade": "A",
+      "actualHanChars": 990,
+      "committedHanChars": 500,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/brands/ermaoyun/",
+      "grade": "A",
+      "actualHanChars": 1196,
+      "committedHanChars": 500,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/brands/firefly/",
+      "grade": "A",
+      "actualHanChars": 990,
+      "committedHanChars": 500,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/brands/flashleap/",
+      "grade": "A",
+      "actualHanChars": 958,
+      "committedHanChars": 500,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/brands/flycat/",
+      "grade": "A",
+      "actualHanChars": 1260,
+      "committedHanChars": 500,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/brands/globalcloud/",
+      "grade": "A",
+      "actualHanChars": 1067,
+      "committedHanChars": 500,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/brands/guangnianti/",
+      "grade": "A",
+      "actualHanChars": 1121,
+      "committedHanChars": 500,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/brands/guangsuyun/",
+      "grade": "S++",
+      "actualHanChars": 13121,
+      "committedHanChars": 10000,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/brands/huanqiuti/",
+      "grade": "A",
+      "actualHanChars": 946,
+      "committedHanChars": 500,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/brands/",
+      "grade": "A",
+      "actualHanChars": 245,
+      "committedHanChars": 500,
+      "depthStatus": "BELOW_TARGET"
+    },
+    {
+      "url": "/brands/invisible/",
+      "grade": "A",
+      "actualHanChars": 1000,
+      "committedHanChars": 500,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/brands/jilianyun/",
+      "grade": "A",
+      "actualHanChars": 1171,
+      "committedHanChars": 500,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/brands/kexinyun/",
+      "grade": "A",
+      "actualHanChars": 1249,
+      "committedHanChars": 500,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/brands/kuaili/",
+      "grade": "A",
+      "actualHanChars": 1147,
+      "committedHanChars": 500,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/brands/lingdongcloud/",
+      "grade": "A",
+      "actualHanChars": 1008,
+      "committedHanChars": 500,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/brands/liulianyun/",
+      "grade": "A",
+      "actualHanChars": 962,
+      "committedHanChars": 500,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/brands/roxi/",
+      "grade": "A",
+      "actualHanChars": 1050,
+      "committedHanChars": 500,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/brands/shandianshu/",
+      "grade": "A",
+      "actualHanChars": 926,
+      "committedHanChars": 500,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/brands/shenxing/",
+      "grade": "A",
+      "actualHanChars": 969,
+      "committedHanChars": 500,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/brands/sogoyun/",
+      "grade": "A",
+      "actualHanChars": 1113,
+      "committedHanChars": 500,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/brands/speedworld/",
+      "grade": "A",
+      "actualHanChars": 1156,
+      "committedHanChars": 500,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/brands/tiziyun/",
+      "grade": "A",
+      "actualHanChars": 979,
+      "committedHanChars": 500,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/brands/twilight/",
+      "grade": "A",
+      "actualHanChars": 1098,
+      "committedHanChars": 500,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/brands/u1s1/",
+      "grade": "A",
+      "actualHanChars": 1116,
+      "committedHanChars": 500,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/brands/wavenet/",
+      "grade": "A",
+      "actualHanChars": 922,
+      "committedHanChars": 500,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/brands/weitu/",
+      "grade": "A",
+      "actualHanChars": 1182,
+      "committedHanChars": 500,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/brands/worryfree/",
+      "grade": "A",
+      "actualHanChars": 1192,
+      "committedHanChars": 500,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/brands/xiaoming-cloud/",
+      "grade": "A",
+      "actualHanChars": 933,
+      "committedHanChars": 500,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/brands/xingdaomeng/",
+      "grade": "A",
+      "actualHanChars": 1230,
+      "committedHanChars": 500,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/brands/yifanyun/",
+      "grade": "A",
+      "actualHanChars": 1093,
+      "committedHanChars": 500,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/brands/yunjiexian/",
+      "grade": "A",
+      "actualHanChars": 972,
+      "committedHanChars": 500,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/brands/yuzoucloud/",
+      "grade": "A",
+      "actualHanChars": 1133,
+      "committedHanChars": 500,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/budget/",
+      "grade": "S++",
+      "actualHanChars": 13477,
+      "committedHanChars": 10000,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/clash/",
+      "grade": "S++",
+      "actualHanChars": 14355,
+      "committedHanChars": 12000,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/clients/android/",
+      "grade": "B",
+      "actualHanChars": 1104,
+      "committedHanChars": 300,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/clients/clash-meta-for-android/",
+      "grade": "B",
+      "actualHanChars": 430,
+      "committedHanChars": 300,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/clients/clash-mi/",
+      "grade": "B",
+      "actualHanChars": 459,
+      "committedHanChars": 300,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/clients/clash-nyanpasu/",
+      "grade": "B",
+      "actualHanChars": 486,
+      "committedHanChars": 300,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/clients/clash-party/",
+      "grade": "B",
+      "actualHanChars": 499,
+      "committedHanChars": 300,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/clients/clash-verge-rev/",
+      "grade": "B",
+      "actualHanChars": 448,
+      "committedHanChars": 300,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/clients/flclash/",
+      "grade": "B",
+      "actualHanChars": 459,
+      "committedHanChars": 300,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/clients/hiddify/",
+      "grade": "B",
+      "actualHanChars": 453,
+      "committedHanChars": 300,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/clients/homeproxy/",
+      "grade": "B",
+      "actualHanChars": 475,
+      "committedHanChars": 300,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/clients/",
+      "grade": "B",
+      "actualHanChars": 183,
+      "committedHanChars": 300,
+      "depthStatus": "BELOW_TARGET"
+    },
+    {
+      "url": "/clients/ios/",
+      "grade": "B",
+      "actualHanChars": 1543,
+      "committedHanChars": 300,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/clients/karing/",
+      "grade": "B",
+      "actualHanChars": 455,
+      "committedHanChars": 300,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/clients/linux/",
+      "grade": "B",
+      "actualHanChars": 1365,
+      "committedHanChars": 300,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/clients/macos/",
+      "grade": "B",
+      "actualHanChars": 1608,
+      "committedHanChars": 300,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/clients/nekobox-android/",
+      "grade": "B",
+      "actualHanChars": 471,
+      "committedHanChars": 300,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/clients/nikki/",
+      "grade": "B",
+      "actualHanChars": 435,
+      "committedHanChars": 300,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/clients/oneclick/",
+      "grade": "B",
+      "actualHanChars": 504,
+      "committedHanChars": 300,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/clients/openclash/",
+      "grade": "B",
+      "actualHanChars": 462,
+      "committedHanChars": 300,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/clients/openwrt/",
+      "grade": "B",
+      "actualHanChars": 632,
+      "committedHanChars": 300,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/clients/passwall2/",
+      "grade": "B",
+      "actualHanChars": 433,
+      "committedHanChars": 300,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/clients/potatso/",
+      "grade": "B",
+      "actualHanChars": 496,
+      "committedHanChars": 300,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/clients/quantumult-x/",
+      "grade": "B",
+      "actualHanChars": 481,
+      "committedHanChars": 300,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/clients/shadowrocket/",
+      "grade": "B",
+      "actualHanChars": 517,
+      "committedHanChars": 300,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/clients/sing-box-android/",
+      "grade": "B",
+      "actualHanChars": 463,
+      "committedHanChars": 300,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/clients/sing-box-desktop/",
+      "grade": "B",
+      "actualHanChars": 502,
+      "committedHanChars": 300,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/clients/sing-box-ios/",
+      "grade": "B",
+      "actualHanChars": 483,
+      "committedHanChars": 300,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/clients/sing-box-macos/",
+      "grade": "B",
+      "actualHanChars": 465,
+      "committedHanChars": 300,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/clients/stash/",
+      "grade": "B",
+      "actualHanChars": 485,
+      "committedHanChars": 300,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/clients/streisand/",
+      "grade": "B",
+      "actualHanChars": 451,
+      "committedHanChars": 300,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/clients/surge-ios/",
+      "grade": "B",
+      "actualHanChars": 469,
+      "committedHanChars": 300,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/clients/surge-mac/",
+      "grade": "B",
+      "actualHanChars": 458,
+      "committedHanChars": 300,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/clients/v2raya/",
+      "grade": "B",
+      "actualHanChars": 518,
+      "committedHanChars": 300,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/clients/v2rayn/",
+      "grade": "B",
+      "actualHanChars": 481,
+      "committedHanChars": 300,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/clients/v2rayng/",
+      "grade": "B",
+      "actualHanChars": 429,
+      "committedHanChars": 300,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/clients/windows/",
+      "grade": "B",
+      "actualHanChars": 1509,
+      "committedHanChars": 300,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/compare/",
+      "grade": "T",
+      "actualHanChars": 4406,
+      "committedHanChars": 500,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/contact/",
+      "grade": "S+",
+      "actualHanChars": 168,
+      "committedHanChars": 600,
+      "depthStatus": "BELOW_TARGET"
+    },
+    {
+      "url": "/deals/",
+      "grade": "S+",
+      "actualHanChars": 435,
+      "committedHanChars": 600,
+      "depthStatus": "BELOW_TARGET"
+    },
+    {
+      "url": "/disclosure/",
+      "grade": "S+",
+      "actualHanChars": 340,
+      "committedHanChars": 600,
+      "depthStatus": "BELOW_TARGET"
+    },
+    {
+      "url": "/evidence/",
+      "grade": "T",
+      "actualHanChars": 2081,
+      "committedHanChars": 500,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/guide/choosing-an-airport/",
+      "grade": "S++",
+      "actualHanChars": 15659,
+      "committedHanChars": 12000,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/high-data/",
+      "grade": "S+",
+      "actualHanChars": 370,
+      "committedHanChars": 600,
+      "depthStatus": "BELOW_TARGET"
+    },
+    {
+      "url": "/",
+      "grade": "T",
+      "actualHanChars": 3178,
+      "committedHanChars": 500,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/methodology/",
+      "grade": "S+",
+      "actualHanChars": 667,
+      "committedHanChars": 600,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/monthly/",
+      "grade": "S+",
+      "actualHanChars": 390,
+      "committedHanChars": 600,
+      "depthStatus": "BELOW_TARGET"
+    },
+    {
+      "url": "/multi-device/",
+      "grade": "S++",
+      "actualHanChars": 11754,
+      "committedHanChars": 10000,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/network/",
+      "grade": "S+",
+      "actualHanChars": 412,
+      "committedHanChars": 600,
+      "depthStatus": "BELOW_TARGET"
+    },
+    {
+      "url": "/plans/",
+      "grade": "S++",
+      "actualHanChars": 18799,
+      "committedHanChars": 15000,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/pricing/",
+      "grade": "S+",
+      "actualHanChars": 537,
+      "committedHanChars": 600,
+      "depthStatus": "BELOW_TARGET"
+    },
+    {
+      "url": "/privacy/",
+      "grade": "S+",
+      "actualHanChars": 286,
+      "committedHanChars": 600,
+      "depthStatus": "BELOW_TARGET"
+    },
+    {
+      "url": "/research/",
+      "grade": "S+",
+      "actualHanChars": 223,
+      "committedHanChars": 600,
+      "depthStatus": "BELOW_TARGET"
+    },
+    {
+      "url": "/research/monthly-vs-annual/",
+      "grade": "S++",
+      "actualHanChars": 14565,
+      "committedHanChars": 12000,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/resources/",
+      "grade": "S+",
+      "actualHanChars": 146,
+      "committedHanChars": 600,
+      "depthStatus": "BELOW_TARGET"
+    },
+    {
+      "url": "/reviews/",
+      "grade": "S+",
+      "actualHanChars": 710,
+      "committedHanChars": 600,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/risks/",
+      "grade": "S++",
+      "actualHanChars": 14570,
+      "committedHanChars": 12000,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/routes/",
+      "grade": "S++",
+      "actualHanChars": 14349,
+      "committedHanChars": 12000,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/search/",
+      "grade": "T",
+      "actualHanChars": 100,
+      "committedHanChars": 500,
+      "depthStatus": "BELOW_TARGET"
+    },
+    {
+      "url": "/selector/",
+      "grade": "T",
+      "actualHanChars": 109,
+      "committedHanChars": 500,
+      "depthStatus": "BELOW_TARGET"
+    },
+    {
+      "url": "/sitemap/",
+      "grade": "S+",
+      "actualHanChars": 459,
+      "committedHanChars": 600,
+      "depthStatus": "BELOW_TARGET"
+    },
+    {
+      "url": "/software/",
+      "grade": "S+",
+      "actualHanChars": 6073,
+      "committedHanChars": 600,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/streaming/",
+      "grade": "S+",
+      "actualHanChars": 789,
+      "committedHanChars": 600,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/subscriptions/",
+      "grade": "S+",
+      "actualHanChars": 540,
+      "committedHanChars": 600,
+      "depthStatus": "BELOW_TARGET"
+    },
+    {
+      "url": "/tools/break-even/",
+      "grade": "T",
+      "actualHanChars": 114,
+      "committedHanChars": 500,
+      "depthStatus": "BELOW_TARGET"
+    },
+    {
+      "url": "/tools/budget/",
+      "grade": "T",
+      "actualHanChars": 97,
+      "committedHanChars": 500,
+      "depthStatus": "BELOW_TARGET"
+    },
+    {
+      "url": "/tools/compatibility/",
+      "grade": "T",
+      "actualHanChars": 137,
+      "committedHanChars": 500,
+      "depthStatus": "BELOW_TARGET"
+    },
+    {
+      "url": "/tools/devices/",
+      "grade": "T",
+      "actualHanChars": 114,
+      "committedHanChars": 500,
+      "depthStatus": "BELOW_TARGET"
+    },
+    {
+      "url": "/tools/diagnostics/",
+      "grade": "T",
+      "actualHanChars": 828,
+      "committedHanChars": 500,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/tools/",
+      "grade": "T",
+      "actualHanChars": 649,
+      "committedHanChars": 500,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/tools/multiplier/",
+      "grade": "T",
+      "actualHanChars": 86,
+      "committedHanChars": 500,
+      "depthStatus": "BELOW_TARGET"
+    },
+    {
+      "url": "/tools/one-time-lifespan/",
+      "grade": "T",
+      "actualHanChars": 140,
+      "committedHanChars": 500,
+      "depthStatus": "BELOW_TARGET"
+    },
+    {
+      "url": "/tools/price-history/",
+      "grade": "T",
+      "actualHanChars": 110,
+      "committedHanChars": 500,
+      "depthStatus": "BELOW_TARGET"
+    },
+    {
+      "url": "/tools/risk-check/",
+      "grade": "T",
+      "actualHanChars": 432,
+      "committedHanChars": 500,
+      "depthStatus": "BELOW_TARGET"
+    },
+    {
+      "url": "/tools/traffic/",
+      "grade": "T",
+      "actualHanChars": 116,
+      "committedHanChars": 500,
+      "depthStatus": "BELOW_TARGET"
+    },
+    {
+      "url": "/troubleshooting/",
+      "grade": "S+",
+      "actualHanChars": 591,
+      "committedHanChars": 600,
+      "depthStatus": "BELOW_TARGET"
+    },
+    {
+      "url": "/usage-based/",
+      "grade": "S++",
+      "actualHanChars": 16627,
+      "committedHanChars": 10000,
+      "depthStatus": "MET"
+    },
+    {
+      "url": "/vpn/",
+      "grade": "S+",
+      "actualHanChars": 591,
+      "committedHanChars": 600,
+      "depthStatus": "BELOW_TARGET"
+    }
+  ]
+}

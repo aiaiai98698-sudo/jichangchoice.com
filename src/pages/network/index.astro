@@ -1,0 +1,55 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const CONCEPTS = [
+  { term: 'IEPL / IPLC 专线', def: '跨境企业内网以太网/点对点专线架构，绕开公网拥堵出口，晚高峰丢包与抖动通常更可控，但成本高于公网中转且具体链路真实性无法仅靠单次测速图证明。' },
+  { term: 'BGP 中转与直连', def: '中转通过国内多线入口机房转发至境外落地，改善单一运营商跨网绕路；直连直接由本地宽带连接境外服务器，易受晚高峰国际出口波动影响。' },
+  { term: 'VLESS / Trojan / Shadowsocks / Hysteria2', def: '主流代理传输协议。协议本身不等于速度保证，但直接决定客户端内核兼容要求（例如 Hysteria2 需 Mihomo/sing-box 较新版本）。' },
+  { term: '原生 IP / 独享 IP / 广播 IP', def: '影响流媒体与 AI 平台的地区识别与风控概率；普通共享节点多为商宽或机房 IP，独享原生 IP 通常仅在高价定制档提供并需单独确认。' },
+  { term: 'RTT / 抖动 / 丢包率 / 带宽', def: 'RTT 反映单次往返响应，抖动反映延迟波动幅度，丢包率决定网页与视频重传卡顿；标称单节点峰值带宽不等于任何时段的个人独享吞吐。' },
+  { term: '流量倍率（Multiplier）', def: '计费流量 = 原始传输流量 × 节点倍率。例如 2x 倍率节点传输 10GB 扣除 20GB 套餐额度，对比大流量套餐时必须同时核对倍率。' },
+];
+---
+
+<BaseLayout
+  title="网络技术、代理协议与线路术语百科 - 机场选择 JichangChoice"
+  description="面向机场选购用户的网络技术知识百科：讲清 IEPL、IPLC、BGP 中转、直连、VLESS、Trojan、Shadowsocks、Hysteria2、原生 IP、延迟抖动与流量倍率对消费决策的真实影响。"
+  canonicalPath="/network/"
+  pageType="TechArticle"
+  breadcrumbs={[{ name: '首页', href: '/' }, { name: '网络技术百科', href: '/network/' }]}
+>
+  <section class="section" style="padding-top:28px;">
+    <div class="container">
+      <nav class="breadcrumbs"><a href="/">首页</a><span>/</span><span>网络技术百科</span></nav>
+      <div class="section-head">
+        <div>
+          <div class="section-eyebrow">技术基础 · 面向选购而非堆砌术语</div>
+          <h1 class="section-title" style="font-size:clamp(26px,3.2vw,38px);">机场网络技术、协议与线路百科</h1>
+          <p class="section-sub">理解每个技术名词的定义、使用门槛、常见营销误解以及对真实购买决策的影响。</p>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <a href="/routes/" class="btn btn-primary">线路选择专题</a>
+          <a href="/evidence/" class="btn btn-secondary">查看 24 张实测快照</a>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        {CONCEPTS.map((c) => (
+          <article class="card">
+            <h2 style="font-size:19px;margin:0 0 8px;">{c.term}</h2>
+            <p style="margin:0;font-size:14.5px;color:var(--jc-muted);">{c.def}</p>
+          </article>
+        ))}
+      </div>
+      <div class="card" style="margin-top:28px;background:#FAFBFD;">
+        <h2 style="font-size:19px;margin:0 0 10px;">把网络术语翻译成真实选购决策：三条实战法则</h2>
+        <p style="font-size:14.5px;color:var(--jc-ink);margin:0 0 10px;line-height:1.78;">
+          面对服务商页面密集的 IEPL、IPLC、BGP、CN2 GIA、VLESS Reality、原生 IP 与 2.5Gbps 峰值速率等术语，消费者无需背诵网络工程教科书，只需守住三条判断法则：其一，底层专线名词属于服务商申报信息，无法仅凭一张测速图证明真实物理路径，必须搭配首月小额月付验证自己当地宽带（电信/联通/移动）在晚高峰的体感；其二，标称单节点峰值带宽不等于个人独享速率，延迟、抖动与丢包率对办公、视频会议与 AI 流式对话的体感影响往往远高于峰值测速数字；其三，节点倍率与重置周期直接改写有效流量成本，10GB 真实传输走 2x 倍率节点即扣除 20GB 计费额度。
+        </p>
+        <p style="font-size:14px;color:var(--jc-muted);margin:0;line-height:1.75;">
+          推荐按需求深入阅读：<a href="/routes/">线路选择 S++ 旗舰指南</a>、<a href="/clash/">Clash / Mihomo 生态专区</a>、<a href="/subscriptions/">订阅格式与安全教程</a>、<a href="/troubleshooting/">故障排查手册</a>、<a href="/clients/linux/">Linux 客户端指南</a>以及<a href="/evidence/">24 张实测与解锁快照证据库</a>。
+        </p>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

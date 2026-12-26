@@ -1,0 +1,59 @@
+---
+import { EXTRA_SECTIONS, FOOTER_LINKS, SITE, UTILITY_NAV } from '../lib/navigation';
+---
+
+<footer class="site-footer" data-pagefind-ignore="all">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div style="display:flex;align-items:center;gap:10px;margin-bottom:12px;">
+          <img src="/brand/logo-mark.svg" alt="机场选择 Logo" width="34" height="34" />
+          <div>
+            <strong style="color:#fff;font-size:18px;display:block;line-height:1.2;">{SITE.brandZh} {SITE.brandEn}</strong>
+            <span style="font-size:12px;color:#9BB3FF;">{SITE.domain}</span>
+          </div>
+        </div>
+        <p style="font-size:14px;line-height:1.7;margin:0 0 12px;color:#B9CDE8;">
+          以用户真实预算、计费流量、付款周期与设备兼容条件为起点的独立消费决策知识门户。商业推荐位与客观筛选、对比、计算算法完全隔离。
+        </p>
+        <p style="font-size:13px;color:#8FA8C9;margin:0;">
+          站长联系 Telegram：<code>{SITE.telegram}</code> · 数据更新：{SITE.updatedAt}
+        </p>
+      </div>
+
+      <div>
+        <h4>核心决策工具</h4>
+        <ul>
+          {UTILITY_NAV.map((u) => (
+            <li><a href={u.href}>{u.label}</a></li>
+          ))}
+          <li><a href="/tools/break-even/">月付年付临界点计算器</a></li>
+          <li><a href="/tools/">全部 13 个决策工具</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>研究与数据库</h4>
+        <ul>
+          {EXTRA_SECTIONS.map((s) => (
+            <li><a href={s.href}>{s.label}</a></li>
+          ))}
+        </ul>
+      </div>
+
+      <div>
+        <h4>治理与合规</h4>
+        <ul>
+          {FOOTER_LINKS.map((f) => (
+            <li><a href={f.href}>{f.label}</a></li>
+          ))}
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 {SITE.brandZh} ({SITE.brandEn}) · 本站不冒充任何机场品牌官方网站，资料状态均按实标注。</span>
+      <span>含推广链接，通过链接注册可能为本站带来佣金 · 不收集任何订阅链接或账户凭据</span>
+    </div>
+  </div>
+</footer>

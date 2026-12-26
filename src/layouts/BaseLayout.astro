@@ -1,0 +1,144 @@
+---
+import '../styles/global.css';
+import SiteHeader from '../components/SiteHeader.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+import { SITE } from '../lib/navigation';
+
+export interface BreadcrumbItem {
+  name: string;
+  href: string;
+}
+
+interface Props {
+  title: string;
+  description: string;
+  canonicalPath?: string;
+  noindex?: boolean;
+  pageType?: 'WebSite' | 'WebPage' | 'CollectionPage' | 'Article' | 'TechArticle' | 'WebApplication';
+  datePublished?: string;
+  dateModified?: string;
+  breadcrumbs?: BreadcrumbItem[];
+  extraJsonLd?: Record<string, any> | Array<Record<string, any>>;
+}
+
+const {
+  title,
+  description,
+  canonicalPath = Astro.url.pathname,
+  noindex = false,
+  pageType = 'WebPage',
+  datePublished = '2026-12-26',
+  dateModified = SITE.updatedAt,
+  breadcrumbs = [],
+  extraJsonLd,
+} = Astro.props;
+
+const normPath = canonicalPath === '/' ? '/' : (canonicalPath.endsWith('/') ? canonicalPath : `${canonicalPath}/`);
+const canonicalUrl = `${SITE.origin}${normPath}`;
+const robotsContent = (!SITE.indexable || noindex) ? 'noindex, nofollow' : 'index, follow';
+
+const orgNode = {
+  '@type': 'Organization',
+  '@id': `${SITE.origin}/#organization`,
+  name: `${SITE.brandZh} ${SITE.brandEn}`,
+  url: `${SITE.origin}/`,
+  logo: {
+    '@type': 'ImageObject',
+    url: `${SITE.origin}/brand/logo-mark.svg`,
+    width: 64,
+    height: 64,
+  },
+  sameAs: [],
+};
+
+const websiteNode = {
+  '@type': 'WebSite',
+  '@id': `${SITE.origin}/#website`,
+  url: `${SITE.origin}/`,
+  name: `${SITE.brandZh} ${SITE.brandEn}`,
+  inLanguage: 'zh-CN',
+  publisher: { '@id': `${SITE.origin}/#organization` },
+};
+
+const pageNode: Record<string, any> = {
+  '@type': pageType === 'WebSite' ? 'WebPage' : pageType,
+  '@id': `${canonicalUrl}#webpage`,
+  url: canonicalUrl,
+  name: title,
+  description,
+  inLanguage: 'zh-CN',
+  isPartOf: { '@id': `${SITE.origin}/#website` },
+  datePublished,
+  dateModified,
+};
+
+if (pageType === 'Article' || pageType === 'TechArticle') {
+  pageNode.headline = title;
+  pageNode.author = { '@id': `${SITE.origin}/#organization` };
+  pageNode.publisher = { '@id': `${SITE.origin}/#organization` };
+}
+
+const graph: any[] = [orgNode, websiteNode, pageNode];
+
+if (breadcrumbs.length > 0) {
+  graph.push({
+    '@type': 'BreadcrumbList',
+    '@id': `${canonicalUrl}#breadcrumb`,
+    itemListElement: breadcrumbs.map((b, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      name: b.name,
+      item: `${SITE.origin}${b.href.endsWith('/') ? b.href : `${b.href}/`}`,
+    })),
+  });
+}
+
+if (extraJsonLd) {
+  if (Array.isArray(extraJsonLd)) graph.push(...extraJsonLd);
+  else graph.push(extraJsonLd);
+}
+
+const jsonLdString = JSON.stringify({ '@context': 'https://schema.org', '@graph': graph });
+---
+
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="robots" content={robotsContent} />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta property="og:type" content={pageType === 'Article' || pageType === 'TechArticle' ? 'article' : 'website'} />
+    <meta property="og:site_name" content={`${SITE.brandZh} ${SITE.brandEn}`} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content={`${SITE.origin}/og/jichangchoice-og.png`} />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="机场选择 JichangChoice — 机场怎么选？先看你的需求。" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={`${SITE.origin}/og/jichangchoice-og.png`} />
+    <meta name="twitter:image:alt" content="机场选择 JichangChoice — 机场怎么选？先看你的需求。" />
+    <meta name="dateModified" content={dateModified} />
+    {SITE.verify.google && <meta name="google-site-verification" content={SITE.verify.google} />}
+    {SITE.verify.bing && <meta name="msvalidate.01" content={SITE.verify.bing} />}
+    {SITE.verify.baidu && <meta name="baidu-site-verification" content={SITE.verify.baidu} />}
+    {SITE.verify.shenma && <meta name="shenma-site-verification" content={SITE.verify.shenma} />}
+    <script type="application/ld+json" set:html={jsonLdString} />
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">跳至主要正文</a>
+    <SiteHeader currentPath={normPath} />
+    <main id="main-content" data-pagefind-body={noindex ? undefined : ''}>
+      <slot />
+    </main>
+    <SiteFooter />
+  </body>
+</html>

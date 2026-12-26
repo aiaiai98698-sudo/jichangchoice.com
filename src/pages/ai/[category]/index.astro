@@ -1,0 +1,72 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { getAiTools } from '../../../lib/data';
+
+const META: Record<string, { title: string; desc: string }> = {
+  chat: { title: 'AI 对话与搜索研究工具', desc: '整理主流通用对话模型与 AI 检索工具的官方入口、核查任务与地区/账号使用条件。' },
+  office: { title: 'AI 办公与自动化工作流工具', desc: '汇总文档理解、表格协作、演示与工作流自动化 AI 工具，重点核对数据隐私与团队授权。' },
+  coding: { title: 'AI 编程与开发工具', desc: '梳理代码补全、命令行智能体与 IDE 集成工具，区分客户端、模型 API 与订阅计费口径。' },
+  images: { title: 'AI 图像生成与设计工具', desc: '整理文生图、图生图与视觉设计工具的商用授权边界、水印规则与分辨率限制。' },
+  video: { title: 'AI 视频生成工具', desc: '对比视频生成工具的积分/按秒计费规则、角色一致性方法与版权合规要求。' },
+  audio: { title: 'AI 语音与音频工具', desc: '整理配音、语音转写与配乐工具，强调人物声音授权与合规商用边界。' },
+};
+
+export function getStaticPaths() {
+  return ['chat', 'office', 'coding', 'images', 'video', 'audio'].map((category) => ({
+    params: { category },
+  }));
+}
+
+const { category } = Astro.params;
+const info = META[category];
+const list = getAiTools().filter((t) => t.categorySlug === category);
+---
+
+<BaseLayout
+  title={`${info.title}（${list.length} 款工具档案） - 机场选择`}
+  description={info.desc}
+  canonicalPath={`/ai/${category}/`}
+  pageType="CollectionPage"
+  breadcrumbs={[{ name: '首页', href: '/' }, { name: 'AI 工具', href: '/ai/' }, { name: info.title, href: `/ai/${category}/` }]}
+>
+  <section class="section" style="padding-top:28px;">
+    <div class="container">
+      <nav class="breadcrumbs"><a href="/">首页</a><span>/</span><a href="/ai/">AI 工具</a><span>/</span><span>{info.title}</span></nav>
+      <div class="section-head">
+        <div>
+          <div class="section-eyebrow">AI 垂直分类 · 共 {list.length} 款</div>
+          <h1 class="section-title" style="font-size:clamp(26px,3.2vw,38px);">{info.title}</h1>
+          <p class="section-sub">{info.desc}</p>
+        </div>
+        <a href="/ai-network/" class="btn btn-secondary">核对 AI 网络访问条件</a>
+      </div>
+
+      <div class="grid-2" style="margin-bottom:28px;">
+        {list.map((t) => (
+          <article class="card" id={t.entityId}>
+            <div style="display:flex;justify-content:space-between;gap:8px;margin-bottom:8px;">
+              <span class="badge badge-blue">{t.provider}</span>
+              <span class="badge badge-muted">{t.code} · {t.category}</span>
+            </div>
+            <h2 style="font-size:20px;margin:0 0 8px;">{t.name}</h2>
+            <p style="font-size:14.5px;color:var(--jc-ink);">{t.intro}</p>
+            {t.researchTask && <p style="font-size:13.5px;"><strong>建议验证任务：</strong>{t.researchTask}</p>}
+            {t.limits && <p style="font-size:13.5px;color:var(--jc-warn);"><strong>条件与限制：</strong>{t.limits}</p>}
+            {t.officialUrl && (
+              <a href={t.officialUrl} target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" style="margin-top:8px;">
+                访问官方入口核实
+              </a>
+            )}
+          </article>
+        ))}
+      </div>
+
+      <div class="card" style="background:#FAFBFD;">
+        <h2 style="font-size:18px;margin:0 0 8px;">继续浏览其他 AI 分类与网络条件</h2>
+        <p style="font-size:13.5px;color:var(--jc-muted);margin:0;">
+          分类跳转：<a href="/ai/">AI 工具总索引</a> · <a href="/ai/chat/">对话与研究</a> · <a href="/ai/office/">办公与自动化</a> · <a href="/ai/coding/">AI 编程</a> · <a href="/ai/images/">AI 图像设计</a> · <a href="/ai/video/">AI 视频生成</a> · <a href="/ai/audio/">AI 语音音频</a> · <a href="/ai/short-drama/">AI 短剧专题</a> · <a href="/ai-network/">AI 机场网络条件指南</a>
+        </p>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

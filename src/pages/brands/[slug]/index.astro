@@ -1,0 +1,374 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import {
+  getBrands,
+  getPlans,
+  getAffiliateConfig,
+  getEvidence,
+  formatCycleZh,
+  formatDataStatusZh,
+  formatDateYmd,
+} from '../../../lib/data';
+import { SITE } from '../../../lib/navigation';
+import { CURATED_COMPARISONS } from '../../../lib/brand-comparisons';
+import * as gsyStudy from '../../../content/flagships/guangsuyun-study.md';
+import * as twilightStudy from '../../../content/brand-studies/twilight.md';
+import * as flycatStudy from '../../../content/brand-studies/flycat.md';
+import * as breezenetStudy from '../../../content/brand-studies/breezenet.md';
+import * as dalaoyunStudy from '../../../content/brand-studies/dalaoyun.md';
+import * as kexinyunStudy from '../../../content/brand-studies/kexinyun.md';
+import * as xingdaomengStudy from '../../../content/brand-studies/xingdaomeng.md';
+import * as jilianyunStudy from '../../../content/brand-studies/jilianyun.md';
+import * as speedworldStudy from '../../../content/brand-studies/speedworld.md';
+import * as invisibleStudy from '../../../content/brand-studies/invisible.md';
+import * as u1s1Study from '../../../content/brand-studies/u1s1.md';
+import * as weituStudy from '../../../content/brand-studies/weitu.md';
+import * as guangniantiStudy from '../../../content/brand-studies/guangnianti.md';
+import * as kuailiStudy from '../../../content/brand-studies/kuaili.md';
+import * as ermaoyunStudy from '../../../content/brand-studies/ermaoyun.md';
+
+const BRAND_STUDIES: Record<string, typeof gsyStudy> = {
+  guangsuyun: gsyStudy,
+  twilight: twilightStudy,
+  flycat: flycatStudy,
+  breezenet: breezenetStudy,
+  dalaoyun: dalaoyunStudy,
+  kexinyun: kexinyunStudy,
+  xingdaomeng: xingdaomengStudy,
+  jilianyun: jilianyunStudy,
+  speedworld: speedworldStudy,
+  invisible: invisibleStudy,
+  u1s1: u1s1Study,
+  weitu: weituStudy,
+  guangnianti: guangniantiStudy,
+  kuaili: kuailiStudy,
+  ermaoyun: ermaoyunStudy,
+};
+
+export function getStaticPaths() {
+  const brands = getBrands();
+  return brands.map((brand) => ({
+    params: { slug: brand.slug },
+    props: { brand },
+  }));
+}
+
+const { brand } = Astro.props;
+const allBrands = getBrands();
+const allPlans = getPlans().filter((p) => p.brandId === brand.slug);
+const affConfig = getAffiliateConfig();
+const linkInfo = affConfig.links.find((l) => l.brandId === brand.slug);
+const evidenceList = getEvidence().filter((e) => e.brandId === brand.slug);
+const isGsy = brand.slug === 'guangsuyun';
+
+const primaryPlans = isGsy ? allPlans.filter((p) => p.isPrimaryFixed) : allPlans;
+const pendingPlans = isGsy ? allPlans.filter((p) => !p.isPrimaryFixed) : [];
+
+const canShowAffiliate =
+  SITE.commercialLinksEnabled && !brand.isHistorical && linkInfo?.enabled && Boolean(linkInfo?.primaryUrl);
+
+const peerBrands = allBrands
+  .filter((b) => !b.isHistorical && b.slug !== brand.slug)
+  .slice(0, 4);
+
+// 同步 FAQPage JSON-LD（确保与页面可见 h3 逐字一致）
+const visibleFaqs = brand.faqs.slice(0, 6);
+const faqJsonLd =
+  visibleFaqs.length > 0
+    ? {
+        '@type': 'FAQPage',
+        '@id': `${SITE.origin}${brand.canonicalUrl}#faq`,
+        mainEntity: visibleFaqs.map((f) => ({
+          '@type': 'Question',
+          name: f.q,
+          acceptedAnswer: { '@type': 'Answer', text: f.a },
+        })),
+      }
+    : undefined;
+
+const studyMod = BRAND_STUDIES[brand.slug];
+const studyHeadings = studyMod ? studyMod.getHeadings().filter((h) => h.depth === 2) : [];
+const StudyContent = studyMod ? studyMod.Content : null;
+const relatedComparisons = CURATED_COMPARISONS.filter((c) => c.brandA === brand.slug || c.brandB === brand.slug);
+---
+
+<BaseLayout
+  title={
+    isGsy
+      ? '光速云深度选购研究：四档固定套餐、临界点计算与 6 张实测证据核查 - 机场选择'
+      : studyMod
+        ? `${brand.name}深度选购研究：套餐拆解、临界点计算与购前核查 - 机场选择`
+        : `${brand.name}机场档案与套餐选购核查：价格周期、客户端与限制条件 - 机场选择`
+  }
+  description={`${brand.name}客观事实档案：收录 ${allPlans.length} 条套餐价格记录、线路与客户端兼容条件、适用与不适用场景及购前风险核查项。`}
+  canonicalPath={brand.canonicalUrl}
+  pageType="Article"
+  dateModified={formatDateYmd(brand.updatedAt)}
+  breadcrumbs={[
+    { name: '首页', href: '/' },
+    { name: '品牌数据库', href: '/brands/' },
+    { name: brand.name, href: brand.canonicalUrl },
+  ]}
+  extraJsonLd={faqJsonLd}
+>
+  <section class="section" style="padding-top:28px;">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="面包屑">
+        <a href="/">首页</a><span>/</span><a href="/brands/">品牌数据库</a><span>/</span><span>{brand.name}</span>
+      </nav>
+
+      <div class="section-head">
+        <div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px;">
+            <span class="badge badge-muted">目录序号 #{String(brand.indexOrder).padStart(2, '0')}</span>
+            {isGsy && <span class="badge badge-lime">第一商业主推</span>}
+            {brand.isHistorical && (
+              <span class="badge badge-mismatch">历史归档 · 不入在售比较</span>
+            )}
+            {evidenceList.length > 0 && <span class="badge badge-match">含 {evidenceList.length} 张实测快照</span>}
+          </div>
+          <h1 class="section-title" style="font-size:clamp(26px,3.4vw,40px);">
+            {isGsy ? '光速云深度选购研究：套餐条件、付款临界点与实测证据核查' : `${brand.name}品牌档案与套餐选购核查`}
+          </h1>
+          <p class="section-sub">
+            {brand.foundedYear ? `资料记载 ${brand.foundedYear} 年起运营 · ` : ''}
+            更新日期：<span class="num">{formatDateYmd(brand.updatedAt)}</span> · 实体 ID：<code>{brand.slug}</code>
+          </p>
+        </div>
+
+        <div style="display:flex;gap:10px;flex-wrap:wrap;">
+          <a href="/selector/" class="btn btn-secondary">用条件筛选器检验</a>
+          <a href="/compare/" class="btn btn-secondary">加入横向对比</a>
+          {canShowAffiliate && linkInfo?.primaryUrl && (
+            <a
+              href={linkInfo.primaryUrl}
+              target="_blank"
+              rel="nofollow sponsored noopener"
+              class="btn btn-primary"
+            >
+              访问 {brand.name} 推广入口
+            </a>
+          )}
+        </div>
+      </div>
+
+      {canShowAffiliate ? (
+        <div class="disclosure-bar" style="margin-bottom:22px;">
+          <strong>商业披露：</strong>含推广链接，通过链接注册可能为本站带来佣金。{brand.couponCode ? `原始资料记载优惠码：${brand.couponCode}（适用条件与时效以实时核验为准）。` : ''}本站不冒充任何品牌官方网站，商业展示位与三态筛选算法完全独立。
+        </div>
+      ) : (
+        <div class="notice-warn" style="margin-bottom:22px;">
+          <strong>入口状态说明（{formatDataStatusZh(linkInfo?.status || 'pending_review')}）：</strong>{linkInfo?.note || '该品牌推广入口当前未启用，仅展示客观资料与购前核查档案。'}
+        </div>
+      )}
+
+      {brand.tier === 'conflict_review' && (
+        <div class="notice-warn" style="margin-bottom:22px;">
+          <strong>原始资料商业排位冲突记录：</strong>{brand.name} 在 V2.2 品牌总索引顺序（第 {brand.indexOrder} 位）与详细档案序号（第 {brand.rawOrderInV22} 位）存在差异，已记录在 <code>data-conflicts.json</code>，等待人工复核，不静默篡改商业身份。
+        </div>
+      )}
+
+      <!-- Answer-First 摘要卡片 -->
+      <div class="card" style="margin-bottom:26px;">
+        <h2 style="margin:0 0 10px;font-size:20px;">核心结论与事实摘要</h2>
+        <p style="color:var(--jc-ink);font-size:15.5px;margin:0 0 14px;">{brand.intro}</p>
+        <div class="grid-3">
+          <div style="background:var(--jc-ice);padding:14px;border-radius:10px;">
+            <strong style="display:block;font-size:13.5px;margin-bottom:4px;">线路与协议资料</strong>
+            <span style="font-size:13.5px;color:var(--jc-muted);">{brand.networkSummary || '原始资料未完整披露，待核实。'}</span>
+          </div>
+          <div style="background:var(--jc-ice);padding:14px;border-radius:10px;">
+            <strong style="display:block;font-size:13.5px;margin-bottom:4px;">客户端与订阅支持</strong>
+            <span style="font-size:13.5px;color:var(--jc-muted);">{brand.clientSummary || '缺少完整客户端说明，购前须核实。'}</span>
+          </div>
+          <div style="background:var(--jc-ice);padding:14px;border-radius:10px;">
+            <strong style="display:block;font-size:13.5px;margin-bottom:4px;">设备与并发条件</strong>
+            <span style="font-size:13.5px;color:var(--jc-muted);">{brand.deviceConditionText}</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 套餐价格表 -->
+      <section id="pricing" style="margin-bottom:32px;">
+        <h2 style="font-size:22px;margin:0 0 12px;">
+          {isGsy ? '固定四档主推套餐价格与流量口径' : `${brand.name} 套餐价格与流量记录（共 ${primaryPlans.length} 条）`}
+        </h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>套餐名称</th>
+                <th>计费周期</th>
+                <th class="num">实际付款</th>
+                <th class="num">折合月均</th>
+                <th class="num">流量额度</th>
+                <th>备注</th>
+              </tr>
+            </thead>
+            <tbody>
+              {primaryPlans.map((p) => (
+                <tr>
+                  <td><strong>{p.name}</strong></td>
+                  <td>{formatCycleZh(p.billingCycle)}</td>
+                  <td class="num"><strong>{p.priceCny !== null ? `¥${p.priceCny}` : '未给总额'}</strong></td>
+                  <td class="num">{p.approxMonthlyCny !== null ? `¥${p.approxMonthlyCny}/月` : '—'}</td>
+                  <td class="num">
+                    {p.billingCycle === 'one_time'
+                      ? (p.totalQuotaGb !== null ? `${p.totalQuotaGb}GB 一次性总量` : '未注明')
+                      : (p.monthlyQuotaGb !== null ? `${p.monthlyQuotaGb}GB/月` : (p.totalQuotaGb !== null ? `${p.totalQuotaGb}GB 总额` : '未注明'))}
+                  </td>
+                  <td style="font-size:13px;color:var(--jc-muted);">
+                    {p.isLimitedPromo ? '限时/限量档' : ''}{p.isLimitedPromo && p.notes ? ' · ' : ''}{p.notes || (p.isLimitedPromo ? '' : '—')}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p style="font-size:12.5px;color:var(--jc-muted);margin:8px 0 0;">
+          数据口径：以上价格与额度整理自原始品牌资料（更新日期 <span class="num">{formatDateYmd(brand.updatedAt)}</span>），实时在售状态、活动与折扣请以各品牌结算页为准。
+        </p>
+
+        {pendingPlans.length > 0 && (
+          <div style="margin-top:16px;" class="card">
+            <h3 style="margin:0 0 8px;font-size:16px;">综合品牌清单补充档位（不覆盖固定四档）</h3>
+            <p style="font-size:13.5px;margin-bottom:10px;">
+              下列 {pendingPlans.length} 档记录源自《推广机场品牌清单 V2.2》，未列入主推专属四档说明书，单独列出以供购前核对当前在售情况：
+            </p>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr><th>套餐名称</th><th>周期</th><th class="num">价格</th><th class="num">月流量</th><th>资料来源</th></tr>
+                </thead>
+                <tbody>
+                  {pendingPlans.map((p) => (
+                    <tr>
+                      <td>{p.name}</td>
+                      <td>{formatCycleZh(p.billingCycle)}</td>
+                      <td class="num">¥{p.priceCny}</td>
+                      <td class="num">{p.monthlyQuotaGb}GB/月</td>
+                      <td style="font-size:13px;color:var(--jc-muted);">综合品牌清单 V2.2</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        )}
+      </section>
+
+      <!-- 适用场景、不适用场景与购前核查 -->
+      <section id="conditions" class="grid-2" style="margin-bottom:32px;">
+        <div class="card">
+          <h2 style="font-size:19px;margin:0 0 10px;">适用人群与研究方向</h2>
+          <p>{brand.scenarioSummary || '需结合个人实际预算、每月计费流量与目标地区延迟综合判断。'}</p>
+          <p style="font-size:13.5px;"><strong>AI 与流媒体资料：</strong>{brand.availabilitySummary || '无本站独立全量解锁证明，具体可用性依节点与平台政策而异。'}</p>
+          <p style="font-size:13.5px;"><strong>横向可比品牌：</strong>{brand.compareSummary || '建议与同首付档位及同周期套餐交叉对比。'}</p>
+        </div>
+        <div class="card">
+          <h2 style="font-size:19px;margin:0 0 10px;">不适用情况与购前必核条件</h2>
+          <p style="color:var(--jc-fail);font-weight:600;">{brand.limitsSummary || '付款前务必核实在售价格、流量重置日、同时在线限制及退款政策。'}</p>
+          {brand.perfSummary && (
+            <p style="font-size:13.5px;"><strong>历史文字性能记录（非本站独立测速）：</strong>{brand.perfSummary}</p>
+          )}
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:10px;">
+            <a href="/tools/risk-check/">打开购买前 10 项核查清单 →</a>
+            <a href="/tools/break-even/">核算月付年付临界点 →</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 实测与解锁证据快照 -->
+      {evidenceList.length > 0 && (
+        <section id="evidence" style="margin-bottom:36px;">
+          <h2 style="font-size:22px;margin:0 0 10px;">实测与解锁证据快照（共 {evidenceList.length} 张）</h2>
+          <p style="font-size:14px;color:var(--jc-muted);margin:0 0 16px;">
+            均为单次原始测试快照，完整保留 0B 与异常节点（当前处编辑核验归档阶段）。单次测试结果仅代表当时测试环境，不代表长期稳定性或全天候晚高峰承诺。
+          </p>
+          <div class="grid-2">
+            {evidenceList.map((ev) => (
+              <figure class="card" style="margin:0;">
+                <div style="margin-bottom:6px;">
+                  <strong>{ev.title}</strong>
+                </div>
+                <p style="font-size:12.5px;color:var(--jc-muted);margin:0 0 10px;">
+                  日期：<span class="num">{formatDateYmd(ev.testedDate)}</span> · 协议：{ev.protocolDisplayed} · {ev.backendNote}
+                </p>
+                <a href={ev.publicPath} target="_blank" rel="noopener noreferrer">
+                  <img
+                    src={`/evidence/thumbs/${ev.fileName}`}
+                    srcset={`/evidence/thumbs/${ev.fileName} 560w, ${ev.publicPath} ${ev.width}w`}
+                    sizes="(max-width: 680px) 92vw, 560px"
+                    alt={ev.alt}
+                    width={ev.width}
+                    height={ev.height}
+                    loading="lazy"
+                    decoding="async"
+                    style="width:100%;height:auto;border-radius:10px;border:1px solid var(--jc-border);"
+                  />
+                </a>
+                <figcaption style="font-size:12.5px;color:var(--jc-muted);margin-top:10px;line-height:1.6;">
+                  {ev.caption}
+                </figcaption>
+              </figure>
+            ))}
+          </div>
+        </section>
+      )}
+
+      <!-- 品牌深度选购研究正文（光速云万字旗舰 + Top 14 品牌深度研究） -->
+      {StudyContent && (
+        <section id="deep-study" class="article-layout" style="margin-bottom:36px;">
+          <article class="prose">
+            <StudyContent />
+          </article>
+          <aside class="toc-box" aria-label="本页深度目录">
+            <h3>{brand.name} 深度研究目录</h3>
+            <ul>
+              {studyHeadings.map((h) => (
+                <li><a href={`#${h.slug}`}>{h.text}</a></li>
+              ))}
+            </ul>
+            {relatedComparisons.length > 0 && (
+              <div style="margin-top:14px;padding-top:12px;border-top:1px solid var(--jc-border);display:flex;flex-direction:column;gap:8px;">
+                {relatedComparisons.map((rc) => (
+                  <a href={`/compare/${rc.pair}/`} class="btn btn-primary btn-sm" style="width:100%;font-size:12.5px;">
+                    {rc.title.split('：')[0]} →
+                  </a>
+                ))}
+              </div>
+            )}
+          </aside>
+        </section>
+      )}
+
+      <!-- AEO 常见问答（与 JSON-LD 逐字一致） -->
+      {visibleFaqs.length > 0 && (
+        <section id="faq" style="margin-bottom:32px;">
+          <h2 style="font-size:22px;margin:0 0 14px;">{brand.name} 常见选购问答</h2>
+          <div class="grid-2">
+            {visibleFaqs.map((f) => (
+              <div class="card">
+                <h3 style="font-size:16.5px;margin:0 0 8px;">{f.q}</h3>
+                <p style="margin:0;font-size:14px;color:var(--jc-muted);">{f.a}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
+      <!-- 相关品牌横向入口 -->
+      <section>
+        <h2 style="font-size:20px;margin:0 0 14px;">继续横向对照其他品牌</h2>
+        <div class="grid-4">
+          {peerBrands.map((pb) => (
+            <a href={pb.canonicalUrl} class="card" style="display:block;text-decoration:none;color:inherit;">
+              <strong style="color:var(--jc-ink);">{pb.name}</strong>
+              <p style="font-size:13px;margin:6px 0 0;">{pb.planCount} 档价格记录 · 查看档案与核查条件 →</p>
+            </a>
+          ))}
+        </div>
+      </section>
+    </div>
+  </section>
+</BaseLayout>

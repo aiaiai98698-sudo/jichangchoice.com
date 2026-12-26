@@ -1,0 +1,182 @@
+---
+import { getAffiliateConfig } from '../lib/data';
+import { SITE } from '../lib/navigation';
+
+const affConfig = getAffiliateConfig();
+const gsyLink = affConfig.links.find((l) => l.brandId === 'guangsuyun');
+const canShowLink = SITE.commercialLinksEnabled && gsyLink?.enabled && gsyLink?.primaryUrl;
+
+// 严格按 V4.0 §06 固定展示四档核心套餐（月付 → 年付 → 一次性，不被算法或用户画像改动）
+const FIXED_PLANS = [
+  {
+    name: '极速版',
+    cycle: '月付',
+    paid: '¥25 / 月',
+    quota: '168GB / 月',
+    detail: '资料记载全球 IPLC、全节点 ×1 倍率、部分节点标称最高 2.5Gbps、不限设备。',
+    discount: '资料记载半年 9 折 / 年付 8 折 / 两年 75 折 / 三年 7 折（适用条件购前核实）',
+  },
+  {
+    name: '定制版',
+    cycle: '月付',
+    paid: '¥680 / 月',
+    quota: '500GB / 月',
+    detail: '资料记载按需独立部署、独享原生 IP 与独立带宽，线路地区需一对一确认。',
+    discount: '同上周期折扣口径，具体权益以客服确认书为准',
+  },
+  {
+    name: '轻量版',
+    cycle: '年付',
+    paid: '¥99 / 年',
+    quota: '69GB / 月',
+    detail: '折合 ¥8.25/月（但首次须实付 ¥99，非按月付费）；适合月流量 69GB 以内且长期使用者。',
+    discount: '资料记载不参加折扣',
+  },
+  {
+    name: '致敬斯诺克 147 永久套餐',
+    cycle: '一次性付费',
+    paid: '¥147 一次性',
+    quota: '247GB 总量',
+    detail: '一次性总额度（非每月重置），资料称流量不过期，但不等同于无限流量或永久运营保证。',
+    discount: '资料记载不参加折扣',
+  },
+];
+---
+
+<section class="section section-ice" aria-labelledby="gsy-commercial-heading">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <div class="section-eyebrow">商业推荐展示区 · 与客观算法完全隔离</div>
+        <h2 id="gsy-commercial-heading" class="section-title">主推品牌档案：光速云（固定四档套餐核对）</h2>
+        <p class="section-sub">
+          资料记载 2020 年起运营，支持支付宝/微信/USDT 与自研/Clash/Shadowrocket 订阅。新人优惠码 <code>AMM</code>（适用范围与实时在售状态以购前核实为准）。
+        </p>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <span class="badge badge-blue">商业位置：第一主推</span>
+      </div>
+    </div>
+
+    <div class="gsy-split">
+      <!-- 左侧：固定四档价格表 -->
+      <div class="card">
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>固定档位</th>
+                <th>周期</th>
+                <th class="num">实际付款</th>
+                <th class="num">流量口径</th>
+                <th>核心条件与折扣备注</th>
+              </tr>
+            </thead>
+            <tbody>
+              {FIXED_PLANS.map((p) => (
+                <tr>
+                  <td><strong>{p.name}</strong></td>
+                  <td>{p.cycle}</td>
+                  <td class="num"><strong>{p.paid}</strong></td>
+                  <td class="num">{p.quota}</td>
+                  <td style="font-size:13px;color:var(--jc-muted);">
+                    {p.detail}
+                    <div style="margin-top:4px;color:var(--jc-ink);">{p.discount}</div>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+
+        <div class="disclosure-bar" style="margin-top:16px;">
+          <strong>商业披露与数据边界：</strong>含推广链接，通过链接注册可能为本站带来佣金。综合品牌清单 V2.2 中另有流光版（¥34/268GB）、量子版（¥68/568GB）、无界版（¥138/900GB）三档已独立归入待核验记录，不覆盖上方专属四档。
+        </div>
+
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px;">
+          <a href="/brands/guangsuyun/" class="btn btn-primary">阅读光速云万字深度选购研究</a>
+          {canShowLink ? (
+            <a
+              href={gsyLink.primaryUrl}
+              target="_blank"
+              rel="nofollow sponsored noopener"
+              class="btn btn-secondary"
+            >
+              访问光速云推广入口（外链）
+            </a>
+          ) : (
+            <span class="badge badge-muted" style="padding:10px 14px;">当前处于无商业外链模式</span>
+          )}
+        </div>
+      </div>
+
+      <!-- 右侧：青柠绿背景 + 蓝色实体开关三态独立判断说明 -->
+      <aside class="lime-judge-panel" aria-label="三态独立判断说明">
+        <div class="lime-panel-top">
+          <span class="badge" style="background:#102534;color:#CAFF66;">独立筛选原则 · 零佣金加权</span>
+          <h3>为什么主推品牌也不会自动判为“全部适合”？</h3>
+          <p>
+            商业展示位只负责呈现真实套餐资料，绝不改写三态条件规则。即使面对第一主推光速云，不同预算、流量或设备条件也会落入不同轨道：
+          </p>
+        </div>
+
+        <div class="switch-list">
+          <div class="switch-row">
+            <div class="toggle-pill toggle-match" aria-hidden="true"><span class="knob"></span></div>
+            <div>
+              <strong>符合条件（MATCH）</strong>
+              <p>例：首次预算 ¥100、月需求 50GB → 轻量版（¥99/年、69GB/月）与极速版（¥25/月、168GB/月）初步符合。</p>
+            </div>
+          </div>
+          <div class="switch-row">
+            <div class="toggle-pill toggle-mismatch" aria-hidden="true"><span class="knob"></span></div>
+            <div>
+              <strong>不符合（MISMATCH）</strong>
+              <p>例：首次预算仅 ¥30 → 99 元轻量版因实际首付超支直接淘汰；月需求 100GB → 69GB 轻量版直接淘汰。</p>
+            </div>
+          </div>
+          <div class="switch-row">
+            <div class="toggle-pill toggle-unknown" aria-hidden="true"><span class="knob"></span></div>
+            <div>
+              <strong>待确认（UNKNOWN）</strong>
+              <p>例：要求 3 台以上设备同时在线，或依赖未核验的特定节点解锁 → 缺少明确条款时强制标为待确认。</p>
+            </div>
+          </div>
+        </div>
+
+        <a href="/methodology/" class="btn btn-primary" style="width:100%;margin-top:14px;">查看完整三态判定与复算方法</a>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<style>
+  .gsy-split { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 0.95fr); gap: 22px; align-items: stretch; }
+  @media (max-width: 1024px) { .gsy-split { grid-template-columns: 1fr; } }
+  .lime-judge-panel {
+    background: var(--jc-lime); color: var(--jc-ink); border: 2px solid #102534;
+    border-radius: var(--jc-radius); padding: 24px; display: flex; flex-direction: column; justify-content: space-between;
+  }
+  .lime-panel-top h3 { margin: 12px 0 8px; font-size: 20px; line-height: 1.3; color: var(--jc-ink); }
+  .lime-panel-top p { margin: 0 0 16px; font-size: 14px; color: #203A4D; }
+  .switch-list { display: flex; flex-direction: column; gap: 12px; }
+  .switch-row {
+    display: flex; gap: 12px; align-items: flex-start;
+    background: rgba(255,255,255,.76); border: 1px solid rgba(16,37,52,.14);
+    border-radius: 12px; padding: 12px 14px;
+  }
+  .switch-row strong { display: block; font-size: 14.5px; color: var(--jc-ink); margin-bottom: 2px; }
+  .switch-row p { margin: 0; font-size: 13px; color: #2B4558; line-height: 1.55; }
+  .toggle-pill {
+    width: 44px; height: 24px; border-radius: 999px; flex-shrink: 0; position: relative; margin-top: 2px;
+  }
+  .toggle-pill .knob {
+    position: absolute; top: 3px; width: 18px; height: 18px; border-radius: 50%; background: #fff;
+  }
+  .toggle-match { background: var(--jc-blue); }
+  .toggle-match .knob { right: 3px; }
+  .toggle-mismatch { background: var(--jc-fail); }
+  .toggle-mismatch .knob { left: 3px; }
+  .toggle-unknown { background: var(--jc-warn); }
+  .toggle-unknown .knob { left: 13px; }
+</style>

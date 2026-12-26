@@ -1,0 +1,131 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { getShortDramaTools } from '../../../lib/data';
+
+const sdTools = getShortDramaTools();
+const categories = [...new Set(sdTools.map((t) => t.category))];
+
+const WORKFLOW_9 = [
+  { step: '01 选题与预算边界', map: '对应原始步骤 1–2', desc: '先确定集数、单集成片时长、返工系数与发布平台规则，核算硬性预算上限。' },
+  { step: '02 故事与分集剧本', map: '对应原始步骤 3', desc: '拆解主线冲突、角色小传与每集钩子，人工复核原创性与版权清晰度。' },
+  { step: '03 角色与参考图定妆', map: '对应原始步骤 4–5', desc: '统一主角色三视图与服饰锚点，建立可复用的角色参考图资产库。' },
+  { step: '04 场景资产与分镜表', map: '对应原始步骤 6–7', desc: '输出镜号、景别、运镜、台词与情绪节拍，先锁定静态关键帧。' },
+  { step: '05 动态预演与节奏校验', map: '对应原始步骤 8', desc: '将关键帧与配音试听拼成动态分镜（Animatic），先改剧本再烧视频算力。' },
+  { step: '06 视频生成与批次抽检', map: '对应原始步骤 9', desc: '按高权重镜头优先投产，记录每次生成模型版本、提示词、耗秒与废片率。' },
+  { step: '07 一致性修复与超分', map: '对应原始步骤 10', desc: '对人物脸型、道具连戏与画质瑕疵进行局部重绘或补帧修整。' },
+  { step: '08 配音、音效与音乐', map: '对应原始步骤 11–12', desc: '严守肖像与声音合法授权，避免未经许可克隆他人声音或使用无授权配乐。' },
+  { step: '09 剪辑字幕、标识与复盘', map: '对应原始步骤 13–14', desc: '按目标发行平台要求添加 AI 生成标识，复盘实际消耗秒数与单集成本。' },
+];
+---
+
+<BaseLayout
+  title="AI 短剧与 AI 漫剧制作专题：40 款工具库、9 阶段工作流与成本计算器 - 机场选择"
+  description="完整融合 40 款 AI 短剧与漫剧工具档案、6 大生产环节、9 阶段（映射 14 步）工作流、权利合规核查与交互式返工成本计算器。"
+  canonicalPath="/ai/short-drama/"
+  pageType="CollectionPage"
+  breadcrumbs={[{ name: '首页', href: '/' }, { name: 'AI 工具', href: '/ai/' }, { name: 'AI 短剧与漫剧', href: '/ai/short-drama/' }]}
+>
+  <section class="section" style="padding-top:28px;">
+    <div class="container">
+      <nav class="breadcrumbs"><a href="/">首页</a><span>/</span><a href="/ai/">AI 工具</a><span>/</span><span>AI 短剧与 AI 漫剧</span></nav>
+      <div class="section-head">
+        <div>
+          <div class="section-eyebrow">AI 垂直专题 · {sdTools.length} 款工具 × 6 大类别 × 9 阶段流程</div>
+          <h1 class="section-title" style="font-size:clamp(26px,3.2vw,38px);">AI 短剧与 AI 漫剧制作工作流与工具库</h1>
+          <p class="section-sub">
+            将原资料 14 步详细制片流程整合为 9 个清晰阅读阶段，跨库复用 ChatGPT/Claude/Gemini/Runway 等主实体 ID，严禁虚构画质、收益或商用授权。
+          </p>
+        </div>
+      </div>
+
+      <!-- 交互式 AI 短剧成本计算器 -->
+      <section class="card-lab" style="background:var(--jc-lab-bg);margin-bottom:32px;">
+        <div class="section-eyebrow">可复算估算器 · 生成秒数 = 集数 × 单集秒数 × 返工系数</div>
+        <h2 style="color:#fff;margin:6px 0 14px;font-size:22px;">AI 短剧与漫剧制作成本估算器</h2>
+        <div class="grid-2" style="align-items:start;">
+          <form id="sd-form" style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
+            <div class="field"><label for="sd-ep" style="color:#DCE9FF;">计划集数</label><input id="sd-ep" type="number" min="1" value="10" /></div>
+            <div class="field"><label for="sd-sec" style="color:#DCE9FF;">单集成片秒数</label><input id="sd-sec" type="number" min="5" value="90" /></div>
+            <div class="field"><label for="sd-fac" style="color:#DCE9FF;">生成与返工系数（如 2.5）</label><input id="sd-fac" type="number" step="0.1" min="1" value="2.5" /></div>
+            <div class="field"><label for="sd-unit" style="color:#DCE9FF;">每生成秒单价（元/秒）</label><input id="sd-unit" type="number" step="0.01" min="0" value="0.35" /></div>
+            <div class="field"><label for="sd-mem" style="color:#DCE9FF;">会员分摊/配音/人工等其他费用（元）</label><input id="sd-mem" type="number" step="10" min="0" value="250" /></div>
+            <div class="field" style="justify-content:flex-end;"><button type="submit" class="btn btn-lime">重新估算预算</button></div>
+          </form>
+          <div style="background:var(--jc-lab-panel);padding:18px;border-radius:12px;border:1px solid #2A4A77;" aria-live="polite">
+            <div style="font-size:13px;color:#9BB3FF;">估算总预算（非官方固定报价）</div>
+            <div id="sd-total" style="font-size:34px;font-weight:800;color:var(--jc-lime);margin:6px 0;">¥1,037.5</div>
+            <p id="sd-detail" style="font-size:14px;color:#D8E6FA;margin:0 0 10px;">
+              预计总生成 2250 秒（视频算力 ¥787.5 + 附加费用 ¥250），折合单集成本约 ¥103.75/集。
+            </p>
+            <p style="font-size:12.5px;color:#8FA8C9;margin:0;">
+              合规提醒：所有剧本、人物肖像、声音、音乐与字体均须核实商用授权，并按发布平台规则标注 AI 生成标识。
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9 阶段制作流程 -->
+      <h2 style="font-size:22px;margin:0 0 14px;">一、AI 短剧 9 阶段标准化制作流程（完整映射 14 步）</h2>
+      <div class="grid-3" style="margin-bottom:32px;">
+        {WORKFLOW_9.map((w) => (
+          <div class="card">
+            <span class="badge badge-blue" style="margin-bottom:8px;">{w.map}</span>
+            <h3 style="margin:0 0 6px;">{w.step}</h3>
+            <p style="margin:0;font-size:13.5px;">{w.desc}</p>
+          </div>
+        ))}
+      </div>
+
+      <!-- 40 款工具总表 -->
+      <h2 style="font-size:22px;margin:0 0 14px;">二、全部 {sdTools.length} 款短剧制作工具实体库（{categories.length} 大类别）</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>编号</th>
+              <th>工具名称</th>
+              <th>生产环节</th>
+              <th>核心研究方向</th>
+              <th>权利与使用限制</th>
+              <th>入口</th>
+            </tr>
+          </thead>
+          <tbody>
+            {sdTools.map((t) => (
+              <tr>
+                <td class="num">{t.code}</td>
+                <td><strong>{t.name}</strong></td>
+                <td>{t.category}</td>
+                <td style="font-size:13px;">{t.positioning}</td>
+                <td style="font-size:13px;color:var(--jc-muted);">{t.limits}</td>
+                <td>{t.officialUrl ? <a href={t.officialUrl} target="_blank" rel="noopener noreferrer">官方入口 →</a> : '—'}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<script>
+  import { calcShortDramaBudget } from '../../../lib/calculator-engine.mjs';
+
+  function run() {
+    const out = calcShortDramaBudget({
+      episodes: Number((document.getElementById('sd-ep') as HTMLInputElement).value),
+      secondsPerEpisode: Number((document.getElementById('sd-sec') as HTMLInputElement).value),
+      reworkFactor: Number((document.getElementById('sd-fac') as HTMLInputElement).value),
+      unitPricePerSecond: Number((document.getElementById('sd-unit') as HTMLInputElement).value),
+      otherCost: Number((document.getElementById('sd-mem') as HTMLInputElement).value),
+    });
+    const tot = document.getElementById('sd-total');
+    const det = document.getElementById('sd-detail');
+    if (!tot || !det) return;
+    if (!out.valid) { tot.textContent = '输入无效'; det.textContent = out.error || ''; return; }
+    tot.textContent = `¥${out.totalBudget}`;
+    det.textContent = `预计总生成 ${out.generatedSeconds} 秒（视频生成费用 ¥${out.generationCost} + 附加费用 ¥${out.extrasCost}），折合单集成本约 ¥${out.costPerFinishedEpisode}/集。`;
+  }
+  document.getElementById('sd-form')?.addEventListener('submit', (e) => { e.preventDefault(); run(); });
+  document.getElementById('sd-form')?.querySelectorAll('input').forEach((i) => i.addEventListener('input', run));
+</script>

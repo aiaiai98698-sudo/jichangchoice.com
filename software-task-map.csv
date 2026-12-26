@@ -1,0 +1,51 @@
+taskId,entityId,ownerDomain,intent,action,targetURL,sourceIds,evidenceStatus,testStatus,reviewStatus
+SW-W1,windows-default,jichangchoice.com,双击 PDF 总开错软件，怎样只改 PDF 的打开方式？,indexed_in_software_hub,/software/#sw-w1,src:software:W1,editorial_reference,not_executed,review-required
+SW-W2,windows-startup,jichangchoice.com,开机自动弹出一堆程序，如何找出需要保留的启动项？,indexed_in_software_hub,/software/#sw-w2,src:software:W2,editorial_reference,not_executed,review-required
+SW-W3,windows-storage,jichangchoice.com,C 盘快满了，怎么检查存储感知会处理哪些文件？,indexed_in_software_hub,/software/#sw-w3,src:software:W3,editorial_reference,not_executed,review-required
+SW-W4,windows-snipping,jichangchoice.com,Windows 11 如何截取一个窗口并做教程标注？,indexed_in_software_hub,/software/#sw-w4,src:software:W4,editorial_reference,not_executed,review-required
+SW-W5,powertoys-fancyzones,jichangchoice.com,怎样让浏览器和编辑器固定在两块不同宽度的区域？,indexed_in_software_hub,/software/#sw-w5,src:software:W5,editorial_reference,not_executed,review-required
+SW-M1,mac-capture,jichangchoice.com,Mac 怎样只截一个窗口并指定图片保存位置？,indexed_in_software_hub,/software/#sw-m1,src:software:M1,editorial_reference,not_executed,review-required
+SW-M2,mac-preview,jichangchoice.com,Mac 预览怎样合并两份 PDF 并保留原件？,indexed_in_software_hub,/software/#sw-m2,src:software:M2,editorial_reference,not_executed,review-required
+SW-M3,mac-time-machine,jichangchoice.com,Mac 文档被改错，怎样找回昨天的版本？,indexed_in_software_hub,/software/#sw-m3,src:software:M3,editorial_reference,not_executed,review-required
+SW-M4,mac-shortcuts,jichangchoice.com,怎样用 Mac 快捷指令减少重复复制文字？,indexed_in_software_hub,/software/#sw-m4,src:software:M4,editorial_reference,not_executed,review-required
+SW-M5,mac-activity-monitor,jichangchoice.com,Mac 可用内存很少，怎么判断是否真的有压力？,indexed_in_software_hub,/software/#sw-m5,src:software:M5,editorial_reference,not_executed,review-required
+SW-O1,github,jichangchoice.com,GitHub 开源软件怎么下载，源码包和安装包怎么分？,indexed_in_software_hub,/software/#sw-o1,src:software:O1、O6,editorial_reference,not_executed,review-required
+SW-O2,fr-031,jichangchoice.com,发给同事的压缩包，怎样在 ZIP 与 7z 之间选择？,indexed_in_software_hub,/software/#sw-o2,src:software:O2,editorial_reference,not_executed,review-required
+SW-O3,fr-033,jichangchoice.com,第一次录屏，如何确认窗口和麦克风都录进去了？,indexed_in_software_hub,/software/#sw-o3,src:software:O3,editorial_reference,not_executed,review-required
+SW-O4,fr-035,jichangchoice.com,SVG 导出 PNG 后四周多出空白，如何控制范围？,indexed_in_software_hub,/software/#sw-o4,src:software:O4,editorial_reference,not_executed,review-required
+SW-O5,fr-036,jichangchoice.com,为什么保存了 Audacity 工程，别人却听不了？,indexed_in_software_hub,/software/#sw-o5,src:software:O5,editorial_reference,not_executed,review-required
+SW-A1,ai-chatgpt,jichangchoice.com,ChatGPT 分析表格后，如何核对它的汇总结果？,indexed_in_software_hub,/software/#sw-a1,src:software:A1,editorial_reference,not_executed,review-required
+SW-A2,ai-codex,jichangchoice.com,怎样让 Codex 复查一处代码改动并提供可验证依据？,indexed_in_software_hub,/software/#sw-a2,src:software:A2,editorial_reference,not_executed,review-required
+SW-A3,ai-github-copilot,jichangchoice.com,怎样用 Copilot 补单元测试，避免只重复现有实现？,indexed_in_software_hub,/software/#sw-a3,src:software:A3,editorial_reference,not_executed,review-required
+SW-A4,ai-ollama,jichangchoice.com,第一次用 Ollama 跑本地模型，应该记录哪些条件？,indexed_in_software_hub,/software/#sw-a4,src:software:A4,editorial_reference,not_executed,review-required
+SW-A5,ai-claude,jichangchoice.com,怎样用 Claude Artifacts 制作一份可复查的交互清单？,indexed_in_software_hub,/software/#sw-a5,src:software:A5,editorial_reference,not_executed,review-required
+SW-D1,git,jichangchoice.com,Git 提交前，怎么知道哪些修改已经暂存？,indexed_in_software_hub,/software/#sw-d1,src:software:D1,editorial_reference,not_executed,review-required
+SW-D2,vscode,jichangchoice.com,VS Code 保存后整页都变了，如何定位格式化来源？,indexed_in_software_hub,/software/#sw-d2,src:software:D2,editorial_reference,not_executed,review-required
+SW-D3,docker,jichangchoice.com,Docker 容器重建后文件不见了，怎样判断数据写在哪里？,indexed_in_software_hub,/software/#sw-d3,src:software:D3,editorial_reference,not_executed,review-required
+SW-D4,npm,jichangchoice.com,本地能构建，CI 里 npm ci 却报锁文件不一致，先看什么？,indexed_in_software_hub,/software/#sw-d4,src:software:D4,editorial_reference,not_executed,review-required
+SW-D5,github,jichangchoice.com,怎样审查一个包含很多文件的 Pull Request？,indexed_in_software_hub,/software/#sw-d5,src:software:D5,editorial_reference,not_executed,review-required
+SW-F1,excel,jichangchoice.com,Excel 打开 CSV 后编号前面的 0 没了，怎么保留？,indexed_in_software_hub,/software/#sw-f1,src:software:F1,editorial_reference,not_executed,review-required
+SW-F2,excel,jichangchoice.com,Excel 去重前，怎么判断哪些行真的是重复订单？,indexed_in_software_hub,/software/#sw-f2,src:software:F2,editorial_reference,not_executed,review-required
+SW-F3,fr-025,jichangchoice.com,如何把一份 PDF 拆成几份可以单独发送的文件？,indexed_in_software_hub,/software/#sw-f3,src:software:F3,editorial_reference,not_executed,review-required
+SW-F4,fr-030,jichangchoice.com,用 LibreOffice 把文档转成 PDF，如何避免表格被截断？,indexed_in_software_hub,/software/#sw-f4,src:software:F4、F6,editorial_reference,not_executed,review-required
+SW-F5,word,jichangchoice.com,两份 Word 文档都没开修订，怎样找出改了哪些段落？,indexed_in_software_hub,/software/#sw-f5,src:software:F5,editorial_reference,not_executed,review-required
+SW-B1,chrome-extensions,jichangchoice.com,Chrome 插件只在一个网站使用，怎样核对访问范围？,indexed_in_software_hub,/software/#sw-b1,src:software:B1,editorial_reference,not_executed,review-required
+SW-B2,edge-extensions,jichangchoice.com,Edge 扩展出问题时，怎样先停用再决定是否移除？,indexed_in_software_hub,/software/#sw-b2,src:software:B2,editorial_reference,not_executed,review-required
+SW-B3,firefox,jichangchoice.com,Firefox 在故障排除模式恢复正常，能断定是插件吗？,indexed_in_software_hub,/software/#sw-b3,src:software:B3,editorial_reference,not_executed,review-required
+SW-B4,chrome,jichangchoice.com,一台电脑如何分开工作书签和个人书签？,indexed_in_software_hub,/software/#sw-b4,src:software:B4,editorial_reference,not_executed,review-required
+SW-B5,chrome-devtools,jichangchoice.com,自己的网页加载慢，怎样从 Network 面板找出耗时环节？,indexed_in_software_hub,/software/#sw-b5,src:software:B5,editorial_reference,not_executed,review-required
+SW-C1,clash-verge-rev,jichangchoice.com,Clash、Clash Verge Rev 和 Mihomo 分别指什么？,indexed_in_software_hub,/software/#sw-c1,src:software:C1,editorial_reference,not_executed,review-required
+SW-C2,mihomo,jichangchoice.com,Mihomo 日志应该怎样整理成可复现的问题记录？,indexed_in_software_hub,/software/#sw-c2,src:software:C2,editorial_reference,not_executed,review-required
+SW-C3,shadowrocket,jichangchoice.com,下载 Shadowrocket 前如何核对商店条目和服务边界？,indexed_in_software_hub,/software/#sw-c3,src:software:C3,editorial_reference,not_executed,review-required
+SW-C4,v2rayn,jichangchoice.com,v2rayN 发布页有多个文件，Windows 用户怎么选？,indexed_in_software_hub,/software/#sw-c4,src:software:C4,editorial_reference,not_executed,review-required
+SW-C5,sing-box-android,jichangchoice.com,Android 版 sing-box 的本地配置和远程配置如何区分？,indexed_in_software_hub,/software/#sw-c5,src:software:C5,editorial_reference,not_executed,review-required
+SW-T1,fr-016,jichangchoice.com,Astro 页面文件应该放在哪，如何检查最终访问路径？,indexed_in_software_hub,/software/#sw-t1,src:software:T1,editorial_reference,not_executed,review-required
+SW-T2,fr-017,jichangchoice.com,VitePress 怎么让不同专题显示各自的侧边栏？,indexed_in_software_hub,/software/#sw-t2,src:software:T2,editorial_reference,not_executed,review-required
+SW-T3,fr-015,jichangchoice.com,Cloudflare Pages 构建成功却没有首页，该检查哪里？,indexed_in_software_hub,/software/#sw-t3,src:software:T3,editorial_reference,not_executed,review-required
+SW-T4,fr-018,jichangchoice.com,Pagefind 为什么搜得到菜单，却搜不到一篇正文？,indexed_in_software_hub,/software/#sw-t4,src:software:T4、T6,editorial_reference,not_executed,review-required
+SW-T5,google-search-console,jichangchoice.com,自动生成的网站地图，怎样排除草稿和重复地址？,indexed_in_software_hub,/software/#sw-t5,src:software:T5,editorial_reference,not_executed,review-required
+SW-N1,synology-drive,jichangchoice.com,电脑和群晖已有同名文件，第一次同步前要准备什么？,indexed_in_software_hub,/software/#sw-n1,src:software:N1,editorial_reference,not_executed,review-required
+SW-N2,synology-hyper-backup,jichangchoice.com,群晖备份任务显示成功，怎样验证真能恢复？,indexed_in_software_hub,/software/#sw-n2,src:software:N2,editorial_reference,not_executed,review-required
+SW-N3,synology-snapshot,jichangchoice.com,群晖共享文件夹误改，何时优先用快照克隆检查？,indexed_in_software_hub,/software/#sw-n3,src:software:N3,editorial_reference,not_executed,review-required
+SW-N4,synology-quickconnect,jichangchoice.com,出门前如何确认群晖远程访问只覆盖需要的文件？,indexed_in_software_hub,/software/#sw-n4,src:software:N4,editorial_reference,not_executed,review-required
+SW-N5,syncthing,jichangchoice.com,Syncthing 开启版本管理后，本机改错的文件一定有旧版吗？,indexed_in_software_hub,/software/#sw-n5,src:software:N5,editorial_reference,not_executed,review-required

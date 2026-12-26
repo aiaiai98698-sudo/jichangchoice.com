@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "3.0",
+  "generatedAt": "2026-12-26",
+  "studies": [
+    {
+      "researchId": "study-01-monthly-vs-annual",
+      "title": "用几个月，年付才划算？月付、年付与一次性流量临界点研究",
+      "canonicalURL": "/research/monthly-vs-annual/",
+      "status": "PUBLISHED_LOCAL_VERIFIED",
+      "reviewStatus": "review-required",
+      "formula": "floor(Y / M) + 1（同币种且用户月需求 <= min(Qm, Qy)）",
+      "recalculationScript": "scripts/research-recalculate.mjs",
+      "auditScript": "scripts/research-audit.mjs",
+      "datasetPath": "research/results/break-even-results.json",
+      "samplesCount": 5,
+      "oneTimeCasesCount": 5
+    },
+    {
+      "researchId": "study-02-long-term-network-stability",
+      "title": "28/90/365 天跨境网络质量与晚高峰抖动连续观测研究",
+      "canonicalURL": "/methodology/",
+      "status": "NOT_RUN",
+      "reviewStatus": "planning",
+      "reason": "缺少跨日连续自有/获授权环境实测数据，仅完成研究结构与采集字段定义，严禁伪造趋势。"
+    },
+    {
+      "researchId": "study-03-cross-site-originality",
+      "title": "相邻站点跨站正文查重与意图重叠审计",
+      "canonicalURL": null,
+      "status": "NOT_RUN",
+      "reviewStatus": "isolated",
+      "reason": "严格隔离于当前工作区，未读取 airporttop.com 或其他站点正文语料。"
+    }
+  ]
+}

@@ -1,0 +1,308 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import ToolMethodBox from '../../../components/ToolMethodBox.astro';
+import { getBreakEvenResearch } from '../../../lib/data';
+
+const research = getBreakEvenResearch();
+---
+
+<BaseLayout
+  title="月付 vs 年付付款周期临界点计算器 - 机场选择 JichangChoice"
+  description="输入月付价格、年付实际价格与各自月流量额度，用 floor(Y÷M)+1 精确计算年付第几个月起严格比连续月付更省钱，并展示 12 个月累计成本明细表。"
+  canonicalPath="/tools/break-even/"
+  pageType="WebApplication"
+  breadcrumbs={[{ name: '首页', href: '/' }, { name: '全部工具', href: '/tools/' }, { name: '付款临界点计算器', href: '/tools/break-even/' }]}
+>
+  <section class="section" style="padding-top:28px;">
+    <div class="container">
+      <nav class="breadcrumbs"><a href="/">首页</a><span>/</span><a href="/tools/">工具</a><span>/</span><span>月付年付临界点计算器</span></nav>
+      <div class="section-head">
+        <div>
+          <div class="section-eyebrow">核心工具 05 · 公式 floor(Y ÷ M) + 1</div>
+          <h1 class="section-title" style="font-size:clamp(26px,3.2vw,38px);">用几个月，年付才划算？</h1>
+          <p class="section-sub">区分月付累计成本与年付首次一次性支出，检验流量上限是否被击穿。</p>
+        </div>
+        <a href="/research/monthly-vs-annual/" class="btn btn-secondary">阅读万字完整研究报告</a>
+      </div>
+
+      <div class="grid-2" style="align-items:start;">
+        <form id="be-form" class="card">
+          <div class="grid-2">
+            <div class="field"><label for="be-m">月付价格 M（元/月）</label><input id="be-m" type="number" step="0.01" min="0.01" value="25" /></div>
+            <div class="field"><label for="be-y">年付实际价格 Y（元/年）</label><input id="be-y" type="number" step="0.01" min="0.01" value="99" /></div>
+            <div class="field"><label for="be-qm">月付档月流量 Qm（GB）</label><input id="be-qm" type="number" step="1" min="1" value="168" /></div>
+            <div class="field"><label for="be-qy">年付档月流量 Qy（GB）</label><input id="be-qy" type="number" step="1" min="1" value="69" /></div>
+            <div class="field"><label for="be-u">你的每月流量需求 U（GB）</label><input id="be-u" type="number" step="1" min="1" value="50" /></div>
+            <div class="field"><label for="be-n">预计使用月数 N（1–24）</label><input id="be-n" type="number" step="1" min="1" max="24" value="6" /></div>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;">
+            <button type="submit" class="btn btn-primary">计算临界月份</button>
+            <button type="button" class="btn btn-secondary btn-sm" data-sample="25,99,168,69">光速云样本</button>
+            <button type="button" class="btn btn-secondary btn-sm" data-sample="20,109,120,70">暮光样本</button>
+            <button type="button" class="btn btn-secondary btn-sm" data-sample="25,84,150,50">飞猫样本</button>
+            <button type="button" class="btn btn-secondary btn-sm" data-sample="27,137,200,100">微风样本</button>
+            <button type="button" class="btn btn-secondary btn-sm" data-sample="25,96,150,60">星岛梦样本</button>
+          </div>
+        </form>
+
+        <div class="card-lab" style="background:var(--jc-lab-bg);" id="be-result-box" aria-live="polite">
+          <div class="section-eyebrow">实时复算结果</div>
+          <div id="be-headline" style="font-size:28px;font-weight:800;color:var(--jc-lime);margin:8px 0;">第 4 个月起年付严格更便宜</div>
+          <p id="be-summary" style="color:#D8E6FA;font-size:14.5px;margin:0 0 12px;">
+            共同月流量上限 69GB/月；年付折合 ¥8.25/月，但首次须实付 ¥99。预计使用 6 个月时：月付累计 ¥150 vs 年付 ¥99，节省 ¥51。
+          </p>
+          <div id="be-warning" style="display:none;padding:10px 12px;border-radius:8px;background:#591C22;color:#FFD8DC;font-size:13.5px;margin-bottom:12px;"></div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;">
+            <button type="button" id="be-copy-btn" class="btn btn-lime btn-sm">复制计算摘要</button>
+            <button type="button" id="be-share-btn" class="btn btn-ghost-dark btn-sm">复制当前参数链接</button>
+            <span id="be-copy-status" style="font-size:12.5px;color:#B9CDE8;align-self:center;" aria-live="polite"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="be-chart-wrap" aria-label="1 至 12 个月累计支出对比曲线图">
+        <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:10px;">
+          <h2 style="margin:0;font-size:18px;color:#F1F6FF;">1–12 个月累计支出实时曲线（单位：元）</h2>
+          <span style="font-size:12px;color:#8FA8C9;">随左侧输入实时重绘 · 标尺：月付累计 M×N vs 年付首期 Y</span>
+        </div>
+        <svg id="be-svg" viewBox="0 0 760 290" width="760" height="290" role="img" aria-label="月付累计与年付首期成本曲线对比图">
+          <rect x="0" y="0" width="760" height="290" rx="10" fill="#0C1B33" />
+          <g id="be-svg-grid"></g>
+          <g id="be-svg-lines"></g>
+          <g id="be-svg-marker"></g>
+          <text x="742" y="278" text-anchor="end" font-size="11" fill="#5D789E" font-family="ui-sans-serif, system-ui">机场选择 · jichangchoice.com</text>
+        </svg>
+        <div class="be-chart-legend">
+          <span><span class="be-dot" style="background:#60A5FA;"></span>连续月付累计（M × N）</span>
+          <span><span class="be-dot" style="background:#F8FAFC;"></span>年付首期支出（Y）</span>
+          <span><span class="be-dot" style="background:#CAFF66;"></span>严格节省临界点 / 当前预计月份 N</span>
+        </div>
+      </div>
+
+      <h2 style="margin:32px 0 14px;font-size:22px;">1–12 个月累计支出对照表</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th class="num">月份</th>
+              <th class="num">连续月付累计 (M×N)</th>
+              <th class="num">年付首期支出 (Y)</th>
+              <th class="num">年付相对月付差额</th>
+              <th>该月更优方式</th>
+            </tr>
+          </thead>
+          <tbody id="be-schedule-tbody">
+            {research.samples[0].schedule12.map((r: any) => (
+              <tr>
+                <td class="num">第 {r.month} 个月</td>
+                <td class="num">¥{r.monthlyCumulative}</td>
+                <td class="num">¥{r.annualCumulative}</td>
+                <td class="num">{r.annualSavingVsMonthly >= 0 ? `省 ¥${r.annualSavingVsMonthly}` : `多付 ¥${Math.abs(r.annualSavingVsMonthly)}`}</td>
+                <td>{r.winner === 'annual' ? '年付更省' : r.winner === 'monthly' ? '月付更省' : '两者相等'}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <ToolMethodBox
+        formula="在 1–12 个月区间内，连续月付累计 = M × N，年付首期 = Y。年付首次严格低于月付的临界月份 = floor(Y ÷ M) + 1；若 Y 能被 M 整除，则 Y ÷ M 月为收支相等月份。结果超过 12 个月时标注首年无严格节省点。"
+        inputs="月付价格 M（元）、年付实际价格 Y（元）、各自月流量 Qm/Qy（GB）、用户月需求 U（GB）与预计使用月份 N。金额采用最小货币单位（分）安全运算。"
+        limits="仅当同币种且用户月需求不超过 min(Qm, Qy) 时结论有效。基础模型不计入未核实优惠码，也不假定两档套餐线路与设备权益完全一致。"
+        faqs={[
+          { q: '为什么 25 元月付对 99 元年付是第 4 个月而不是第 3 个月？', a: '前 3 个月累计月付 75 元仍低于年付 99 元；直到第 4 个月累计 100 元才首次严格超过 99 元（净省 1 元）。' },
+        ]}
+        relatedLinks={[
+          { label: '月付年付临界点研究', href: '/research/monthly-vs-annual/' },
+          { label: '一次性寿命计算器', href: '/tools/one-time-lifespan/' },
+          { label: '月付机场专题', href: '/monthly/' },
+          { label: '三态条件筛选器', href: '/selector/' },
+        ]}
+      />
+    </div>
+  </section>
+</BaseLayout>
+
+<script>
+  import { calcBreakEven } from '../../../lib/calculator-engine.mjs';
+
+  const form = document.getElementById('be-form');
+  const headline = document.getElementById('be-headline');
+  const summary = document.getElementById('be-summary');
+  const warn = document.getElementById('be-warning');
+  const tbody = document.getElementById('be-schedule-tbody');
+  const copyStatus = document.getElementById('be-copy-status');
+  const gGrid = document.getElementById('be-svg-grid');
+  const gLines = document.getElementById('be-svg-lines');
+  const gMarker = document.getElementById('be-svg-marker');
+
+  let lastSummary = '';
+
+  function readInputs() {
+    return {
+      m: Number((document.getElementById('be-m') as HTMLInputElement).value),
+      y: Number((document.getElementById('be-y') as HTMLInputElement).value),
+      qm: Number((document.getElementById('be-qm') as HTMLInputElement).value),
+      qy: Number((document.getElementById('be-qy') as HTMLInputElement).value),
+      u: Number((document.getElementById('be-u') as HTMLInputElement).value),
+      n: Number((document.getElementById('be-n') as HTMLInputElement).value),
+    };
+  }
+
+  function applyQueryParams() {
+    const p = new URLSearchParams(window.location.search);
+    const map: Array<[string, string]> = [['m', 'be-m'], ['y', 'be-y'], ['qm', 'be-qm'], ['qy', 'be-qy'], ['u', 'be-u'], ['n', 'be-n']];
+    for (const [k, id] of map) {
+      const val = p.get(k);
+      if (val !== null && Number.isFinite(Number(val)) && Number(val) > 0) {
+        (document.getElementById(id) as HTMLInputElement).value = val;
+      }
+    }
+  }
+
+  function syncUrl(vals: { m: number; y: number; qm: number; qy: number; u: number; n: number }) {
+    const p = new URLSearchParams();
+    p.set('m', String(vals.m));
+    p.set('y', String(vals.y));
+    p.set('qm', String(vals.qm));
+    p.set('qy', String(vals.qy));
+    p.set('u', String(vals.u));
+    p.set('n', String(vals.n));
+    window.history.replaceState(null, '', `${window.location.pathname}?${p.toString()}`);
+  }
+
+  function drawChart(schedule: any[], strictMonth: number | null, plannedN: number, quotaMismatch: boolean) {
+    if (!gGrid || !gLines || !gMarker || !schedule.length) return;
+    const rows = schedule.slice(0, 12);
+    const padL = 56, padR = 26, padT = 26, padB = 46;
+    const W = 760, H = 290;
+    const plotW = W - padL - padR;
+    const plotH = H - padT - padB;
+
+    const maxVal = Math.max(...rows.map((r) => Math.max(Number(r.monthlyCumulative), Number(r.annualCumulative))), 10);
+    const niceMax = Math.ceil(maxVal / 25) * 25;
+    const xOf = (m: number) => padL + ((m - 1) / 11) * plotW;
+    const yOf = (v: number) => padT + plotH - (v / niceMax) * plotH;
+
+    let grid = '';
+    for (let i = 0; i <= 4; i++) {
+      const v = Math.round((niceMax * i) / 4);
+      const y = yOf(v);
+      grid += `<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="#1E3557" stroke-width="1" />`;
+      grid += `<text x="${padL - 8}" y="${y + 4}" text-anchor="end" font-size="11" fill="#8FA8C9">¥${v}</text>`;
+    }
+    for (let m = 1; m <= 12; m++) {
+      const x = xOf(m);
+      grid += `<text x="${x}" y="${padT + plotH + 20}" text-anchor="middle" font-size="11" fill="#8FA8C9">${m}月</text>`;
+    }
+    gGrid.innerHTML = grid;
+
+    const mPts = rows.map((r) => `${xOf(r.month).toFixed(1)},${yOf(Number(r.monthlyCumulative)).toFixed(1)}`).join(' ');
+    const aPts = rows.map((r) => `${xOf(r.month).toFixed(1)},${yOf(Number(r.annualCumulative)).toFixed(1)}`).join(' ');
+    gLines.innerHTML = `
+      <polyline points="${mPts}" fill="none" stroke="#60A5FA" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+      <polyline points="${aPts}" fill="none" stroke="#F8FAFC" stroke-width="3" stroke-dasharray="7 4" stroke-linejoin="round" />
+    `;
+
+    let marks = '';
+    if (!quotaMismatch && strictMonth !== null && strictMonth >= 1 && strictMonth <= 12) {
+      const row = rows[strictMonth - 1];
+      if (row) {
+        const cx = xOf(strictMonth);
+        const cy = yOf(Number(row.annualCumulative));
+        marks += `<line x1="${cx}" y1="${padT}" x2="${cx}" y2="${padT + plotH}" stroke="#CAFF66" stroke-width="1.5" stroke-dasharray="3 3" opacity="0.7" />`;
+        marks += `<circle cx="${cx}" cy="${cy}" r="7" fill="#CAFF66" stroke="#0C1B33" stroke-width="2.5" />`;
+        marks += `<text x="${Math.min(cx, W - 110)}" y="${Math.max(cy - 14, 18)}" text-anchor="middle" font-size="12" font-weight="700" fill="#CAFF66">临界 第${strictMonth}月</text>`;
+      }
+    }
+    const clampedN = Math.max(1, Math.min(12, Math.round(plannedN)));
+    const nRow = rows[clampedN - 1];
+    if (nRow) {
+      const nx = xOf(clampedN);
+      const ny = yOf(Number(nRow.monthlyCumulative));
+      marks += `<circle cx="${nx}" cy="${ny}" r="5" fill="#60A5FA" stroke="#FFFFFF" stroke-width="2" />`;
+    }
+    gMarker.innerHTML = marks;
+  }
+
+  function run(updateUrl = true) {
+    const vals = readInputs();
+    const out: any = calcBreakEven({
+      monthlyPrice: vals.m,
+      annualPrice: vals.y,
+      monthlyQuotaGb: vals.qm as any,
+      annualMonthlyQuotaGb: vals.qy as any,
+      userMonthlyGb: vals.u as any,
+      plannedMonths: vals.n,
+    });
+    if (!headline || !summary || !warn || !tbody) return;
+    if (!out.valid) {
+      headline.textContent = '输入无效';
+      summary.textContent = out.error || '请输入有效数值';
+      warn.style.display = 'none';
+      lastSummary = '';
+      return;
+    }
+    if (updateUrl) syncUrl(vals);
+    const titleText = out.quotaMismatch
+      ? '流量超出前提 · 不可直接比较'
+      : out.withinFirstYear
+        ? `第 ${out.strictCheaperMonth} 个月起年付严格更便宜`
+        : `首年无节省点（第 ${out.strictCheaperMonth} 个月）`;
+    headline.textContent = titleText;
+    summary.textContent = out.summaryText || '';
+    lastSummary = `【机场选择 付款临界点测算】月付 ¥${vals.m}/月(${vals.qm}GB) vs 年付 ¥${vals.y}/年(${vals.qy}GB/月)，需求 ${vals.u}GB/月、计划 ${vals.n} 个月 → ${titleText}。${out.summaryText || ''} 复算地址：${window.location.href}`;
+
+    if (out.quotaWarning) {
+      warn.style.display = 'block';
+      warn.textContent = out.quotaWarning;
+    } else {
+      warn.style.display = 'none';
+    }
+    drawChart(out.schedule || [], out.strictCheaperMonth ?? null, vals.n, Boolean(out.quotaMismatch));
+    tbody.innerHTML = (out.schedule || [])
+      .slice(0, 12)
+      .map((r: any) => `<tr>
+        <td class="num">第 ${r.month} 个月</td>
+        <td class="num">¥${r.monthlyCumulative}</td>
+        <td class="num">¥${r.annualCumulative}</td>
+        <td class="num">${r.annualSavingVsMonthly >= 0 ? `省 ¥${r.annualSavingVsMonthly}` : `多付 ¥${Math.abs(r.annualSavingVsMonthly)}`}</td>
+        <td>${r.winner === 'annual' ? '年付更省' : r.winner === 'monthly' ? '月付更省' : '两者相等'}</td>
+      </tr>`)
+      .join('');
+  }
+
+  async function copyText(text: string, okMsg: string) {
+    if (!copyStatus) return;
+    try {
+      await navigator.clipboard.writeText(text);
+      copyStatus.textContent = okMsg;
+    } catch {
+      copyStatus.textContent = '浏览器限制了自动复制，请手动复制地址栏链接。';
+    }
+    setTimeout(() => { if (copyStatus) copyStatus.textContent = ''; }, 3000);
+  }
+
+  applyQueryParams();
+  run(false);
+
+  form?.addEventListener('submit', (e) => { e.preventDefault(); run(true); });
+  form?.querySelectorAll('input').forEach((i) => i.addEventListener('input', () => run(true)));
+  document.getElementById('be-copy-btn')?.addEventListener('click', () => {
+    if (lastSummary) copyText(lastSummary, '已复制计算摘要');
+  });
+  document.getElementById('be-share-btn')?.addEventListener('click', () => {
+    copyText(window.location.href, '已复制参数链接');
+  });
+  document.querySelectorAll('[data-sample]').forEach((b) => {
+    b.addEventListener('click', () => {
+      const [m, y, qm, qy] = (b.getAttribute('data-sample') || '').split(',');
+      (document.getElementById('be-m') as HTMLInputElement).value = m;
+      (document.getElementById('be-y') as HTMLInputElement).value = y;
+      (document.getElementById('be-qm') as HTMLInputElement).value = qm;
+      (document.getElementById('be-qy') as HTMLInputElement).value = qy;
+      (document.getElementById('be-u') as HTMLInputElement).value = String(Math.min(Number(qm), Number(qy)));
+      run(true);
+    });
+  });
+</script>

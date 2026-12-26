@@ -1,0 +1,87 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import ToolMethodBox from '../../../components/ToolMethodBox.astro';
+---
+
+<BaseLayout
+  title="一次性不限时流量寿命计算器 - 机场选择 JichangChoice"
+  description="计算一次性总流量套餐（如光速云 147 元 247GB）在不同月均计费消耗下的理论使用月数、完整覆盖月数、剩余流量及有效月成本。"
+  canonicalPath="/tools/one-time-lifespan/"
+  pageType="WebApplication"
+  breadcrumbs={[{ name: '首页', href: '/' }, { name: '全部工具', href: '/tools/' }, { name: '一次性流量寿命计算器', href: '/tools/one-time-lifespan/' }]}
+>
+  <section class="section" style="padding-top:28px;">
+    <div class="container">
+      <nav class="breadcrumbs"><a href="/">首页</a><span>/</span><a href="/tools/">工具</a><span>/</span><span>一次性流量寿命计算器</span></nav>
+      <div class="section-head">
+        <div>
+          <div class="section-eyebrow">核心工具 07 · 总额度 ÷ 每月计费消耗</div>
+          <h1 class="section-title" style="font-size:clamp(26px,3.2vw,38px);">一次性 247GB 流量能用多久？</h1>
+          <p class="section-sub">一次性套餐总量用完即止、不按月重置；用理论寿命对比连续月付成本，判断是否真的适合作为主线或备用。</p>
+        </div>
+      </div>
+
+      <div class="grid-2" style="align-items:start;">
+        <form id="ot-form" class="card">
+          <div class="field" style="margin-bottom:12px;"><label for="ot-total">一次性总流量额度（GB）</label><input id="ot-total" type="number" min="1" value="247" /></div>
+          <div class="field" style="margin-bottom:12px;"><label for="ot-monthly">预计每月计费消耗（GB/月）</label><input id="ot-monthly" type="number" min="1" value="50" /></div>
+          <div class="field" style="margin-bottom:16px;"><label for="ot-price">一次性实付金额（元，可选）</label><input id="ot-price" type="number" min="0" value="147" /></div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button type="submit" class="btn btn-primary">计算可用寿命</button>
+            <button type="button" class="btn btn-secondary btn-sm" data-ot="247,50,147">光速云 247GB · 50GB/月</button>
+            <button type="button" class="btn btn-secondary btn-sm" data-ot="247,100,147">光速云 247GB · 100GB/月</button>
+            <button type="button" class="btn btn-secondary btn-sm" data-ot="100,20,100">星岛梦 100GB · 20GB/月</button>
+          </div>
+        </form>
+
+        <div class="card-lab" style="background:var(--jc-lab-bg);" aria-live="polite">
+          <div class="section-eyebrow">寿命测算结果</div>
+          <div id="ot-main" style="font-size:34px;font-weight:800;color:var(--jc-lime);margin:8px 0;">理论可用 4.94 个月</div>
+          <p id="ot-sub" style="color:#D8E6FA;margin:0 0 12px;">可完整覆盖 4 个月，剩余 47GB；按 147 元折合每月约 ¥29.76/月，名义单价 ¥0.5951/GB。</p>
+          <p style="font-size:13px;color:#9BB3FF;margin:0;">提醒：“永久/不过期”指厂商流量文案，不等于无限流量或永久运营承诺，购前须核对有效期与重置规则。</p>
+        </div>
+      </div>
+
+      <ToolMethodBox
+        formula="理论可用月份 = 总额度 ÷ 每月计费消耗；完整覆盖整月数 = floor(总额度 ÷ 每月计费消耗)；末月剩余零头 = 总额度 − 完整月数 × 每月计费消耗；名义单价 = 实付 ÷ 总额度；等效月成本 = 名义单价 × 每月计费消耗。"
+        inputs="一次性总流量池（GB）、预计每月计费消耗（GB，请先计入倍率）以及可选的实付总价（元）。"
+        limits="“永久/不过期”文案仅指不按月清零，绝不等同于无限流量或服务商永久运营保证。购前须核查沉睡账户清理政策与面板是否设技术到期日。"
+        relatedLinks={[
+          { label: '不限时机场 S++ 指南', href: '/usage-based/' },
+          { label: '备用机场专题', href: '/backup/' },
+          { label: '付款临界点计算器', href: '/tools/break-even/' },
+          { label: '光速云深度研究', href: '/brands/guangsuyun/' },
+        ]}
+      />
+    </div>
+  </section>
+</BaseLayout>
+
+<script>
+  import { calcOneTimeLifespan } from '../../../lib/calculator-engine.mjs';
+
+  function run() {
+    const out: any = calcOneTimeLifespan({
+      totalQuotaGb: Number((document.getElementById('ot-total') as HTMLInputElement).value),
+      monthlyBilledGb: Number((document.getElementById('ot-monthly') as HTMLInputElement).value),
+      priceCny: Number((document.getElementById('ot-price') as HTMLInputElement).value) as any,
+    });
+    const m = document.getElementById('ot-main');
+    const s = document.getElementById('ot-sub');
+    if (!m || !s) return;
+    if (!out.valid) { m.textContent = '输入无效'; s.textContent = out.error || ''; return; }
+    m.textContent = `理论可用 ${out.theoreticalMonths} 个月`;
+    s.textContent = `可完整覆盖 ${out.fullMonths} 个月，剩余 ${out.remainderGb}GB${out.monthlyEffectiveCost ? `；折合每月约 ¥${out.monthlyEffectiveCost}/月，名义单价 ¥${out.nominalUnitPrice}/GB` : ''}。`;
+  }
+  document.getElementById('ot-form')?.addEventListener('submit', (e) => { e.preventDefault(); run(); });
+  ['ot-total', 'ot-monthly', 'ot-price'].forEach((id) => document.getElementById(id)?.addEventListener('input', run));
+  document.querySelectorAll('[data-ot]').forEach((b) => {
+    b.addEventListener('click', () => {
+      const [t, mo, p] = (b.getAttribute('data-ot') || '').split(',');
+      (document.getElementById('ot-total') as HTMLInputElement).value = t;
+      (document.getElementById('ot-monthly') as HTMLInputElement).value = mo;
+      (document.getElementById('ot-price') as HTMLInputElement).value = p;
+      run();
+    });
+  });
+</script>

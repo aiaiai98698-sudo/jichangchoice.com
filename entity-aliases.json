@@ -1,0 +1,30 @@
+{
+  "generatedAt": "2026-12-26",
+  "count": 24,
+  "aliases": {
+    "sd-chatgpt": "ai-chatgpt",
+    "sd-claude": "ai-claude",
+    "sd-gemini": "ai-gemini",
+    "sd-deepseek": "ai-deepseek",
+    "sd-kimi": "ai-kimi",
+    "sd-doubao": "ai-doubao",
+    "sd-midjourney": "ai-midjourney",
+    "sd-chatgpt-image": "ai-chatgpt-image",
+    "sd-firefly": "ai-adobe-firefly",
+    "sd-flux": "ai-flux",
+    "sd-runway": "ai-runway",
+    "sd-elevenlabs": "ai-elevenlabs",
+    "sd-suno": "ai-suno",
+    "sd-udio": "ai-udio",
+    "7zip": "fr-031",
+    "obs": "fr-033",
+    "inkscape": "fr-035",
+    "audacity": "fr-036",
+    "pdf24": "fr-025",
+    "libreoffice": "fr-030",
+    "astro": "fr-016",
+    "vitepress": "fr-017",
+    "cloudflare-pages": "fr-015",
+    "pagefind": "fr-018"
+  }
+}

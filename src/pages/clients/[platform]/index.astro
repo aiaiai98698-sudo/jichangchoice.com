@@ -1,0 +1,155 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { getClients } from '../../../lib/data';
+
+const PLATFORM_META: Record<string, { title: string; intro: string; checklist: string[]; deepNotes: Array<{ heading: string; body: string }> }> = {
+  windows: {
+    title: 'Windows 机场客户端选型指南',
+    intro: 'Windows 桌面端以 Mihomo（Clash.Meta）、Xray 与 sing-box 三大内核生态为主。新手建议优先核对系统架构（x64 / ARM64）、TUN 虚拟网卡权限与安全软件放行规则。',
+    checklist: ['核对 64 位 x64 与 ARM64 安装包架构', '启用 TUN 模式需管理员权限与 Wintun 驱动', '仅从 GitHub Releases 官方仓库核验哈希后安装'],
+    deepNotes: [
+      {
+        heading: 'Windows 11 / 10 架构选择与安全软件冲突排查',
+        body: '常规 Intel/AMD 笔记本与台式机下载 x64（amd64）安装版或便携 ZIP；高通骁龙笔记本需选择 arm64 版本。Windows Defender 或第三方安全软件偶尔会将开源代理内核（mihomo.exe / xray.exe）误报为网络工具拦截，若导入订阅后无法启动内核，应先在 GitHub Releases 核验 SHA256 后再将官方安装目录加入白名单，切忌关闭系统整体防护。',
+      },
+      {
+        heading: 'WSL2、PowerShell 与系统代理残留处理',
+        body: 'Windows 桌面客户端默认仅写入 WinINET 系统代理（供浏览器使用），PowerShell、Git、npm、Docker Desktop 与 WSL2 子系统常不自动继承该端口。开发用户建议开启服务模式与 TUN 虚拟网卡，或在 WSL2 启用 mirrored 网络模式；若客户端异常退出导致国内网页也无法访问，前往“设置 → 网络和 Internet → 代理”关闭残留的 127.0.0.1 手动代理即可恢复。',
+      },
+    ],
+  },
+  android: {
+    title: 'Android 安卓机场客户端选型指南',
+    intro: 'Android 端软件丰富且开源度高，选型时重点核对 ABI 架构（arm64-v8a / armeabi-v7a）、后台保活耗电与订阅格式（Clash YAML vs 通用节点 URI vs sing-box JSON）。',
+    checklist: ['确认机场是否提供标准 Clash/v2ray 订阅链接', '避免安装来历不明的第三方汉化改包', '结合手机省电策略设置代理进程白名单'],
+    deepNotes: [
+      {
+        heading: 'Android VpnService 权限与后台断连优化',
+        body: '安卓代理客户端依赖系统 VpnService 接管全局或分应用流量，无法与企业 VPN 同时开启。遇到锁屏几分钟后节点自动断流，请在系统电池管理中将该客户端设为“无限制”并在最近任务页锁定，同时启用分应用代理排除国内银行与影音类 App 减少额外耗电。',
+      },
+    ],
+  },
+  ios: {
+    title: 'iOS / iPadOS 机场客户端选型指南',
+    intro: 'iOS 代理软件通过 App Store 分发（部分工具需非中国大陆区 Apple ID 购买正版授权）。严禁使用来历不明的共享 Apple ID 登录 iCloud，防止设备锁机风险。',
+    checklist: ['区分免费开源（sing-box / Streisand）与买断付费（Shadowrocket / Stash / Quantumult X / Surge 5）', '核对 App Store 开发者主体与版本号', '机场订阅与 App 购买费用相互独立'],
+    deepNotes: [
+      {
+        heading: 'iOS App Store 买断软件与免费方案权衡',
+        body: 'iOS 的网络扩展（Network Extension）内存上限严格（约 50MB），规则集过于庞大可能导致隧道进程被系统重启。日常轻度用户可选 Shadowrocket 或开源免费客户端；需要与桌面 Clash YAML 规则保持高度一致的用户可考察 Stash；进阶抓包与脚本重写用户则可评估 Surge 5 与 Quantumult X。',
+      },
+    ],
+  },
+  macos: {
+    title: 'macOS 苹果电脑机场客户端选型指南',
+    intro: 'macOS 选型须区分 Apple Silicon（M1–M4 arm64）与 Intel（x86_64）安装包，并关注系统代理、增强模式（TUN）及与企业 VPN/开发终端（curl/git/npm）的共存配置。',
+    checklist: ['按芯片架构下载对应 dmg 包，避免 Rosetta 额外性能损耗', '终端走代理时确认本地 HTTP/SOCKS 端口配置一致', '核对系统网络扩展权限授予状态'],
+    deepNotes: [
+      {
+        heading: 'Apple Silicon 原生构建、Gatekeeper 与 Surge Mac 生态',
+        body: '搭载 M1/M2/M3/M4 芯片的 MacBook 与 Mac mini 应优先下载 aarch64 / arm64 原生 dmg，显著降低长时间挂机内存与电量开销。首次打开开源未公证安装包时，在“系统设置 → 隐私与安全性”核验来源后允许运行；对 macOS 深度集成、网关接管与菜单栏低占用有极致需求的用户，也可将商业软件 Surge Mac 与开源 Clash Verge Rev / FlClash 横向对照。',
+      },
+      {
+        heading: 'macOS 终端 zsh、Homebrew 与 iCloud 同步共存',
+        body: 'macOS 系统代理不会自动作用于 Terminal / iTerm2 中的 curl、git、brew、pip 与 AI CLI 智能体。开发者可在 ~/.zshrc 中按需写入快捷函数显式导出 http_proxy/https_proxy/all_proxy，或直接在客户端开启 TUN 增强模式统一接管；同时建议在规则覆写中将 Apple 更新与 iCloud 同步流量按需求分流，避免大体积系统升级包误耗机场月流量。',
+      },
+    ],
+  },
+  linux: {
+    title: 'Linux 桌面与服务器客户端选型指南',
+    intro: 'Linux 环境既包含图形桌面客户端（Clash Verge Rev、FlClash、v2rayN），也包含适合 Web 管理与局域网透明网关的 v2rayA 与 sing-box。',
+    checklist: ['核对发行版包格式（AppImage / deb / rpm / Flatpak）', '桌面环境注意环境变量 http_proxy 与系统代理同步', '网关模式务必提前做好防火墙与回退预案'],
+    deepNotes: [
+      {
+        heading: 'Linux 桌面环境与 systemd 后台守护实践',
+        body: 'Ubuntu、Debian、Fedora 与 Arch 桌面用户可按包管理器选用 .deb/.rpm 或 AppImage；无图形界面的家庭服务器或旁路网关则更适合通过 systemd 管理 v2rayA 或原生 sing-box 服务，并在修改 nftables 透明转发规则前保留 SSH 本地回退通道。',
+      },
+    ],
+  },
+  openwrt: {
+    title: 'OpenWrt 路由器透明代理客户端指南',
+    intro: '在 OpenWrt / ImmortalWrt 路由器部署 OpenClash、PassWall2、Nikki 或 HomeProxy 可覆盖全屋终端，但务必先向机场核实是否允许路由器多设备共享，并检查路由器 Flash 闪存与内存余量。',
+    checklist: ['确认机场条款不限制路由器/多终端共享', '核对 OpenWrt 固件防火墙框架（iptables vs nftables / fw4）', '预留充足 RAM 避免规则集加载导致路由器重启'],
+    deepNotes: [
+      {
+        heading: 'OpenWrt fw3/fw4 防火墙代际与硬件底线',
+        body: 'OpenWrt 22.03 及以上普遍迁移至 firewall4（nftables），其中 Nikki 要求 OpenWrt ≥ 24.10 且 Linux 内核 ≥ 5.13，HomeProxy 主打 ImmortalWrt ARM64/AMD64。部署前建议确认路由器具备 ≥ 256MB RAM 与 ≥ 128MB Flash，且绝不在同一固件同时混装多个透明代理插件。',
+      },
+    ],
+  },
+};
+
+export function getStaticPaths() {
+  return ['windows', 'android', 'ios', 'macos', 'linux', 'openwrt'].map((platform) => ({
+    params: { platform },
+  }));
+}
+
+const { platform } = Astro.params;
+const meta = PLATFORM_META[platform];
+const list = getClients().filter((c) => c.platforms.includes(platform));
+---
+
+<BaseLayout
+  title={`${meta.title}（${list.length} 款客户端核对） - 机场选择`}
+  description={`${meta.intro} 共收录 ${list.length} 款适配 ${platform} 平台的代理客户端官方来源与订阅格式档案。`}
+  canonicalPath={`/clients/${platform}/`}
+  pageType="CollectionPage"
+  breadcrumbs={[
+    { name: '首页', href: '/' },
+    { name: '客户端', href: '/clients/' },
+    { name: meta.title, href: `/clients/${platform}/` },
+  ]}
+>
+  <section class="section" style="padding-top:28px;">
+    <div class="container">
+      <nav class="breadcrumbs"><a href="/">首页</a><span>/</span><a href="/clients/">客户端</a><span>/</span><span>{platform.toUpperCase()}</span></nav>
+      <div class="section-head">
+        <div>
+          <div class="section-eyebrow">平台客户端专题 · 共 {list.length} 款</div>
+          <h1 class="section-title" style="font-size:clamp(26px,3.2vw,38px);">{meta.title}</h1>
+          <p class="section-sub">{meta.intro}</p>
+        </div>
+        <a href="/tools/compatibility/" class="btn btn-primary">按品牌核查兼容</a>
+      </div>
+
+      <div class="card" style="margin-bottom:24px;">
+        <h2 style="font-size:18px;margin:0 0 10px;">安装与使用前 3 项必查要点</h2>
+        <ul style="margin:0;padding-left:20px;">
+          {meta.checklist.map((item) => <li>{item}</li>)}
+        </ul>
+      </div>
+
+      <div class="grid-2" style="margin-bottom:24px;">
+        {meta.deepNotes.map((dn) => (
+          <div class="card">
+            <h2 style="font-size:18px;margin:0 0 8px;">{dn.heading}</h2>
+            <p style="margin:0;font-size:14.5px;color:var(--jc-muted);line-height:1.78;">{dn.body}</p>
+          </div>
+        ))}
+      </div>
+
+      <div class="grid-2">
+        {list.map((c) => (
+          <article class="card">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+              <span class="badge badge-blue">{c.core}</span>
+              <span class="badge badge-muted">{c.code}</span>
+            </div>
+            <h2 style="font-size:20px;margin:0 0 8px;"><a href={c.canonicalUrl} style="color:var(--jc-ink);">{c.name}</a></h2>
+            <p style="font-size:14px;color:var(--jc-muted);">{c.intro}</p>
+            <p style="font-size:13px;"><strong>订阅格式：</strong>{c.subscriptionFormats.join(' / ')}</p>
+            <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:10px;">
+              <a href={c.canonicalUrl} class="btn btn-primary btn-sm">查看完整档案</a>
+              {c.officialUrl && (
+                <a href={c.officialUrl} target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                  官方项目/商店入口
+                </a>
+              )}
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>

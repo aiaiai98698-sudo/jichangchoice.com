@@ -1,0 +1,99 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getAiTools, getShortDramaTools } from '../../lib/data';
+
+const tools = getAiTools();
+const sdTools = getShortDramaTools();
+
+const CATS = [
+  { slug: 'chat', name: '对话与研究助手', desc: 'ChatGPT、Claude、Gemini、Grok、DeepSeek、Kimi 等通用对话与检索助手' },
+  { slug: 'office', name: '办公与工作流自动化', desc: 'Copilot、文档分析、知识管理与自动化工作流产品' },
+  { slug: 'coding', name: 'AI 编程与开发工具', desc: 'Codex、Claude Code、Google Antigravity、Cursor、GitHub Copilot 等' },
+  { slug: 'images', name: 'AI 图像生成与设计', desc: 'Midjourney、Firefly、图像编辑与参考图创作工具' },
+  { slug: 'video', name: 'AI 视频生成', desc: 'Sora、Runway、Kling、Veo、即梦等视频生成工具档案' },
+  { slug: 'audio', name: 'AI 语音与音频', desc: '语音合成、播客、配音与音乐创作工具档案' },
+  { slug: 'short-drama', name: 'AI 短剧与漫剧垂直专题', desc: `${sdTools.length} 款短剧工具、9 阶段工作流与返工成本计算器` },
+];
+---
+
+<BaseLayout
+  title="AI 工具知识库（45 款 AI 工具 + 40 款 AI 短剧工具档案） - 机场选择"
+  description="独立整理的 45 款 AI 工具与 40 款 AI 短剧工具实体知识库，覆盖对话、办公、编程、图像、视频与音频六大方向，清晰区分网络条件、地区资格与订阅成本。"
+  canonicalPath="/ai/"
+  pageType="CollectionPage"
+  breadcrumbs={[{ name: '首页', href: '/' }, { name: 'AI 工具知识库', href: '/ai/' }]}
+>
+  <section class="section" style="padding-top:28px;">
+    <div class="container">
+      <nav class="breadcrumbs"><a href="/">首页</a><span>/</span><span>AI 工具</span></nav>
+      <div class="section-head">
+        <div>
+          <div class="section-eyebrow">扩展知识库 · 45 款 AI 工具 + 40 款短剧工具</div>
+          <h1 class="section-title" style="font-size:clamp(26px,3.2vw,38px);">AI 工具知识库与使用条件指南</h1>
+          <p class="section-sub">
+            AI 工具使用资格与机场订阅完全独立：先核对官方支持地区、账号权限、免费/付费额度与数据政策，再核对本地网络连接条件。分类排列不构成性能排名。
+          </p>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <a href="/ai/short-drama/" class="btn btn-primary">进入 AI 短剧专题</a>
+          <a href="/ai-network/" class="btn btn-secondary">AI 机场网络条件矩阵</a>
+        </div>
+      </div>
+
+      <h2 style="font-size:20px;margin:0 0 12px;">一、按应用场景进入分类专题</h2>
+      <div class="grid-3" style="margin-bottom:24px;">
+        {CATS.map((c) => (
+          <a href={`/ai/${c.slug}/`} class="card" style="display:block;text-decoration:none;color:inherit;">
+            <span class="badge badge-blue" style="margin-bottom:8px;">
+              {c.slug === 'short-drama' ? `${sdTools.length} 款短剧档案` : `${tools.filter((t) => t.categorySlug === c.slug).length} 款工具`}
+            </span>
+            <h3 style="color:var(--jc-ink);">{c.name}</h3>
+            <p>{c.desc}</p>
+          </a>
+        ))}
+      </div>
+
+      <div class="card" style="margin-bottom:32px;background:#FAFBFD;">
+        <h2 style="font-size:19px;margin:0 0 10px;">AI 工具使用资格与机场订阅的四层核对方法</h2>
+        <p style="font-size:14.5px;color:var(--jc-ink);margin:0 0 10px;line-height:1.78;">
+          选型海外 AI 工具时，建议按四个相互独立的环节逐一核验：首先是官方服务条款列出的支持国家或地区；其次是你的注册账号、支付方式与订阅权限（例如 Web 会员、CLI 智能体与按量 API 账单相互独立）；第三是出口 IP 的风控清洁度与网络长连接稳定性；最后才是本地客户端分流策略（终端 CLI 往往需要 TUN 虚拟网卡或显式环境变量）。机场订阅仅能影响网络连接与出口环节，绝不能替代账号合规或永久解锁保证。
+        </p>
+        <p style="font-size:14px;color:var(--jc-muted);margin:0;line-height:1.75;">
+          横向任务导航：需要<a href="/ai/chat/">对话与检索研究</a>可对比多款通用助手的引用核查能力；需要<a href="/ai/office/">办公自动化</a>须优先核对企业数据隐私；需要<a href="/ai/coding/">AI 编程开发</a>请重点关注流式断连与终端代理；视觉与多模态创作者可直接浏览<a href="/ai/images/">AI 图像设计</a>、<a href="/ai/video/">AI 视频生成</a>、<a href="/ai/audio/">AI 语音与音频</a>及<a href="/ai/short-drama/">AI 短剧工作流</a>，并严格核查商用与声音/肖像授权边界。
+        </p>
+      </div>
+
+      <h2 style="font-size:20px;margin:0 0 12px;">二、全部 {tools.length} 款 AI 工具实体索引</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>编号</th>
+              <th>工具名称</th>
+              <th>分类</th>
+              <th>提供方</th>
+              <th>核心限制与核对要点</th>
+              <th>官方入口</th>
+            </tr>
+          </thead>
+          <tbody>
+            {tools.map((t) => (
+              <tr id={t.entityId}>
+                <td class="num">{t.code}</td>
+                <td><strong>{t.name}</strong></td>
+                <td>{t.category}</td>
+                <td>{t.provider}</td>
+                <td style="font-size:13px;color:var(--jc-muted);">{t.limits || t.intro}</td>
+                <td>
+                  {t.officialUrl ? (
+                    <a href={t.officialUrl} target="_blank" rel="noopener noreferrer">官网核对 →</a>
+                  ) : '—'}
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

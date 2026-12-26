@@ -1,0 +1,27 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="页面未找到（404） - 机场选择 JichangChoice"
+  description="你访问的页面不存在或已迁移，可通过条件筛选器、全站搜索或专题导航找到所需内容。"
+  canonicalPath="/404/"
+  noindex={true}
+  pageType="WebPage"
+>
+  <section class="section" style="padding:72px 0;">
+    <div class="container" style="max-width:680px;text-align:center;">
+      <span class="badge badge-mismatch" style="margin-bottom:12px;">HTTP 404 · 页面不存在</span>
+      <h1 style="font-size:clamp(30px,4vw,44px);margin:0 0 12px;">找不到这个页面</h1>
+      <p style="color:var(--jc-muted);margin:0 0 24px;">
+        该链接可能已变更或输入有误。本站返回真实 404 页面，不会将无效路径伪装成首页。你可以直接前往下方核心入口继续浏览：
+      </p>
+      <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;">
+        <a href="/" class="btn btn-primary">返回机场选择首页</a>
+        <a href="/selector/" class="btn btn-secondary">打开条件筛选器</a>
+        <a href="/search/" class="btn btn-secondary">全站搜索</a>
+        <a href="/sitemap/" class="btn btn-secondary">查看网站地图</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

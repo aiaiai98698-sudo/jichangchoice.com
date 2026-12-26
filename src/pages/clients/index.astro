@@ -1,0 +1,86 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getClients } from '../../lib/data';
+
+const clients = getClients();
+const PLATFORMS = [
+  { slug: 'windows', name: 'Windows 客户端', desc: 'Clash Verge Rev、v2rayN、FlClash、Hiddify 等桌面代理工具' },
+  { slug: 'android', name: 'Android 客户端', desc: 'v2rayNG、Clash Meta for Android、FlClash、NekoBox、sing-box' },
+  { slug: 'ios', name: 'iOS / iPadOS 客户端', desc: 'Shadowrocket、Stash、Quantumult X、Surge 5、sing-box、Streisand' },
+  { slug: 'macos', name: 'macOS 客户端', desc: 'Clash Verge Rev、Surge Mac、FlClash、sing-box for macOS' },
+  { slug: 'linux', name: 'Linux 客户端', desc: 'Clash Verge Rev、v2rayA、sing-box for Desktop、v2rayN' },
+  { slug: 'openwrt', name: 'OpenWrt 路由器', desc: 'OpenClash、PassWall2、Nikki、HomeProxy 透明代理方案' },
+];
+---
+
+<BaseLayout
+  title="机场代理客户端大全（28 款软件 × 六大平台官方来源） - 机场选择 JichangChoice"
+  description="汇总 28 款主流第三方机场代理客户端档案，按 Windows、Android、iOS、macOS、Linux 与 OpenWrt 六大平台组织，清晰区分客户端软件授权与机场订阅服务。"
+  canonicalPath="/clients/"
+  pageType="CollectionPage"
+  breadcrumbs={[{ name: '首页', href: '/' }, { name: '客户端知识库', href: '/clients/' }]}
+>
+  <section class="section" style="padding-top:28px;">
+    <div class="container">
+      <nav class="breadcrumbs"><a href="/">首页</a><span>/</span><span>客户端</span></nav>
+      <div class="section-head">
+        <div>
+          <div class="section-eyebrow">知识资源 · 28 款代理客户端统一档案</div>
+          <h1 class="section-title" style="font-size:clamp(26px,3.2vw,38px);">机场代理客户端与六大平台选型</h1>
+          <p class="section-sub">第三方开源/商业客户端本身不包含节点流量；购买机场套餐也不必然包含付费客户端（如 Shadowrocket / Surge）的商店授权。本站仅收录官方项目或应用商店入口，不提供共享账号或第三方改包。</p>
+        </div>
+        <a href="/tools/compatibility/" class="btn btn-primary">打开客户端兼容查询器</a>
+      </div>
+
+      <h2 style="font-size:20px;margin:0 0 12px;">一、按六大操作系统进入平台专题</h2>
+      <div class="grid-3" style="margin-bottom:32px;">
+        {PLATFORMS.map((p) => (
+          <a href={`/clients/${p.slug}/`} class="card" style="display:block;text-decoration:none;color:inherit;">
+            <span class="badge badge-blue" style="margin-bottom:8px;">
+              {clients.filter((c) => c.platforms.includes(p.slug)).length} 款收录
+            </span>
+            <h3 style="color:var(--jc-ink);">{p.name}</h3>
+            <p>{p.desc}</p>
+          </a>
+        ))}
+      </div>
+
+      <h2 style="font-size:20px;margin:0 0 12px;">二、全部 28 款代理客户端总表</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>客户端名称</th>
+              <th>适用平台</th>
+              <th>核心 / 内核</th>
+              <th>主要研究方向</th>
+              <th>订阅格式</th>
+              <th>详情档案</th>
+            </tr>
+          </thead>
+          <tbody>
+            {clients.map((c) => (
+              <tr>
+                <td><a href={c.canonicalUrl}><strong>{c.name}</strong></a></td>
+                <td>{c.platformsRaw}</td>
+                <td>{c.core}</td>
+                <td style="font-size:13px;color:var(--jc-muted);">{c.researchFocus}</td>
+                <td style="font-size:13px;">{c.subscriptionFormats.join(' / ')}</td>
+                <td><a href={c.canonicalUrl}>查看档案 →</a></td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <div class="card" style="margin-top:28px;background:#FAFBFD;">
+        <h2 style="font-size:19px;margin:0 0 10px;">第三方客户端选型与安全下载三条底线</h2>
+        <p style="font-size:14.5px;color:var(--jc-ink);margin:0;line-height:1.78;">
+          第一，选型先看“机场是否提供标准通用订阅”（Clash/Mihomo YAML、Base64 URI 或 sing-box JSON），仅提供封闭专属客户端的品牌无法导入下列第三方工具；第二，同一内核代际（例如全平台统一 Mihomo 或 sing-box 生态）能大幅降低多设备规则维护成本；第三，所有软件仅通过官方 GitHub Releases 或正规应用商店下载，绝不使用搜索引擎竞价广告站或陌生共享 Apple ID 登录 iCloud。
+        </p>
+        <p style="font-size:13.5px;color:var(--jc-muted);margin:10px 0 0;">
+          相关专题：<a href="/clash/">Clash / Mihomo 生态专区</a> · <a href="/subscriptions/">订阅教程与防泄露</a> · <a href="/troubleshooting/">连接故障排查</a> · <a href="/clients/windows/">Windows</a> / <a href="/clients/macos/">macOS</a> / <a href="/clients/android/">Android</a> / <a href="/clients/ios/">iOS</a> / <a href="/clients/linux/">Linux</a> / <a href="/clients/openwrt/">OpenWrt</a>
+        </p>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

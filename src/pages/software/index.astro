@@ -1,0 +1,77 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getSoftwareTasks } from '../../lib/data';
+
+const tasks = getSoftwareTasks();
+const domains = [...new Set(tasks.map((t) => t.domain))];
+---
+
+<BaseLayout
+  title="实用软件教程与可复现任务知识库（10 大领域 50 项任务） - 机场选择"
+  description="覆盖 Windows、macOS、开源软件、AI 工具、开发、办公、浏览器、网络客户端、静态建站与 NAS 备份 10 大领域共 50 项具体实操任务与验收样本。"
+  canonicalPath="/software/"
+  pageType="CollectionPage"
+  breadcrumbs={[{ name: '首页', href: '/' }, { name: '软件教程', href: '/software/' }]}
+>
+  <section class="section" style="padding-top:28px;">
+    <div class="container">
+      <nav class="breadcrumbs"><a href="/">首页</a><span>/</span><span>软件教程</span></nav>
+      <div class="section-head">
+        <div>
+          <div class="section-eyebrow">扩展知识库 · 10 领域 × 50 项独立任务（非 50 款新软件）</div>
+          <h1 class="section-title" style="font-size:clamp(26px,3.2vw,38px);">实用软件操作任务与可复现实验库</h1>
+          <p class="section-sub">
+            每项任务按“问题→操作路径→无破坏验收样本→常见问答”组织，严格将“任务卡”与“软件主实体”解耦登记在 <code>software-task-map.csv</code> 中，避免跨库重复计数。
+          </p>
+        </div>
+      </div>
+
+      <div class="card" style="margin-bottom:24px;">
+        <div class="grid-2">
+          <div class="field">
+            <label for="sw-domain">按领域筛选</label>
+            <select id="sw-domain">
+              <option value="all" selected>全部 10 个领域（50 项任务）</option>
+              {domains.map((d) => <option value={d}>{d}</option>)}
+            </select>
+          </div>
+          <div class="field">
+            <label for="sw-q">按软件名或问题搜索</label>
+            <input id="sw-q" type="text" placeholder="例如：PDF、Docker、Clash、Synology、Excel…" />
+          </div>
+        </div>
+      </div>
+
+      <div class="grid-2" id="sw-grid">
+        {tasks.map((t) => (
+          <article class="card sw-card" id={t.taskId.toLowerCase()} data-domain={t.domain} data-search={`${t.taskId} ${t.productName} ${t.h1} ${t.summary}`.toLowerCase()}>
+            <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
+              <span class="badge badge-blue">{t.taskId} · {t.productName}</span>
+              <span class="badge badge-muted">{t.domain}</span>
+            </div>
+            <h2 style="font-size:17.5px;margin:0 0 8px;">{t.h1}</h2>
+            <p style="font-size:14px;color:var(--jc-ink);margin:0 0 10px;"><strong>首答结论：</strong>{t.summary}</p>
+            <p style="font-size:13px;color:var(--jc-muted);margin:0 0 8px;"><strong>操作流程：</strong>{t.steps}</p>
+            <p style="font-size:13px;color:var(--jc-muted);margin:0;"><strong>验收样本：</strong>{t.experiment}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<script>
+  const dSel = document.getElementById('sw-domain') as HTMLSelectElement | null;
+  const qIn = document.getElementById('sw-q') as HTMLInputElement | null;
+  const cards = Array.from(document.querySelectorAll('.sw-card')) as HTMLElement[];
+  function run() {
+    const d = dSel?.value || 'all';
+    const q = (qIn?.value || '').trim().toLowerCase();
+    cards.forEach((c) => {
+      const ok = (d === 'all' || c.dataset.domain === d) && (!q || (c.dataset.search || '').includes(q));
+      c.style.display = ok ? '' : 'none';
+    });
+  }
+  dSel?.addEventListener('change', run);
+  qIn?.addEventListener('input', run);
+</script>

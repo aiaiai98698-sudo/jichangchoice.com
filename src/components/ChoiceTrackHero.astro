@@ -1,0 +1,197 @@
+---
+// 原创三维分岔轨道首屏组件（Choice Track · 透明浅蓝亚克力 + 深蓝选择轨道 + 白色陶瓷轨道 + 青柠绿选择球）
+---
+
+<section class="hero-track-wrap">
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <div class="hero-eyebrow">JICHANG CHOICE / 选购指南</div>
+        <h1>机场怎么选？<br />先看你的需求。</h1>
+        <p class="hero-sub">核对预算、流量和设备，看懂每个选择。</p>
+        <p class="hero-desc">
+          不靠黑盒榜单拍脑袋。输入你的<strong>首次付款上限</strong>、<strong>每月计费流量</strong>与<strong>付款周期</strong>，直接用三态规则（符合 / 不符合 / 待确认）检验 34 家品牌档案与 231 条原始套餐价格记录。
+        </p>
+        <div class="hero-actions">
+          <a href="/guide/choosing-an-airport/" class="btn btn-primary">查看选购指南</a>
+          <a href="/selector/" class="btn btn-secondary">打开完整条件筛选器</a>
+          <a href="/research/monthly-vs-annual/" class="btn btn-secondary">月付年付临界点研究</a>
+        </div>
+        <div class="hero-metrics">
+          <div><strong class="num">34</strong><span>品牌实体档案</span></div>
+          <div><strong class="num">231</strong><span>原始含价记录</span></div>
+          <div><strong class="num">24</strong><span>实测与解锁快照</span></div>
+          <div><strong class="num">13</strong><span>本地免费决策工具</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-label="选择轨道原创交互示意：透明浅蓝亚克力基底、深蓝主选轨道、白色陶瓷备选轨道与青柠绿选择球">
+        <svg id="jc-choice-track-svg" viewBox="0 0 640 460" width="640" height="460" fill="none" role="img" aria-label="机场选择三维分岔轨道交互图示">
+          <defs>
+            <linearGradient id="acrylicBase" x1="40" y1="40" x2="600" y2="420" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#E7F0FF" stop-opacity="0.92" />
+              <stop offset="55%" stop-color="#D6E6FF" stop-opacity="0.72" />
+              <stop offset="100%" stop-color="#F4F8FF" stop-opacity="0.95" />
+            </linearGradient>
+            <linearGradient id="blueTrack" x1="80" y1="360" x2="540" y2="110" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#1537C8" />
+              <stop offset="60%" stop-color="#224BEE" />
+              <stop offset="100%" stop-color="#4B72FF" />
+            </linearGradient>
+            <linearGradient id="ceramicTrack" x1="120" y1="340" x2="560" y2="330" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#FFFFFF" />
+              <stop offset="100%" stop-color="#E4ECF7" />
+            </linearGradient>
+            <radialGradient id="limeSphere" cx="35%" cy="30%" r="70%">
+              <stop offset="0%" stop-color="#ECFFBA" />
+              <stop offset="55%" stop-color="#CAFF66" />
+              <stop offset="100%" stop-color="#8CCB1E" />
+            </radialGradient>
+            <filter id="softShadow" x="-15%" y="-15%" width="130%" height="140%">
+              <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#102534" flood-opacity="0.14" />
+            </filter>
+            <filter id="ballShadow" x="-40%" y="-40%" width="180%" height="180%">
+              <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#1537C8" flood-opacity="0.32" />
+            </filter>
+          </defs>
+
+          <!-- 透明浅蓝亚克力斜角底座 -->
+          <g filter="url(#softShadow)">
+            <rect x="28" y="28" width="584" height="404" rx="28" fill="url(#acrylicBase)" stroke="#C6DAFA" stroke-width="2" />
+            <rect x="44" y="44" width="552" height="372" rx="20" fill="#FFFFFF" fill-opacity="0.45" stroke="#FFFFFF" stroke-width="1.5" />
+          </g>
+
+          <!-- 坐标网格线 -->
+          <g stroke="#B8CEEE" stroke-opacity="0.45" stroke-width="1">
+            <line x1="80" y1="120" x2="560" y2="120" />
+            <line x1="80" y1="220" x2="560" y2="220" />
+            <line x1="80" y1="320" x2="560" y2="320" />
+            <line x1="200" y1="70" x2="200" y2="390" />
+            <line x1="360" y1="70" x2="360" y2="390" />
+            <line x1="500" y1="70" x2="500" y2="390" />
+          </g>
+
+          <!-- 白色陶瓷轨道（不符合/备选分支） -->
+          <path d="M 96 340 C 210 340, 260 270, 340 270 C 420 270, 455 340, 550 340" stroke="#C5D5EC" stroke-width="34" stroke-linecap="round" />
+          <path d="M 96 334 C 210 334, 260 264, 340 264 C 420 264, 455 334, 550 334" stroke="url(#ceramicTrack)" stroke-width="26" stroke-linecap="round" />
+
+          <!-- 中间浅蓝待确认分支轨道 -->
+          <path d="M 96 334 C 215 334, 265 232, 360 218 C 430 208, 480 218, 550 218" stroke="#9BB7F2" stroke-width="20" stroke-linecap="round" stroke-dasharray="10 8" opacity="0.82" />
+
+          <!-- 深蓝核心选择轨道（符合条件主路） -->
+          <path d="M 96 340 C 215 340, 255 215, 348 162 C 415 124, 470 118, 550 118" stroke="#0E268F" stroke-width="36" stroke-linecap="round" opacity="0.22" transform="translate(0,8)" />
+          <path d="M 96 334 C 215 334, 255 209, 348 156 C 415 118, 470 112, 550 112" stroke="url(#blueTrack)" stroke-width="30" stroke-linecap="round" />
+          <path d="M 96 334 C 215 334, 255 209, 348 156 C 415 118, 470 112, 550 112" stroke="#85A4FF" stroke-width="4" stroke-linecap="round" opacity="0.65" />
+
+          <!-- 起点：用户需求节点 -->
+          <circle cx="96" cy="334" r="18" fill="#102534" />
+          <circle cx="96" cy="334" r="9" fill="#FFFFFF" />
+          <rect x="54" y="366" width="112" height="30" rx="8" fill="#102534" />
+          <text x="110" y="386" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="700">输入预算/流量</text>
+
+          <!-- 三条轨道终点徽标 -->
+          <g>
+            <rect x="448" y="64" width="136" height="34" rx="10" fill="#147D57" />
+            <text x="516" y="86" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="700">符合条件 MATCH</text>
+          </g>
+          <g>
+            <rect x="448" y="176" width="136" height="32" rx="10" fill="#FDF5E2" stroke="#EED9A1" />
+            <text x="516" y="197" text-anchor="middle" fill="#87620C" font-size="12.5" font-weight="700">待确认 UNKNOWN</text>
+          </g>
+          <g>
+            <rect x="448" y="358" width="136" height="32" rx="10" fill="#FCECEE" stroke="#F3C4C9" />
+            <text x="516" y="379" text-anchor="middle" fill="#B93A45" font-size="12.5" font-weight="700">不符合 MISMATCH</text>
+          </g>
+
+          <!-- 动态青柠绿选择球（随下方筛选工作区状态轻量移动） -->
+          <g id="jc-track-ball" transform="translate(385, 138)" filter="url(#ballShadow)" style="transition: transform 0.35s cubic-bezier(.22,1,.36,1);">
+            <circle cx="0" cy="0" r="24" fill="url(#limeSphere)" stroke="#102534" stroke-width="2.5" />
+            <circle cx="-7" cy="-8" r="6" fill="#FFFFFF" opacity="0.72" />
+            <path d="M-7 1 L-1 7 L9 -5" stroke="#102534" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+          </g>
+
+          <!-- 实时轨道状态浮层 -->
+          <rect x="64" y="64" width="212" height="58" rx="12" fill="#FFFFFF" fill-opacity="0.92" stroke="#DCE5EF" />
+          <text x="80" y="88" fill="#526477" font-size="11.5" font-weight="700">当前轨道筛选态</text>
+          <text id="jc-track-status-text" x="80" y="110" fill="#102534" font-size="14" font-weight="800">示例：¥100内 · 50GB/月</text>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .hero-track-wrap {
+    background: linear-gradient(180deg, #F6F9FF 0%, #FFFFFF 100%);
+    padding: 36px 0 28px;
+    border-bottom: 1px solid var(--jc-border);
+  }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.98fr);
+    gap: 36px;
+    align-items: center;
+  }
+  .hero-eyebrow {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 999px;
+    background: var(--jc-blue-soft);
+    color: var(--jc-blue-dark);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    margin-bottom: 14px;
+  }
+  .hero-copy h1 {
+    margin: 0 0 14px;
+    font-size: clamp(32px, 4.2vw, 52px);
+    line-height: 1.12;
+    letter-spacing: -0.025em;
+    color: var(--jc-ink);
+  }
+  .hero-sub {
+    margin: 0 0 12px;
+    font-size: clamp(18px, 2vw, 22px);
+    font-weight: 700;
+    color: var(--jc-blue-dark);
+  }
+  .hero-desc {
+    margin: 0 0 22px;
+    font-size: 15.5px;
+    color: var(--jc-muted);
+    max-width: 56ch;
+  }
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 26px;
+  }
+  .hero-metrics {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    padding-top: 18px;
+    border-top: 1px solid var(--jc-border);
+  }
+  .hero-metrics strong {
+    display: block;
+    font-size: 24px;
+    font-weight: 800;
+    color: var(--jc-ink);
+    line-height: 1.15;
+  }
+  .hero-metrics span {
+    font-size: 12.5px;
+    color: var(--jc-muted);
+  }
+  .hero-visual {
+    display: flex;
+    justify-content: center;
+  }
+  @media (max-width: 960px) {
+    .hero-grid { grid-template-columns: 1fr; gap: 24px; }
+    .hero-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+</style>

@@ -1,0 +1,591 @@
+{
+  "studyId": "study-01-monthly-vs-annual",
+  "generatedAt": "2026-12-26",
+  "methodology": "1–12 个月区间内，连续月付成本 = M × N，年付首期成本 = Y，首次严格节省月份 = floor(Y ÷ M) + 1；前提为同币种且用户月需求 ≤ min(Qm, Qy)。",
+  "dataStatus": "user_supplied_calculated",
+  "samplesCount": 5,
+  "samples": [
+    {
+      "brandId": "guangsuyun",
+      "brandName": "光速云",
+      "monthlyPlan": "极速版",
+      "annualPlan": "轻量版",
+      "monthlyPrice": 25,
+      "annualPrice": 99,
+      "monthlyQuotaGb": 168,
+      "annualMonthlyQuotaGb": 69,
+      "commonQuotaCapGb": 69,
+      "strictCheaperMonth": 4,
+      "equalMonth": null,
+      "withinFirstYear": true,
+      "monthlyEquivOfAnnual": 8.25,
+      "savingAt12MonthsCny": 201,
+      "monthlyCumulativeAtBreakEven": 100,
+      "schedule12": [
+        {
+          "month": 1,
+          "monthlyCumulative": 25,
+          "annualCumulative": 99,
+          "annualSavingVsMonthly": -74,
+          "winner": "monthly"
+        },
+        {
+          "month": 2,
+          "monthlyCumulative": 50,
+          "annualCumulative": 99,
+          "annualSavingVsMonthly": -49,
+          "winner": "monthly"
+        },
+        {
+          "month": 3,
+          "monthlyCumulative": 75,
+          "annualCumulative": 99,
+          "annualSavingVsMonthly": -24,
+          "winner": "monthly"
+        },
+        {
+          "month": 4,
+          "monthlyCumulative": 100,
+          "annualCumulative": 99,
+          "annualSavingVsMonthly": 1,
+          "winner": "annual"
+        },
+        {
+          "month": 5,
+          "monthlyCumulative": 125,
+          "annualCumulative": 99,
+          "annualSavingVsMonthly": 26,
+          "winner": "annual"
+        },
+        {
+          "month": 6,
+          "monthlyCumulative": 150,
+          "annualCumulative": 99,
+          "annualSavingVsMonthly": 51,
+          "winner": "annual"
+        },
+        {
+          "month": 7,
+          "monthlyCumulative": 175,
+          "annualCumulative": 99,
+          "annualSavingVsMonthly": 76,
+          "winner": "annual"
+        },
+        {
+          "month": 8,
+          "monthlyCumulative": 200,
+          "annualCumulative": 99,
+          "annualSavingVsMonthly": 101,
+          "winner": "annual"
+        },
+        {
+          "month": 9,
+          "monthlyCumulative": 225,
+          "annualCumulative": 99,
+          "annualSavingVsMonthly": 126,
+          "winner": "annual"
+        },
+        {
+          "month": 10,
+          "monthlyCumulative": 250,
+          "annualCumulative": 99,
+          "annualSavingVsMonthly": 151,
+          "winner": "annual"
+        },
+        {
+          "month": 11,
+          "monthlyCumulative": 275,
+          "annualCumulative": 99,
+          "annualSavingVsMonthly": 176,
+          "winner": "annual"
+        },
+        {
+          "month": 12,
+          "monthlyCumulative": 300,
+          "annualCumulative": 99,
+          "annualSavingVsMonthly": 201,
+          "winner": "annual"
+        }
+      ],
+      "caveat": "基于原始资料条件计算，不证明当前在售状态或两档套餐线路/权益完全一致。"
+    },
+    {
+      "brandId": "twilight",
+      "brandName": "暮光加速",
+      "monthlyPlan": "常规月付",
+      "annualPlan": "年付基础档",
+      "monthlyPrice": 20,
+      "annualPrice": 109,
+      "monthlyQuotaGb": 120,
+      "annualMonthlyQuotaGb": 70,
+      "commonQuotaCapGb": 70,
+      "strictCheaperMonth": 6,
+      "equalMonth": null,
+      "withinFirstYear": true,
+      "monthlyEquivOfAnnual": 9.08,
+      "savingAt12MonthsCny": 131,
+      "monthlyCumulativeAtBreakEven": 120,
+      "schedule12": [
+        {
+          "month": 1,
+          "monthlyCumulative": 20,
+          "annualCumulative": 109,
+          "annualSavingVsMonthly": -89,
+          "winner": "monthly"
+        },
+        {
+          "month": 2,
+          "monthlyCumulative": 40,
+          "annualCumulative": 109,
+          "annualSavingVsMonthly": -69,
+          "winner": "monthly"
+        },
+        {
+          "month": 3,
+          "monthlyCumulative": 60,
+          "annualCumulative": 109,
+          "annualSavingVsMonthly": -49,
+          "winner": "monthly"
+        },
+        {
+          "month": 4,
+          "monthlyCumulative": 80,
+          "annualCumulative": 109,
+          "annualSavingVsMonthly": -29,
+          "winner": "monthly"
+        },
+        {
+          "month": 5,
+          "monthlyCumulative": 100,
+          "annualCumulative": 109,
+          "annualSavingVsMonthly": -9,
+          "winner": "monthly"
+        },
+        {
+          "month": 6,
+          "monthlyCumulative": 120,
+          "annualCumulative": 109,
+          "annualSavingVsMonthly": 11,
+          "winner": "annual"
+        },
+        {
+          "month": 7,
+          "monthlyCumulative": 140,
+          "annualCumulative": 109,
+          "annualSavingVsMonthly": 31,
+          "winner": "annual"
+        },
+        {
+          "month": 8,
+          "monthlyCumulative": 160,
+          "annualCumulative": 109,
+          "annualSavingVsMonthly": 51,
+          "winner": "annual"
+        },
+        {
+          "month": 9,
+          "monthlyCumulative": 180,
+          "annualCumulative": 109,
+          "annualSavingVsMonthly": 71,
+          "winner": "annual"
+        },
+        {
+          "month": 10,
+          "monthlyCumulative": 200,
+          "annualCumulative": 109,
+          "annualSavingVsMonthly": 91,
+          "winner": "annual"
+        },
+        {
+          "month": 11,
+          "monthlyCumulative": 220,
+          "annualCumulative": 109,
+          "annualSavingVsMonthly": 111,
+          "winner": "annual"
+        },
+        {
+          "month": 12,
+          "monthlyCumulative": 240,
+          "annualCumulative": 109,
+          "annualSavingVsMonthly": 131,
+          "winner": "annual"
+        }
+      ],
+      "caveat": "基于原始资料条件计算，不证明当前在售状态或两档套餐线路/权益完全一致。"
+    },
+    {
+      "brandId": "flycat",
+      "brandName": "飞猫云",
+      "monthlyPlan": "常规月付",
+      "annualPlan": "学生版年付",
+      "monthlyPrice": 25,
+      "annualPrice": 84,
+      "monthlyQuotaGb": 150,
+      "annualMonthlyQuotaGb": 50,
+      "commonQuotaCapGb": 50,
+      "strictCheaperMonth": 4,
+      "equalMonth": null,
+      "withinFirstYear": true,
+      "monthlyEquivOfAnnual": 7,
+      "savingAt12MonthsCny": 216,
+      "monthlyCumulativeAtBreakEven": 100,
+      "schedule12": [
+        {
+          "month": 1,
+          "monthlyCumulative": 25,
+          "annualCumulative": 84,
+          "annualSavingVsMonthly": -59,
+          "winner": "monthly"
+        },
+        {
+          "month": 2,
+          "monthlyCumulative": 50,
+          "annualCumulative": 84,
+          "annualSavingVsMonthly": -34,
+          "winner": "monthly"
+        },
+        {
+          "month": 3,
+          "monthlyCumulative": 75,
+          "annualCumulative": 84,
+          "annualSavingVsMonthly": -9,
+          "winner": "monthly"
+        },
+        {
+          "month": 4,
+          "monthlyCumulative": 100,
+          "annualCumulative": 84,
+          "annualSavingVsMonthly": 16,
+          "winner": "annual"
+        },
+        {
+          "month": 5,
+          "monthlyCumulative": 125,
+          "annualCumulative": 84,
+          "annualSavingVsMonthly": 41,
+          "winner": "annual"
+        },
+        {
+          "month": 6,
+          "monthlyCumulative": 150,
+          "annualCumulative": 84,
+          "annualSavingVsMonthly": 66,
+          "winner": "annual"
+        },
+        {
+          "month": 7,
+          "monthlyCumulative": 175,
+          "annualCumulative": 84,
+          "annualSavingVsMonthly": 91,
+          "winner": "annual"
+        },
+        {
+          "month": 8,
+          "monthlyCumulative": 200,
+          "annualCumulative": 84,
+          "annualSavingVsMonthly": 116,
+          "winner": "annual"
+        },
+        {
+          "month": 9,
+          "monthlyCumulative": 225,
+          "annualCumulative": 84,
+          "annualSavingVsMonthly": 141,
+          "winner": "annual"
+        },
+        {
+          "month": 10,
+          "monthlyCumulative": 250,
+          "annualCumulative": 84,
+          "annualSavingVsMonthly": 166,
+          "winner": "annual"
+        },
+        {
+          "month": 11,
+          "monthlyCumulative": 275,
+          "annualCumulative": 84,
+          "annualSavingVsMonthly": 191,
+          "winner": "annual"
+        },
+        {
+          "month": 12,
+          "monthlyCumulative": 300,
+          "annualCumulative": 84,
+          "annualSavingVsMonthly": 216,
+          "winner": "annual"
+        }
+      ],
+      "caveat": "基于原始资料条件计算，不证明当前在售状态或两档套餐线路/权益完全一致。"
+    },
+    {
+      "brandId": "breezenet",
+      "brandName": "微风网络",
+      "monthlyPlan": "常规月付",
+      "annualPlan": "清风年付",
+      "monthlyPrice": 27,
+      "annualPrice": 137,
+      "monthlyQuotaGb": 200,
+      "annualMonthlyQuotaGb": 100,
+      "commonQuotaCapGb": 100,
+      "strictCheaperMonth": 6,
+      "equalMonth": null,
+      "withinFirstYear": true,
+      "monthlyEquivOfAnnual": 11.42,
+      "savingAt12MonthsCny": 187,
+      "monthlyCumulativeAtBreakEven": 162,
+      "schedule12": [
+        {
+          "month": 1,
+          "monthlyCumulative": 27,
+          "annualCumulative": 137,
+          "annualSavingVsMonthly": -110,
+          "winner": "monthly"
+        },
+        {
+          "month": 2,
+          "monthlyCumulative": 54,
+          "annualCumulative": 137,
+          "annualSavingVsMonthly": -83,
+          "winner": "monthly"
+        },
+        {
+          "month": 3,
+          "monthlyCumulative": 81,
+          "annualCumulative": 137,
+          "annualSavingVsMonthly": -56,
+          "winner": "monthly"
+        },
+        {
+          "month": 4,
+          "monthlyCumulative": 108,
+          "annualCumulative": 137,
+          "annualSavingVsMonthly": -29,
+          "winner": "monthly"
+        },
+        {
+          "month": 5,
+          "monthlyCumulative": 135,
+          "annualCumulative": 137,
+          "annualSavingVsMonthly": -2,
+          "winner": "monthly"
+        },
+        {
+          "month": 6,
+          "monthlyCumulative": 162,
+          "annualCumulative": 137,
+          "annualSavingVsMonthly": 25,
+          "winner": "annual"
+        },
+        {
+          "month": 7,
+          "monthlyCumulative": 189,
+          "annualCumulative": 137,
+          "annualSavingVsMonthly": 52,
+          "winner": "annual"
+        },
+        {
+          "month": 8,
+          "monthlyCumulative": 216,
+          "annualCumulative": 137,
+          "annualSavingVsMonthly": 79,
+          "winner": "annual"
+        },
+        {
+          "month": 9,
+          "monthlyCumulative": 243,
+          "annualCumulative": 137,
+          "annualSavingVsMonthly": 106,
+          "winner": "annual"
+        },
+        {
+          "month": 10,
+          "monthlyCumulative": 270,
+          "annualCumulative": 137,
+          "annualSavingVsMonthly": 133,
+          "winner": "annual"
+        },
+        {
+          "month": 11,
+          "monthlyCumulative": 297,
+          "annualCumulative": 137,
+          "annualSavingVsMonthly": 160,
+          "winner": "annual"
+        },
+        {
+          "month": 12,
+          "monthlyCumulative": 324,
+          "annualCumulative": 137,
+          "annualSavingVsMonthly": 187,
+          "winner": "annual"
+        }
+      ],
+      "caveat": "基于原始资料条件计算，不证明当前在售状态或两档套餐线路/权益完全一致。"
+    },
+    {
+      "brandId": "xingdaomeng",
+      "brandName": "星岛梦",
+      "monthlyPlan": "常规月付",
+      "annualPlan": "年付入门档",
+      "monthlyPrice": 25,
+      "annualPrice": 96,
+      "monthlyQuotaGb": 150,
+      "annualMonthlyQuotaGb": 60,
+      "commonQuotaCapGb": 60,
+      "strictCheaperMonth": 4,
+      "equalMonth": null,
+      "withinFirstYear": true,
+      "monthlyEquivOfAnnual": 8,
+      "savingAt12MonthsCny": 204,
+      "monthlyCumulativeAtBreakEven": 100,
+      "schedule12": [
+        {
+          "month": 1,
+          "monthlyCumulative": 25,
+          "annualCumulative": 96,
+          "annualSavingVsMonthly": -71,
+          "winner": "monthly"
+        },
+        {
+          "month": 2,
+          "monthlyCumulative": 50,
+          "annualCumulative": 96,
+          "annualSavingVsMonthly": -46,
+          "winner": "monthly"
+        },
+        {
+          "month": 3,
+          "monthlyCumulative": 75,
+          "annualCumulative": 96,
+          "annualSavingVsMonthly": -21,
+          "winner": "monthly"
+        },
+        {
+          "month": 4,
+          "monthlyCumulative": 100,
+          "annualCumulative": 96,
+          "annualSavingVsMonthly": 4,
+          "winner": "annual"
+        },
+        {
+          "month": 5,
+          "monthlyCumulative": 125,
+          "annualCumulative": 96,
+          "annualSavingVsMonthly": 29,
+          "winner": "annual"
+        },
+        {
+          "month": 6,
+          "monthlyCumulative": 150,
+          "annualCumulative": 96,
+          "annualSavingVsMonthly": 54,
+          "winner": "annual"
+        },
+        {
+          "month": 7,
+          "monthlyCumulative": 175,
+          "annualCumulative": 96,
+          "annualSavingVsMonthly": 79,
+          "winner": "annual"
+        },
+        {
+          "month": 8,
+          "monthlyCumulative": 200,
+          "annualCumulative": 96,
+          "annualSavingVsMonthly": 104,
+          "winner": "annual"
+        },
+        {
+          "month": 9,
+          "monthlyCumulative": 225,
+          "annualCumulative": 96,
+          "annualSavingVsMonthly": 129,
+          "winner": "annual"
+        },
+        {
+          "month": 10,
+          "monthlyCumulative": 250,
+          "annualCumulative": 96,
+          "annualSavingVsMonthly": 154,
+          "winner": "annual"
+        },
+        {
+          "month": 11,
+          "monthlyCumulative": 275,
+          "annualCumulative": 96,
+          "annualSavingVsMonthly": 179,
+          "winner": "annual"
+        },
+        {
+          "month": 12,
+          "monthlyCumulative": 300,
+          "annualCumulative": 96,
+          "annualSavingVsMonthly": 204,
+          "winner": "annual"
+        }
+      ],
+      "caveat": "基于原始资料条件计算，不证明当前在售状态或两档套餐线路/权益完全一致。"
+    }
+  ],
+  "oneTimeCases": [
+    {
+      "label": "光速云 147元/247GB · 轻度 50GB/月",
+      "valid": true,
+      "totalQuotaGb": 247,
+      "monthlyBilledGb": 50,
+      "theoreticalMonths": 4.94,
+      "fullMonths": 4,
+      "remainderGb": 47,
+      "nominalUnitPrice": 0.5951,
+      "monthlyEffectiveCost": 29.76,
+      "summaryText": "总额 247GB 按每月 50GB 计费消耗，理论可用 4.94 个月（可完整覆盖 4 个月，剩余 47GB）。注意：一次性总额度不等于每月重置，且须核实有效期条款。"
+    },
+    {
+      "label": "光速云 147元/247GB · 中度 100GB/月",
+      "valid": true,
+      "totalQuotaGb": 247,
+      "monthlyBilledGb": 100,
+      "theoreticalMonths": 2.47,
+      "fullMonths": 2,
+      "remainderGb": 47,
+      "nominalUnitPrice": 0.5951,
+      "monthlyEffectiveCost": 59.51,
+      "summaryText": "总额 247GB 按每月 100GB 计费消耗，理论可用 2.47 个月（可完整覆盖 2 个月，剩余 47GB）。注意：一次性总额度不等于每月重置，且须核实有效期条款。"
+    },
+    {
+      "label": "光速云 147元/247GB · 备用 25GB/月",
+      "valid": true,
+      "totalQuotaGb": 247,
+      "monthlyBilledGb": 25,
+      "theoreticalMonths": 9.88,
+      "fullMonths": 9,
+      "remainderGb": 22,
+      "nominalUnitPrice": 0.5951,
+      "monthlyEffectiveCost": 14.88,
+      "summaryText": "总额 247GB 按每月 25GB 计费消耗，理论可用 9.88 个月（可完整覆盖 9 个月，剩余 22GB）。注意：一次性总额度不等于每月重置，且须核实有效期条款。"
+    },
+    {
+      "label": "星岛梦 100元/100GB · 备用 25GB/月",
+      "valid": true,
+      "totalQuotaGb": 100,
+      "monthlyBilledGb": 25,
+      "theoreticalMonths": 4,
+      "fullMonths": 4,
+      "remainderGb": 0,
+      "nominalUnitPrice": 1,
+      "monthlyEffectiveCost": 25,
+      "summaryText": "总额 100GB 按每月 25GB 计费消耗，理论可用 4 个月（可完整覆盖 4 个月，剩余 0GB）。注意：一次性总额度不等于每月重置，且须核实有效期条款。"
+    },
+    {
+      "label": "二猫云 99元/100GB · 备用 25GB/月",
+      "valid": true,
+      "totalQuotaGb": 100,
+      "monthlyBilledGb": 25,
+      "theoreticalMonths": 4,
+      "fullMonths": 4,
+      "remainderGb": 0,
+      "nominalUnitPrice": 0.99,
+      "monthlyEffectiveCost": 24.75,
+      "summaryText": "总额 100GB 按每月 25GB 计费消耗，理论可用 4 个月（可完整覆盖 4 个月，剩余 0GB）。注意：一次性总额度不等于每月重置，且须核实有效期条款。"
+    }
+  ]
+}

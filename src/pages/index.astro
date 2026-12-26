@@ -1,0 +1,438 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ChoiceTrackHero from '../components/ChoiceTrackHero.astro';
+import HomeSelectorBar from '../components/HomeSelectorBar.astro';
+import GuangsuyunShowcase from '../components/GuangsuyunShowcase.astro';
+import ChoiceLabBanner from '../components/ChoiceLabBanner.astro';
+import { getBrands, getClients, getDataStatus, getEvidence } from '../lib/data';
+import { TOPIC_GROUPS, SITE } from '../lib/navigation';
+
+const brands = getBrands();
+const activeBrands = brands.filter((b) => !b.isHistorical).slice(0, 12);
+const clients = getClients();
+const evidence = getEvidence();
+const dataStatus = getDataStatus();
+
+const needsTopics = TOPIC_GROUPS[1].items;
+
+// 重要自然语言问答（与下方 FAQPage JSON-LD 逐字一致）
+const HOME_FAQS = [
+  {
+    q: '第一次买机场怎么选，才不容易买贵或买错？',
+    a: '先确定三项硬边界：首次愿意支付的现金上限、每月计费流量（需乘以节点倍率）以及同时在线设备数。建议新手先用 1 个月期低首付档验证当地宽带与客户端兼容性，再决定是否转向年付或一次性流量包。',
+  },
+  {
+    q: '年付 99 元折合 8.25 元/月，是不是每个月只需付 8.25 元？',
+    a: '不是。99 元/年是按年一次性预付，首次实付金额仍为 99 元；8.25 元仅是数学上的 12 个月摊销折算。如果你的首次预算只有 30 元，该档位在条件筛选器中会被直接判为不符合。',
+  },
+  {
+    q: '机场月付和年付到底怎么选，用几个月年付才划算？',
+    a: '在满足同一流量前提下，使用公式 floor(年付价 ÷ 月付价) + 1 即可算出严格节省月份。例如光速云 25 元/月对比 99 元/年（共同上限 69GB/月），第 4 个月起年付总支出严格更低；但若预计只用 1–3 个月或月需求超过 69GB，月付更合理。',
+  },
+  {
+    q: '一次性 247GB 永久流量套餐是每月重置 247GB 吗？',
+    a: '不是。一次性套餐的 247GB 是总流量池，用完即止、不按月重置。按每月 50GB 计费消耗可理论使用 4.94 个月（完整覆盖 4 个月余 47GB）；且“不过期”指流量文案，不等于服务商永久运营承诺。',
+  },
+  {
+    q: '为什么筛选结果里会出现“待确认”状态？',
+    a: '机场选择采用严格三态判断：只要必要条件存在明确冲突就判为“不符合”；如果没有冲突，但设备同时在线上限、退款规则或客户端兼容缺少公开证据，系统不会擅自猜测为支持或不支持，而是强制标为“待确认”提醒购前核实。',
+  },
+];
+
+const faqJsonLd = {
+  '@type': 'FAQPage',
+  '@id': `${SITE.origin}/#faq`,
+  mainEntity: HOME_FAQS.map((item) => ({
+    '@type': 'Question',
+    name: item.q,
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: item.a,
+    },
+  })),
+};
+---
+
+<BaseLayout
+  title="机场怎么选？机场推荐、套餐对比与新手选购指南 - 机场选择"
+  description="机场选择JichangChoice提供机场推荐、机场评测、套餐价格对比与新手选购指南，支持根据预算、流量、付款周期、设备数量及客户端需求比较机场，了解月付机场、不限时机场、AI机场及多设备使用条件。"
+  canonicalPath="/"
+  pageType="WebSite"
+  extraJsonLd={faqJsonLd}
+>
+  <!-- 03 原创分岔轨道首屏 -->
+  <ChoiceTrackHero />
+
+  <!-- 04 条件筛选器 -->
+  <HomeSelectorBar />
+
+  <!-- 05 光速云固定商业推荐 + 三态说明 -->
+  <GuangsuyunShowcase />
+
+  <!-- 06 方案对比工作区 -->
+  <section class="section" aria-labelledby="compare-workspace-heading">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="section-eyebrow">方案对比工作区</div>
+          <h2 id="compare-workspace-heading" class="section-title">同预算下，月付、年付与一次性套餐的真实差异</h2>
+          <p class="section-sub">
+            把不同付款周期放在同一使用时长与同一月流量标尺下比较，直接看清累计支出、实际覆盖流量、闲置额度与流量缺口。
+          </p>
+        </div>
+        <a href="/compare/" class="btn btn-primary">打开多套餐交互对比器</a>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>代表套餐样例（假设月需 50GB · 用 6 个月）</th>
+              <th>计费类型</th>
+              <th class="num">首次实付</th>
+              <th class="num">6 个月累计支出</th>
+              <th class="num">实际覆盖 / 缺口</th>
+              <th>核心适用边界</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><a href="/brands/guangsuyun/"><strong>光速云 · 极速版</strong></a>（168GB/月）</td>
+              <td>月付</td>
+              <td class="num">¥25</td>
+              <td class="num">¥150</td>
+              <td class="num">覆盖 300GB / 缺口 0GB</td>
+              <td>首次试错成本低，随时可停，月流量余量宽裕</td>
+            </tr>
+            <tr>
+              <td><a href="/brands/guangsuyun/"><strong>光速云 · 轻量版</strong></a>（69GB/月）</td>
+              <td>年付</td>
+              <td class="num">¥99</td>
+              <td class="num">¥99</td>
+              <td class="num">覆盖 300GB / 缺口 0GB</td>
+              <td>第 4 个月起比 25 元月付更省，但单月不得超 69GB</td>
+            </tr>
+            <tr>
+              <td><a href="/brands/guangsuyun/"><strong>光速云 · 147 一次性</strong></a>（247GB 总量）</td>
+              <td>一次性总量</td>
+              <td class="num">¥147</td>
+              <td class="num">¥147</td>
+              <td class="num">覆盖 247GB / 缺口 53GB</td>
+              <td>适合低频备用或跨月不规律用量，高频使用不如月/年付</td>
+            </tr>
+            <tr>
+              <td><a href="/brands/twilight/"><strong>暮光加速 · 常规月付</strong></a>（120GB/月）</td>
+              <td>月付</td>
+              <td class="num">¥20</td>
+              <td class="num">¥120</td>
+              <td class="num">覆盖 300GB / 缺口 0GB</td>
+              <td>20 元档低门槛月付对照，第 6 个月才达年付 109 元临界点</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 选择实验室原创研究 -->
+  <ChoiceLabBanner />
+
+  <!-- 08 按需选购 -->
+  <section class="section" aria-labelledby="needs-grid-heading">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="section-eyebrow">按需选择专题</div>
+          <h2 id="needs-grid-heading" class="section-title">按你的真实使用场景直接切入</h2>
+          <p class="section-sub">不按热度凑热闹，按预算上限、付费方式、流量体量、设备数量与目标应用直接进入对应决策专题。</p>
+        </div>
+        <a href="/guide/choosing-an-airport/" class="btn btn-secondary">阅读完整消费决策指南</a>
+      </div>
+
+      <div class="grid-4">
+        {needsTopics.map((t) => (
+          <a href={t.href} class="card topic-card-link">
+            <span class="badge badge-blue" style="margin-bottom:10px;">{t.primaryKeyword}</span>
+            <h3>{t.label}</h3>
+            <p>{t.summary}</p>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- 09 新手首次购买指南 -->
+  <section class="section section-ice" aria-labelledby="beginner-steps-heading">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="section-eyebrow">新手首次购买路径</div>
+          <h2 id="beginner-steps-heading" class="section-title">第一次买机场：5 步避免首单踩坑</h2>
+          <p class="section-sub">先装软件、先算计费流量、先用小额月付验证，再考虑年付或一次性流量包。</p>
+        </div>
+        <a href="/beginners/" class="btn btn-primary">进入新手机场专题</a>
+      </div>
+
+      <div class="grid-4">
+        <div class="card">
+          <span class="badge badge-blue">STEP 01</span>
+          <h3 style="margin-top:10px;">确定首次现金上限</h3>
+          <p>用“今天最多愿意付多少钱”筛选，不要把年付折算月价误当成首次付款金额。</p>
+          <a href="/tools/budget/">使用首次付款预算计算器 →</a>
+        </div>
+        <div class="card">
+          <span class="badge badge-blue">STEP 02</span>
+          <h3 style="margin-top:10px;">估算月计费流量</h3>
+          <p>把日常网页、AI 对话、高清视频叠加并乘以节点倍率，留出 25% 冗余缓冲。</p>
+          <a href="/tools/traffic/">使用月度流量估算器 →</a>
+        </div>
+        <div class="card">
+          <span class="badge badge-blue">STEP 03</span>
+          <h3 style="margin-top:10px;">先核客户端兼容</h3>
+          <p>确认自己的电脑/手机系统是走自研客户端还是 Clash/Shadowrocket 通用订阅。</p>
+          <a href="/tools/compatibility/">打开客户端兼容查询 →</a>
+        </div>
+        <div class="card">
+          <span class="badge badge-blue">STEP 04</span>
+          <h3 style="margin-top:10px;">付款前逐项排雷</h3>
+          <p>检查退款口径、设备同时在线 IP 限制、重置日与订阅链接隐私，再做决定。</p>
+          <a href="/tools/risk-check/">打开购买前风险核查表 →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10 品牌数据库精选 -->
+  <section class="section" aria-labelledby="brands-featured-heading">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="section-eyebrow">品牌实体数据库（34 家完整收录）</div>
+          <h2 id="brands-featured-heading" class="section-title">按目录顺序浏览核心品牌事实档案</h2>
+          <p class="section-sub">
+            每个品牌档案均独立登记套餐价格、线路协议、客户端兼容、限制条款与实测证据；4 家历史归档品牌（宇宙云、灵动云、浪网、边缘节点）已单独隔离。
+          </p>
+        </div>
+        <a href="/brands/" class="btn btn-primary">查看全部 {brands.length} 家品牌档案</a>
+      </div>
+
+      <div class="grid-4">
+        {activeBrands.map((b) => (
+          <a href={b.canonicalUrl} class="card topic-card-link">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:8px;">
+              <span class="badge badge-muted">#{String(b.indexOrder).padStart(2, '0')}</span>
+              <span class="badge badge-blue">{b.planCount} 档记录</span>
+            </div>
+            <h3>{b.name}</h3>
+            <p style="font-size:13.5px;">{b.networkSummary.slice(0, 56)}{b.networkSummary.length > 56 ? '…' : ''}</p>
+            <div style="font-size:12px;color:var(--jc-muted);display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;">
+              {b.evidenceIds.length > 0 ? (
+                <span style="color:var(--jc-ok);font-weight:700;">含 {b.evidenceIds.length} 张实测图</span>
+              ) : (
+                <span>暂无实测图</span>
+              )}
+            </div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- 11 机场价格及历史变化 + 12 套餐与权益差异 -->
+  <section class="section section-ice" aria-labelledby="pricing-diff-heading">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="section-eyebrow">价格历史与套餐权益拆解</div>
+          <h2 id="pricing-diff-heading" class="section-title">看懂价格构成、折算口径与历史归档边界</h2>
+          <p class="section-sub">
+            共导入 {dataStatus.counts.rawPriceRows} 条原始含价表格记录与 {dataStatus.counts.missingFieldRecords} 条缺失字段登记；历史价格与限时活动不混入现行常规价。
+          </p>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <a href="/pricing/" class="btn btn-secondary">机场价格总览</a>
+          <a href="/plans/" class="btn btn-secondary">套餐横向对比</a>
+          <a href="/tools/price-history/" class="btn btn-secondary">价格与权益历史查询</a>
+        </div>
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <h3>月付重置型套餐</h3>
+          <p>按自然月或购买日起 30 天重置额度，首次现金压力小，适合验证本地宽带兼容性、短期出差或不确定长期使用月数的用户。</p>
+          <a href="/monthly/">查看月付机场专题 →</a>
+        </div>
+        <div class="card">
+          <h3>年付预付折算型套餐</h3>
+          <p>首次一次性支付整年费用，月均摊销往往低于常规月付，但受月流量上限、退款条款与运营持续性三重约束，务必先算临界月份。</p>
+          <a href="/research/monthly-vs-annual/">查看年付临界点研究 →</a>
+        </div>
+        <div class="card">
+          <h3>一次性总量 / 按量套餐</h3>
+          <p>买断固定总额度（如 100GB / 247GB），不按月重置，适合低频备用或跨月波动大的场景；不可将一次性总量误解为每月重置额度。</p>
+          <a href="/usage-based/">查看不限时机场专题 →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 13 客户端兼容查询 + 14 实用文章三联卡 -->
+  <section class="section" aria-labelledby="clients-articles-heading">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="section-eyebrow">客户端与实用操作</div>
+          <h2 id="clients-articles-heading" class="section-title">28 款代理客户端兼容查询与必读实操</h2>
+          <p class="section-sub">区分第三方开源客户端软件与机场订阅服务，按 Windows、Android、iOS、macOS、Linux、OpenWrt 六大平台核对官方来源与订阅格式。</p>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <a href="/clients/" class="btn btn-primary">浏览全部 {clients.length} 款客户端</a>
+          <a href="/tools/compatibility/" class="btn btn-secondary">客户端兼容查询器</a>
+        </div>
+      </div>
+
+      <div class="grid-3" style="margin-bottom:20px;">
+        <a href="/tools/traffic/" class="card topic-card-link">
+          <span class="badge badge-blue">实用指南 01</span>
+          <h3 style="margin-top:8px;">每月流量怎么算？</h3>
+          <p>按每日网页办公、AI 对话、1080p/4K 视频与开发下载分项叠加，并计入 1x/2x 节点倍率，避免买小不够用或买大闲置浪费。</p>
+        </a>
+        <a href="/multi-device/" class="card topic-card-link">
+          <span class="badge badge-blue">实用指南 02</span>
+          <h3 style="margin-top:8px;">多设备怎么选？</h3>
+          <p>拆解“不限设备安装”与“同时在线 IP 数限制”的区别，核对手机+电脑+家庭路由器场景下的真实并发门槛。</p>
+        </a>
+        <a href="/subscriptions/" class="card topic-card-link">
+          <span class="badge badge-blue">实用指南 03</span>
+          <h3 style="margin-top:8px;">订阅格式怎么查？</h3>
+          <p>核对 Clash/Mihomo YAML、sing-box JSON 与 Base64 通用订阅的格式差异，处理导入报错、节点超时与链接隐私泄露风险。</p>
+        </a>
+      </div>
+
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <a href="/clients/windows/" class="btn btn-secondary btn-sm">Windows 客户端</a>
+        <a href="/clients/android/" class="btn btn-secondary btn-sm">Android 客户端</a>
+        <a href="/clients/ios/" class="btn btn-secondary btn-sm">iOS 客户端</a>
+        <a href="/clients/macos/" class="btn btn-secondary btn-sm">macOS 客户端</a>
+        <a href="/clients/linux/" class="btn btn-secondary btn-sm">Linux 客户端</a>
+        <a href="/clients/openwrt/" class="btn btn-secondary btn-sm">OpenWrt 路由器</a>
+        <a href="/clash/" class="btn btn-secondary btn-sm">Clash 专区</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 15 网络技术与故障专题 + 16 AI工具及资源专题 -->
+  <section class="section section-ice" aria-labelledby="tech-ecosystem-heading">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="section-eyebrow">网络技术证据与扩展知识库</div>
+          <h2 id="tech-ecosystem-heading" class="section-title">实测证据、故障排查与 AI / 软件知识体系</h2>
+          <p class="section-sub">
+            除机场核心决策工具外，完整融合 24 张实测与解锁快照、45 款 AI 工具、40 款 AI 短剧工具、48 项免费资源与 50 项软件实操任务。
+          </p>
+        </div>
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <span class="badge badge-match">证据与诊断</span>
+          <h3 style="margin-top:10px;">网络线路、故障诊断与实测证据库</h3>
+          <p>收录 {evidence.length} 张带测试时间与后端环境的实测/解锁截图，附 IEPL/IPLC 线路百科与交互式故障诊断助手。</p>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;">
+            <a href="/evidence/">证据浏览器 →</a>
+            <a href="/routes/">线路选择 →</a>
+            <a href="/tools/diagnostics/">故障诊断 →</a>
+          </div>
+        </div>
+        <div class="card">
+          <span class="badge badge-blue">AI 应用与短剧</span>
+          <h3 style="margin-top:10px;">AI 工具知识库（45）与 AI 短剧工作流（40）</h3>
+          <p>独立区分网络条件、账号地区资格与模型订阅费用；内置 AI 短剧 9 阶段制作流程与秒级返工成本计算器。</p>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;">
+            <a href="/ai/">AI 工具库 →</a>
+            <a href="/ai/short-drama/">AI 短剧专题 →</a>
+            <a href="/ai-network/">AI 机场条件 →</a>
+          </div>
+        </div>
+        <div class="card">
+          <span class="badge badge-muted">免费资源与实操</span>
+          <h3 style="margin-top:10px;">免费资源（48）与软件实操任务（50）</h3>
+          <p>覆盖开源软件、建站部署、浏览器效率、办公与 NAS 备份，严格标明官方入口、免费额度与可复现验收样本。</p>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;">
+            <a href="/resources/">免费资源库 →</a>
+            <a href="/software/">软件教程库 →</a>
+            <a href="/tools/">全部 13 个工具 →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 17 最新原创研究和文章 -->
+  <section class="section" aria-labelledby="latest-flagship-heading">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="section-eyebrow">核心旗舰内容与原创研究</div>
+          <h2 id="latest-flagship-heading" class="section-title">深度消费决策指南与可复算研究报告</h2>
+        </div>
+        <a href="/research/" class="btn btn-secondary">全部研究与方法</a>
+      </div>
+
+      <div class="grid-3">
+        <a href="/guide/choosing-an-airport/" class="card topic-card-link">
+          <span class="badge badge-lime">S++ 超级旗舰</span>
+          <h3 style="margin-top:10px;">机场怎么选？完整消费决策与购前核查指南</h3>
+          <p>从首次现金预算、计费流量模型、付款周期博弈、多设备并发、客户端兼容到购前防坑清单的完整万字方法论。</p>
+          <span style="font-size:12.5px;color:var(--jc-muted);">更新日期：{SITE.updatedAt}</span>
+        </a>
+        <a href="/research/monthly-vs-annual/" class="card topic-card-link">
+          <span class="badge badge-lime">S++ 原创研究</span>
+          <h3 style="margin-top:10px;">月付、年付与一次性流量临界点研究</h3>
+          <p>公开可复算数学公式、5 组品牌首批样本、中途断用沉没成本、一次寿命边界与 12 个月累计成本曲线。</p>
+          <span style="font-size:12.5px;color:var(--jc-muted);">更新日期：{SITE.updatedAt}</span>
+        </a>
+        <a href="/brands/guangsuyun/" class="card topic-card-link">
+          <span class="badge badge-blue">S++ 品牌深研</span>
+          <h3 style="margin-top:10px;">光速云深度选购研究：四档固定套餐与 6 张实测证据核查</h3>
+          <p>逐一拆解 99 元轻量版、25 元极速版、147 元 247GB 一次性与 680 元定制版的真实适用条件与不适用人群。</p>
+          <span style="font-size:12.5px;color:var(--jc-muted);">更新日期：{SITE.updatedAt}</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 18 重要自然语言问答（与 FAQPage JSON-LD 逐字一致） -->
+  <section class="section section-ice" aria-labelledby="home-faq-heading">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="section-eyebrow">AEO 常见决策问答</div>
+          <h2 id="home-faq-heading" class="section-title">机场选购最常被误解的 5 个关键问题</h2>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        {HOME_FAQS.map((item) => (
+          <div class="card">
+            <h3 style="font-size:17px;color:var(--jc-ink);margin-bottom:8px;">{item.q}</h3>
+            <p style="margin:0;color:var(--jc-muted);font-size:14.5px;">{item.a}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .topic-card-link {
+    display: block; text-decoration: none !important; color: inherit;
+    transition: border-color .15s, transform .15s, box-shadow .15s;
+  }
+  .topic-card-link:hover {
+    border-color: var(--jc-blue); transform: translateY(-2px); box-shadow: var(--jc-shadow-md);
+  }
+  .topic-card-link h3 { color: var(--jc-ink); }
+  .topic-card-link:hover h3 { color: var(--jc-blue); }
+</style>

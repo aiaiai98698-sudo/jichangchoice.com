@@ -1,0 +1,97 @@
+{
+  "testedAt": "2026-12-26",
+  "baseUrl": "http://127.0.0.1:<ephemeral>",
+  "viewports": [
+    {
+      "viewport": 360,
+      "overflow": false,
+      "topicLinks": 24
+    },
+    {
+      "viewport": 390,
+      "overflow": false,
+      "topicLinks": 24
+    },
+    {
+      "viewport": 768,
+      "overflow": false,
+      "topicLinks": 24
+    },
+    {
+      "viewport": 1280,
+      "overflow": false,
+      "topicLinks": 24
+    },
+    {
+      "viewport": 1440,
+      "overflow": false,
+      "topicLinks": 24
+    },
+    {
+      "viewport": 1920,
+      "overflow": false,
+      "topicLinks": 24
+    }
+  ],
+  "assertions": [
+    {
+      "test": "mobile_390_flagship_tables_zero_overflow",
+      "status": "PASS"
+    },
+    {
+      "test": "mobile_nav_toggle_and_escape",
+      "status": "PASS"
+    },
+    {
+      "test": "selector_budget_30_excludes_99_annual",
+      "status": "PASS"
+    },
+    {
+      "test": "selector_traffic_100_excludes_69gb",
+      "status": "PASS"
+    },
+    {
+      "test": "selector_3_devices_unknown_state",
+      "status": "PASS"
+    },
+    {
+      "test": "calculator_break_even_samples_svg_and_url_sync",
+      "status": "PASS"
+    },
+    {
+      "test": "curated_comparison_mobile_zero_overflow",
+      "status": "PASS"
+    },
+    {
+      "test": "global_quick_search_modal_and_escape",
+      "status": "PASS"
+    },
+    {
+      "test": "evidence_thumbnails_srcset_24",
+      "status": "PASS"
+    },
+    {
+      "test": "brand_guangsuyun_evidence_images_loaded",
+      "status": "PASS",
+      "count": 8
+    },
+    {
+      "test": "pagefind_chinese_search_and_empty_state",
+      "status": "PASS"
+    },
+    {
+      "test": "real_http_404_response",
+      "status": "PASS"
+    }
+  ],
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ],
+  "screenshots": [
+    "screenshots/home-390.png",
+    "screenshots/home-1440.png",
+    "screenshots/selector-1440.png",
+    "screenshots/brand-guangsuyun-1440.png"
+  ],
+  "status": "PASS"
+}

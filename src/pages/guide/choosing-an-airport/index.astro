@@ -1,0 +1,94 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import * as guide from '../../../content/flagships/choosing-an-airport.md';
+import { SITE } from '../../../lib/navigation';
+
+const Content = guide.Content;
+const headings = guide.getHeadings().filter((h) => h.depth === 2);
+
+const GUIDE_FAQS = [
+  {
+    q: '机场怎么选才不会被“折合月价”误导？',
+    a: '筛选时先以“首次实付现金上限”过滤，再用 floor(年付价 ÷ 月付价) + 1 计算临界月份；只要首次预算不足或预计使用时长低于临界月份，就不应选择年付。',
+  },
+  {
+    q: '普通办公与轻度视频用户每月大概需要多少机场流量？',
+    a: '纯网页与邮件通常 10–25GB/月，叠加日常 AI 对话与每周 3–5 小时 1080p 视频后通常落在 50–100GB/月；若常用高倍率节点，需按计费流量叠加 25% 冗余缓冲。',
+  },
+  {
+    q: '遇到参数缺失或设备限制未写明的机场套餐怎么办？',
+    a: '按照三态决策规则将其视为“待确认”，在付款前通过客服或工单核实同时在线设备数、重置周期与退款口径，切勿把未写明自动理解成“无限制”。',
+  },
+];
+
+const faqJsonLd = {
+  '@type': 'FAQPage',
+  '@id': `${SITE.origin}/guide/choosing-an-airport/#faq`,
+  mainEntity: GUIDE_FAQS.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
+};
+---
+
+<BaseLayout
+  title="机场怎么选？完整消费决策、预算边界与购前核查旗舰指南 - 机场选择"
+  description="机场选择 S++ 万字级完整消费决策指南：系统拆解首次现金预算、月计费流量模型、月付年付临界点、三态筛选规则、多设备并发、客户端兼容与购前 10 项核查流程。"
+  canonicalPath="/guide/choosing-an-airport/"
+  pageType="Article"
+  breadcrumbs={[{ name: '首页', href: '/' }, { name: '机场怎么选完整指南', href: '/guide/choosing-an-airport/' }]}
+  extraJsonLd={faqJsonLd}
+>
+  <section class="section" style="padding-top:28px;">
+    <div class="container">
+      <nav class="breadcrumbs"><a href="/">首页</a><span>/</span><span>完整选购指南</span></nav>
+      <div class="section-head">
+        <div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px;">
+            <span class="badge badge-lime">S++ 超级旗舰指南</span>
+            <span class="badge badge-blue">消费决策方法论</span>
+            <span class="badge badge-muted">更新日期：{SITE.updatedAt}</span>
+          </div>
+          <h1 class="section-title" style="font-size:clamp(28px,3.6vw,42px);">机场怎么选？完整消费决策与购前核查指南</h1>
+          <p class="section-sub">
+            与首页即时筛选器分工协作：首页负责快速出方案，本指南完整呈现每一条判断背后的消费经济学依据、数学公式、真实案例与购前排雷清单。
+          </p>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <a href="/selector/" class="btn btn-primary">打开三态条件筛选器</a>
+          <a href="/tools/break-even/" class="btn btn-secondary">付款临界点计算器</a>
+        </div>
+      </div>
+
+      <div class="article-layout">
+        <article class="prose">
+          <Content />
+
+          <section style="margin-top:40px;padding-top:24px;border-top:1px solid var(--jc-border);">
+            <h2>选购指南核心常见问答</h2>
+            {GUIDE_FAQS.map((f) => (
+              <div style="margin-bottom:16px;">
+                <h3>{f.q}</h3>
+                <p>{f.a}</p>
+              </div>
+            ))}
+          </section>
+        </article>
+
+        <aside class="toc-box" aria-label="文章目录">
+          <h3>本文章节导航</h3>
+          <ul>
+            {headings.map((h) => (
+              <li><a href={`#${h.slug}`}>{h.text}</a></li>
+            ))}
+          </ul>
+          <div style="margin-top:16px;padding-top:14px;border-top:1px solid var(--jc-border);display:flex;flex-direction:column;gap:8px;">
+            <a href="/selector/" class="btn btn-primary btn-sm">按本文标准筛选套餐</a>
+            <a href="/tools/risk-check/" class="btn btn-secondary btn-sm">购前 10 项核查表</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

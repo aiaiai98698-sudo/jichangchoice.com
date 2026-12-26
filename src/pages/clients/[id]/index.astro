@@ -1,0 +1,101 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { getClients, formatDateYmd } from '../../../lib/data';
+import { SITE } from '../../../lib/navigation';
+
+export function getStaticPaths() {
+  return getClients().map((client) => ({
+    params: { id: client.clientId },
+    props: { client },
+  }));
+}
+
+const { client } = Astro.props;
+const faqJsonLd =
+  client.faqs.length > 0
+    ? {
+        '@type': 'FAQPage',
+        '@id': `${SITE.origin}${client.canonicalUrl}#faq`,
+        mainEntity: client.faqs.map((f) => ({
+          '@type': 'Question',
+          name: f.q,
+          acceptedAnswer: { '@type': 'Answer', text: f.a },
+        })),
+      }
+    : undefined;
+---
+
+<BaseLayout
+  title={`${client.name} 客户端档案：平台支持、订阅格式与官方入口 - 机场选择`}
+  description={`${client.name} 完整知识档案：运行平台 ${client.platformsRaw}，核心 ${client.core}，重点研究 ${client.researchFocus}，区分软件与机场服务条件。`}
+  canonicalPath={client.canonicalUrl}
+  pageType="TechArticle"
+  dateModified={formatDateYmd(client.updatedAt)}
+  breadcrumbs={[
+    { name: '首页', href: '/' },
+    { name: '客户端', href: '/clients/' },
+    { name: client.name, href: client.canonicalUrl },
+  ]}
+  extraJsonLd={faqJsonLd}
+>
+  <section class="section" style="padding-top:28px;">
+    <div class="container">
+      <nav class="breadcrumbs"><a href="/">首页</a><span>/</span><a href="/clients/">客户端</a><span>/</span><span>{client.name}</span></nav>
+      <div class="section-head">
+        <div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
+            <span class="badge badge-blue">{client.core}</span>
+            <span class="badge badge-muted">资料归档 {client.code}</span>
+          </div>
+          <h1 class="section-title" style="font-size:clamp(26px,3.2vw,38px);">{client.name} 客户端技术档案</h1>
+          <p class="section-sub">研究方向：{client.researchFocus} · 平台范围：{client.platformsRaw}</p>
+        </div>
+        {client.officialUrl && (
+          <a href={client.officialUrl} target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            核对官方项目/商店入口
+          </a>
+        )}
+      </div>
+
+      <div class="card" style="margin-bottom:24px;">
+        <h2 style="font-size:20px;margin:0 0 10px;">核心定位与版本事实</h2>
+        <p style="font-size:15.5px;color:var(--jc-ink);">{client.intro}</p>
+        <p style="font-size:14px;color:var(--jc-muted);"><strong>功能事实与更新线索：</strong>{client.coreFacts}</p>
+        <div class="grid-3" style="margin-top:16px;">
+          <div style="background:var(--jc-ice);padding:12px;border-radius:10px;">
+            <strong>适配平台</strong>
+            <div style="margin-top:4px;font-size:13.5px;color:var(--jc-muted);">{client.platformsRaw}</div>
+          </div>
+          <div style="background:var(--jc-ice);padding:12px;border-radius:10px;">
+            <strong>主要订阅/配置格式</strong>
+            <div style="margin-top:4px;font-size:13.5px;color:var(--jc-muted);">{client.subscriptionFormats.join(' / ')}</div>
+          </div>
+          <div style="background:var(--jc-ice);padding:12px;border-radius:10px;">
+            <strong>安全下载原则</strong>
+            <div style="margin-top:4px;font-size:13.5px;color:var(--jc-muted);">仅从官方仓库或正规商店获取，不下载陌生镜像与共享账号。</div>
+          </div>
+        </div>
+      </div>
+
+      {client.faqs.length > 0 && (
+        <section style="margin-bottom:28px;">
+          <h2 style="font-size:20px;margin:0 0 12px;">{client.name} 常见问题</h2>
+          <div class="grid-3">
+            {client.faqs.map((f) => (
+              <div class="card">
+                <h3 style="font-size:16px;margin:0 0 8px;">{f.q}</h3>
+                <p style="margin:0;font-size:14px;color:var(--jc-muted);">{f.a}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <a href="/tools/compatibility/" class="btn btn-primary">查询支持该客户端的机场品牌</a>
+        <a href="/subscriptions/" class="btn btn-secondary">订阅格式与导入教程</a>
+        <a href="/tools/diagnostics/" class="btn btn-secondary">连接故障诊断助手</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

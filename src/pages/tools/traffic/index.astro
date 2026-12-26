@@ -1,0 +1,103 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import ToolMethodBox from '../../../components/ToolMethodBox.astro';
+---
+
+<BaseLayout
+  title="每月机场流量估算器（含节点倍率与冗余缓冲） - 机场选择 JichangChoice"
+  description="根据每日网页办公、AI 对话、1080p/4K 流媒体时长与开发下载体积，自动估算每月计费流量及 25% 冗余建议套餐档位。"
+  canonicalPath="/tools/traffic/"
+  pageType="WebApplication"
+  breadcrumbs={[{ name: '首页', href: '/' }, { name: '全部工具', href: '/tools/' }, { name: '月度流量估算器', href: '/tools/traffic/' }]}
+>
+  <section class="section" style="padding-top:28px;">
+    <div class="container">
+      <nav class="breadcrumbs"><a href="/">首页</a><span>/</span><a href="/tools/">工具</a><span>/</span><span>月度流量估算器</span></nav>
+      <div class="section-head">
+        <div>
+          <div class="section-eyebrow">核心工具 04 · 场景用量拆解</div>
+          <h1 class="section-title" style="font-size:clamp(26px,3.2vw,38px);">每月机场流量怎么算？</h1>
+          <p class="section-sub">把日常网页、AI 工具、视频码率与大文件下载换算为真实计费流量，避免买小超额或买大浪费。</p>
+        </div>
+      </div>
+
+      <div class="grid-2" style="align-items:start;">
+        <form id="tr-form" class="card">
+          <div class="grid-2">
+            <div class="field"><label for="tr-web">网页/邮件/办公（小时/天）</label><input id="tr-web" type="number" step="0.5" min="0" value="3" /></div>
+            <div class="field"><label for="tr-ai">AI 对话与代码助手（次/天）</label><input id="tr-ai" type="number" step="5" min="0" value="30" /></div>
+            <div class="field"><label for="tr-hd">1080p 视频流媒体（小时/周）</label><input id="tr-hd" type="number" step="1" min="0" value="4" /></div>
+            <div class="field"><label for="tr-uhd">4K 超清视频（小时/周）</label><input id="tr-uhd" type="number" step="0.5" min="0" value="0" /></div>
+            <div class="field"><label for="tr-dev">软件/模型/云盘下载（GB/月）</label><input id="tr-dev" type="number" step="1" min="0" value="8" /></div>
+            <div class="field"><label for="tr-mult">常用节点流量倍率（如 1 / 1.5 / 2）</label><input id="tr-mult" type="number" step="0.1" min="0.5" max="10" value="1" /></div>
+          </div>
+          <div style="display:flex;gap:10px;margin-top:16px;flex-wrap:wrap;">
+            <button type="submit" class="btn btn-primary">重新估算</button>
+            <a id="tr-jump-selector" href="/selector/?traffic=75" class="btn btn-secondary">按建议流量去筛选套餐 →</a>
+          </div>
+        </form>
+
+        <div class="card-lab" style="background:var(--jc-lab-bg);" aria-live="polite">
+          <div class="section-eyebrow">月度计费流量估算</div>
+          <div id="tr-rec" style="font-size:34px;font-weight:800;color:var(--jc-lime);margin:8px 0;">建议选择 ≥ 75 GB / 月</div>
+          <p id="tr-detail" style="color:#D8E6FA;font-size:14.5px;margin:0 0 14px;">
+            原始传输约 59.9 GB/月 × 1 倍率 = 59.9 GB 计费流量，叠加 25% 冗余缓冲建议 75 GB/月。
+          </p>
+          <ul id="tr-breakdown" style="margin:0;padding-left:20px;color:#B9CDE8;font-size:14px;">
+            <li>网页与办公：7.2 GB/月</li>
+            <li>AI 对话与代码：13.5 GB/月</li>
+            <li>1080p 视频：31.2 GB/月</li>
+            <li>4K 超清视频：0 GB/月</li>
+            <li>大文件下载：8 GB/月</li>
+          </ul>
+        </div>
+      </div>
+
+      <ToolMethodBox
+        formula="原始月流量 = 网页办公(×0.08GB/h×30天) + AI 对话(×0.015GB/次×30天) + 1080p 视频(×1.8GB/h×4.33周) + 4K 视频(×6.5GB/h×4.33周) + 开发下载。计费流量 = 原始月流量 × 节点平均倍率；建议购买额度 = ceil(计费流量 × 1.25)（含 25% 冗余缓冲）。"
+        inputs="每日网页与 AI 使用频次、每周高清/4K 视频时长、每月大文件下载量与常用节点平均倍率。"
+        limits="不同平台视频编码（AV1 / H.265 / H.264）与多模态 AI 生成的流量差异显著，估算值供选档参考，上线首月应以客户端与面板实际统计为准。"
+        relatedLinks={[
+          { label: '流量倍率计算器', href: '/tools/multiplier/' },
+          { label: '大流量机场专题', href: '/high-data/' },
+          { label: '流媒体机场专题', href: '/streaming/' },
+          { label: '三态条件筛选器', href: '/selector/' },
+        ]}
+      />
+    </div>
+  </section>
+</BaseLayout>
+
+<script>
+  import { estimateMonthlyTraffic } from '../../../lib/calculator-engine.mjs';
+
+  function run() {
+    const out = estimateMonthlyTraffic({
+      webWorkHoursPerDay: Number((document.getElementById('tr-web') as HTMLInputElement).value),
+      aiSessionsPerDay: Number((document.getElementById('tr-ai') as HTMLInputElement).value),
+      hdVideoHoursPerWeek: Number((document.getElementById('tr-hd') as HTMLInputElement).value),
+      uhdVideoHoursPerWeek: Number((document.getElementById('tr-uhd') as HTMLInputElement).value),
+      devDownloadsGbPerMonth: Number((document.getElementById('tr-dev') as HTMLInputElement).value),
+      multiplier: Number((document.getElementById('tr-mult') as HTMLInputElement).value),
+    });
+    const rec = document.getElementById('tr-rec');
+    const det = document.getElementById('tr-detail');
+    const ul = document.getElementById('tr-breakdown');
+    const jump = document.getElementById('tr-jump-selector') as HTMLAnchorElement | null;
+    if (!rec || !det || !ul) return;
+    rec.textContent = `建议选择 ≥ ${out.recommendedWithBufferGb} GB / 月`;
+    det.textContent = `原始传输约 ${out.rawTotalGb} GB/月 × ${out.multiplier} 倍率 = ${out.billedTotalGb} GB 计费流量，叠加 25% 冗余缓冲建议 ${out.recommendedWithBufferGb} GB/月。`;
+    ul.innerHTML = `
+      <li>网页与办公：${out.breakdown.webWorkGb} GB/月</li>
+      <li>AI 对话与代码：${out.breakdown.aiUsageGb} GB/月</li>
+      <li>1080p 视频：${out.breakdown.hdVideoGb} GB/月</li>
+      <li>4K 超清视频：${out.breakdown.uhdVideoGb} GB/月</li>
+      <li>大文件下载：${out.breakdown.devDownloadsGb} GB/月</li>
+    `;
+    if (jump) jump.href = `/selector/?traffic=${out.recommendedWithBufferGb}`;
+  }
+
+  document.getElementById('tr-form')?.addEventListener('submit', (e) => { e.preventDefault(); run(); });
+  document.getElementById('tr-form')?.querySelectorAll('input').forEach((i) => i.addEventListener('input', run));
+  run();
+</script>

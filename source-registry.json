@@ -1,0 +1,82 @@
+{
+  "generatedAt": "2026-12-26",
+  "sources": [
+    {
+      "sourceId": "src:kb-01",
+      "file": "private-source/kb-txt/主推光速云品牌信息.txt",
+      "bytes": 4837,
+      "publicPermission": false,
+      "status": "imported"
+    },
+    {
+      "sourceId": "src:kb-02",
+      "file": "private-source/kb-txt/九份知识资料融合补充指令_V3.0.txt",
+      "bytes": 11906,
+      "publicPermission": false,
+      "status": "imported"
+    },
+    {
+      "sourceId": "src:kb-03",
+      "file": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+      "bytes": 397115,
+      "publicPermission": false,
+      "status": "imported"
+    },
+    {
+      "sourceId": "src:kb-04",
+      "file": "private-source/kb-txt/机场品牌图表样式.txt",
+      "bytes": 32798,
+      "publicPermission": false,
+      "status": "imported"
+    },
+    {
+      "sourceId": "src:kb-05",
+      "file": "private-source/kb-txt/通用AI工具大全与SEO_GEO_AEO知识库_V1.0.txt",
+      "bytes": 155625,
+      "publicPermission": false,
+      "status": "imported"
+    },
+    {
+      "sourceId": "src:kb-06",
+      "file": "private-source/kb-txt/通用AI短剧与AI漫剧制作大全及SEO_GEO_AEO知识库 V1.0.txt",
+      "bytes": 163678,
+      "publicPermission": false,
+      "status": "imported"
+    },
+    {
+      "sourceId": "src:kb-07",
+      "file": "private-source/kb-txt/通用免费资源分享大全与SEO_GEO_AEO知识库_V1.0.txt",
+      "bytes": 168556,
+      "publicPermission": false,
+      "status": "imported"
+    },
+    {
+      "sourceId": "src:kb-08",
+      "file": "private-source/kb-txt/通用全站内容矩阵生产系统_V3.1.txt",
+      "bytes": 58799,
+      "publicPermission": false,
+      "status": "imported"
+    },
+    {
+      "sourceId": "src:kb-09",
+      "file": "private-source/kb-txt/通用机场代理客户端大全与SEO_GEO_AEO知识库_V2.0.txt",
+      "bytes": 128894,
+      "publicPermission": false,
+      "status": "imported"
+    },
+    {
+      "sourceId": "src:kb-10",
+      "file": "private-source/kb-txt/通用软件工具与实用教程大全及SEO_GEO_AEO知识库_V1.0.txt",
+      "bytes": 109664,
+      "publicPermission": false,
+      "status": "imported"
+    }
+  ],
+  "evidenceManifest": {
+    "sourceId": "src:evidence-manifest-20260811",
+    "file": "research/raw-private/speedtest-manifest.json",
+    "totalPublicImages": 24,
+    "manifestImages": 16,
+    "supplementalImages": 8
+  }
+}

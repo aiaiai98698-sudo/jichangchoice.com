@@ -1,0 +1,54 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getAffiliateConfig, formatDataStatusZh } from '../../lib/data';
+
+const aff = getAffiliateConfig();
+const activeCount = aff.links.filter((l) => l.enabled).length;
+const disabledCount = aff.links.filter((l) => !l.enabled).length;
+---
+
+<BaseLayout
+  title="商业披露与推广链接透明化声明 - 机场选择 JichangChoice"
+  description="机场选择完整商业关系披露：公开第一商业主推位置、全部推广链接状态、rel=nofollow sponsored noopener 规范，以及关闭商业外链后工具独立可用承诺。"
+  canonicalPath="/disclosure/"
+  pageType="WebPage"
+  breadcrumbs={[{ name: '首页', href: '/' }, { name: '商业披露', href: '/disclosure/' }]}
+>
+  <section class="section" style="padding-top:28px;">
+    <div class="container">
+      <nav class="breadcrumbs"><a href="/">首页</a><span>/</span><span>商业披露</span></nav>
+      <div class="prose" style="max-width:86ch;">
+        <h1>商业关系与推广链接透明化披露</h1>
+        <p>
+          机场选择（JichangChoice）部分页面包含机场品牌的推广（Affiliate）链接：<strong>含推广链接，通过链接注册可能为本站带来佣金。</strong>所有已启用的推广外链均规范标注 <code>rel="nofollow sponsored noopener"</code> 与 <code>target="_blank"</code>。
+        </p>
+        <h2>四条不可逾越的商业独立原则</h2>
+        <ol>
+          <li><strong>展示位与算法彻底隔离</strong>：第一商业主推品牌（光速云）在首页商业区享有固定展示位，但绝不参与任何三态筛选加权、绝不干预价格升序或流量排序，也不会因此自动判为适合全部用户。</li>
+          <li><strong>固定商业价格表不随画像变价</strong>：固定展示的套餐按月付→年付→一次性呈现，不会根据访客来源动态改价或虚构倒计时与热销人数。</li>
+          <li><strong>冲突、异常与历史入口默认禁用</strong>：当前共登记 {aff.links.length} 家品牌入口，其中 {activeCount} 家为格式清晰且明确授权的已启用入口，其余 {disabledCount} 家因缺少核验、存在多入口/格式冲突或属于历史归档品牌而保持暂停。</li>
+          <li><strong>去商业化完整可用</strong>：即使将全局配置 <code>COMMERCIAL_LINKS_ENABLED</code> 设为关闭，全站 34 家品牌事实档案、研究报告与 13 个决策工具依然 100% 完整可用。</li>
+        </ol>
+      </div>
+
+      <h2 style="font-size:21px;margin:28px 0 12px;">全部 34 家品牌推广入口状态总表</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>品牌</th><th>当前入口状态</th><th>优惠码记录</th><th>说明</th></tr>
+          </thead>
+          <tbody>
+            {aff.links.map((l) => (
+              <tr>
+                <td><a href={`/brands/${l.brandId}/`}><strong>{l.brandName}</strong></a></td>
+                <td><span class:list={['badge', l.enabled ? 'badge-match' : 'badge-muted']}>{formatDataStatusZh(l.status)}</span></td>
+                <td>{l.couponCode ? <code>{l.couponCode}</code> : '—'}</td>
+                <td style="font-size:13px;color:var(--jc-muted);">{l.note}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

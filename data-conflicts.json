@@ -1,0 +1,62 @@
+{
+  "generatedAt": "2026-12-26",
+  "count": 7,
+  "conflicts": [
+    {
+      "conflictId": "conflict-plans-guangsuyun",
+      "entityId": "guangsuyun",
+      "type": "plan_catalog_scope_difference",
+      "description": "主推专属资料《主推光速云品牌信息.txt》提供固定 4 档（极速/定制/轻量/147一次性），综合清单 V2.2 另含 3 档（流光34元/量子68元/无界138元）。首页与推荐卡固定展示专属 4 档，额外 3 档独立归入待核验记录。",
+      "sourceLocation": "private-source/kb-txt/主推光速云品牌信息.txt vs private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt#L79",
+      "status": "resolved_separated"
+    },
+    {
+      "conflictId": "conflict-url-kuaili",
+      "entityId": "kuaili",
+      "type": "malformed_url_and_reset_cycle",
+      "description": "快狸原始资料含双 HTTPS 错误链接（仅内部追溯），且 120 元年付 30GB 重置周期未明确、第三方订阅仅限一次性套餐。",
+      "sourceLocation": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt#L1776",
+      "status": "open_review_required"
+    },
+    {
+      "conflictId": "conflict-order-ermaoyun",
+      "entityId": "ermaoyun",
+      "type": "commercial_position_conflict",
+      "description": "二猫云 在 V2.2 品牌总索引顺序（第 15 位）与详细档案序号（第 14 位 / 重点商业推荐）存在商业展示位置冲突，保留原始索引顺序并标注待复核。",
+      "sourceLocation": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt#L1934",
+      "status": "open_review_required"
+    },
+    {
+      "conflictId": "conflict-order-roxi",
+      "entityId": "roxi",
+      "type": "commercial_position_conflict",
+      "description": "Roxi 在 V2.2 品牌总索引顺序（第 16 位）与详细档案序号（第 15 位 / 重点商业推荐）存在商业展示位置冲突，保留原始索引顺序并标注待复核。",
+      "sourceLocation": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt#L2078",
+      "status": "open_review_required"
+    },
+    {
+      "conflictId": "conflict-multiurl-firefly",
+      "entityId": "firefly",
+      "type": "multiple_affiliate_urls",
+      "description": "Firefly 存在多个原始入口候选，未人工确认前默认禁用推广跳转。",
+      "sourceLocation": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt#L2608",
+      "status": "open_review_required"
+    },
+    {
+      "conflictId": "conflict-order-kexinyun",
+      "entityId": "kexinyun",
+      "type": "commercial_position_conflict",
+      "description": "可信云 在 V2.2 品牌总索引顺序（第 6 位）与详细档案序号（第 23 位 / 其他收录）存在商业展示位置冲突，保留原始索引顺序并标注待复核。",
+      "sourceLocation": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt#L3344",
+      "status": "open_review_required"
+    },
+    {
+      "conflictId": "conflict-multiurl-yunjiexian",
+      "entityId": "yunjiexian",
+      "type": "multiple_affiliate_urls",
+      "description": "云界线 存在多个原始入口候选，未人工确认前默认禁用推广跳转。",
+      "sourceLocation": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt#L3883",
+      "status": "open_review_required"
+    }
+  ]
+}

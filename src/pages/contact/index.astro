@@ -1,0 +1,32 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE } from '../../lib/navigation';
+---
+
+<BaseLayout
+  title="联系方式与事实勘误反馈 - 机场选择 JichangChoice"
+  description="通过站长 Telegram 联系机场选择 JichangChoice，提交品牌价格变更证据、数据冲突纠错、版权说明或商业披露问询。"
+  canonicalPath="/contact/"
+  pageType="WebPage"
+  breadcrumbs={[{ name: '首页', href: '/' }, { name: '联系方式', href: '/contact/' }]}
+>
+  <section class="section" style="padding-top:28px;">
+    <div class="container">
+      <nav class="breadcrumbs"><a href="/">首页</a><span>/</span><span>联系方式</span></nav>
+      <div class="prose" style="max-width:78ch;">
+        <h1>联系站长与事实勘误</h1>
+        <p>如果你发现某家品牌的套餐价格已变更、某条优惠码失效、某项客户端版本说明需更新，或希望补充经授权的公开证据，请直接联系站长：</p>
+        <div class="card" style="margin:20px 0;">
+          <p style="margin:0 0 6px;"><strong>站长 Telegram：</strong><code>{SITE.telegram}</code></p>
+          <p style="margin:0;font-size:14px;color:var(--jc-muted);">反馈事实变更时，请尽量附带公开官网页面、截图时间与适用套餐条款；请勿发送个人订阅链接、账号密码或支付凭据。</p>
+        </div>
+        <h2>受理范围</h2>
+        <ul>
+          <li>套餐价格、流量重置周期与设备限制条款勘误</li>
+          <li>历史归档品牌复核与数据冲突记录更新</li>
+          <li>版权、权利归属与内容合规通知</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

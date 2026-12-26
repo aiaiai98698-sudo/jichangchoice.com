@@ -1,0 +1,24 @@
+{
+  "generatedAt": "2026-12-26",
+  "counts": {
+    "brands": 34,
+    "historicalBrands": 4,
+    "rawPriceRows": 231,
+    "normalizedPlans": 231,
+    "activeAffiliateLinks": 14,
+    "pendingOrDisabledLinks": 20,
+    "clients": 28,
+    "aiTools": 45,
+    "freeResources": 48,
+    "shortDramaTools": 40,
+    "softwareTasks": 50,
+    "evidenceAssets": 24,
+    "conflicts": 7,
+    "missingFieldRecords": 110,
+    "entityAliases": 24,
+    "entityRelations": 345
+  },
+  "brandKeywordsTotal": 816,
+  "brandFaqsTotal": 204,
+  "verificationNote": "全部品牌价格与运营状态均标明原始资料属性（user_supplied / historical），未冒充实时在售核验；实测图均标明 measured 与 review-required。"
+}

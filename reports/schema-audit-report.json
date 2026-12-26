@@ -1,0 +1,23 @@
+{
+  "auditedAt": "2026-12-26",
+  "pagesAudited": 129,
+  "typeCounts": {
+    "Organization": 129,
+    "WebSite": 129,
+    "WebPage": 6,
+    "BreadcrumbList": 128,
+    "Article": 59,
+    "FAQPage": 87,
+    "CollectionPage": 22,
+    "TechArticle": 30,
+    "WebApplication": 12,
+    "Dataset": 1
+  },
+  "faqPages": 87,
+  "faqQuestions": 330,
+  "datasetPages": 1,
+  "ogPngVerified": true,
+  "errorCount": 0,
+  "status": "PASS",
+  "errors": []
+}

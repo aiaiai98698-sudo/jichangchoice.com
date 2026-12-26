@@ -1,0 +1,116 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import ToolMethodBox from '../../../components/ToolMethodBox.astro';
+import { getBrands } from '../../../lib/data';
+
+const brands = getBrands().filter((b) => !b.isHistorical);
+---
+
+<BaseLayout
+  title="多设备与同时在线条件核查工具 - 机场选择 JichangChoice"
+  description="输入你的电脑、手机、平板与路由器设备数量，核查 30 家非历史机场的设备与同时在线限制证据，缺失条款强制标记待确认。"
+  canonicalPath="/tools/devices/"
+  pageType="WebApplication"
+  breadcrumbs={[{ name: '首页', href: '/' }, { name: '全部工具', href: '/tools/' }, { name: '多设备条件核查', href: '/tools/devices/' }]}
+>
+  <section class="section" style="padding-top:28px;">
+    <div class="container">
+      <nav class="breadcrumbs"><a href="/">首页</a><span>/</span><a href="/tools/">工具</a><span>/</span><span>多设备条件核查</span></nav>
+      <div class="section-head">
+        <div>
+          <div class="section-eyebrow">核心工具 08 · 未知条款强制标为待确认</div>
+          <h1 class="section-title" style="font-size:clamp(26px,3.2vw,38px);">多设备与同时在线条件核查</h1>
+          <p class="section-sub">区分“客户端可安装台数”与“同时在线 IP 数”；缺少设备限制说明的品牌绝不自动视为支持多设备。</p>
+        </div>
+        <a href="/multi-device/" class="btn btn-secondary">阅读多设备机场专题</a>
+      </div>
+
+      <div class="card" style="margin-bottom:20px;">
+        <div class="grid-4">
+          <div class="field"><label for="dv-count">需同时使用的设备数</label><input id="dv-count" type="number" min="1" max="20" value="3" /></div>
+          <div class="field"><label for="dv-router">是否计划部署在家庭路由器</label><select id="dv-router"><option value="no">否（个人终端直连）</option><option value="yes">是（OpenWrt/软路由共享）</option></select></div>
+          <div class="field" style="justify-content:flex-end;"><button type="button" id="dv-btn" class="btn btn-primary">核查品牌条件</button></div>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>品牌</th>
+              <th>资料记载设备规则</th>
+              <th>当前需求判断</th>
+              <th>购前核实说明</th>
+            </tr>
+          </thead>
+          <tbody id="dv-tbody">
+            {brands.map((b) => (
+              <tr>
+                <td><a href={b.canonicalUrl}><strong>{b.name}</strong></a></td>
+                <td>{b.deviceLimit === 'unlimited_vendor_reported' ? '资料记载不限设备' : typeof b.deviceLimit === 'number' ? `上限 ${b.deviceLimit} 台` : '未注明'}</td>
+                <td>
+                  <span class:list={['badge', b.deviceLimit === 'unlimited_vendor_reported' ? 'badge-match' : 'badge-unknown']}>
+                    {b.deviceLimit === 'unlimited_vendor_reported' ? '初步符合（核IP细则）' : '待确认'}
+                  </span>
+                </td>
+                <td style="font-size:13px;color:var(--jc-muted);">{b.deviceConditionText}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <ToolMethodBox
+        formula="三态设备核查规则：当原始资料明确记载设备上限且 ≥ 需求时判为初步符合；低于需求判为不符合；缺少设备数/同时在线 IP 条款、或计划挂载家庭路由器时强制判为待确认。"
+        inputs="需同时使用的终端数量（手机/电脑/平板等）以及是否计划部署在 OpenWrt 家庭软路由网关。"
+        limits="“不限设备安装”不等于允许跨家庭异地多人合租；即使资料记载不限设备，高并发跨省多 IP 仍可能触发风控限制，购前建议按话术向客服复核。"
+        relatedLinks={[
+          { label: '多设备机场 S++ 指南', href: '/multi-device/' },
+          { label: 'OpenWrt 路由器客户端', href: '/clients/openwrt/' },
+          { label: '客户端兼容查询', href: '/tools/compatibility/' },
+          { label: '三态条件筛选器', href: '/selector/' },
+        ]}
+      />
+    </div>
+  </section>
+</BaseLayout>
+
+<script type="application/json" id="dv-brands-json" set:html={JSON.stringify(brands.map((b) => ({ slug: b.slug, name: b.name, url: b.canonicalUrl, deviceLimit: b.deviceLimit, note: b.deviceConditionText })))} />
+<script>
+  const brands = JSON.parse(document.getElementById('dv-brands-json')?.textContent || '[]');
+  const tbody = document.getElementById('dv-tbody');
+  const esc = (s: string) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+
+  function run() {
+    if (!tbody) return;
+    const n = Number((document.getElementById('dv-count') as HTMLInputElement).value) || 1;
+    const router = (document.getElementById('dv-router') as HTMLSelectElement).value === 'yes';
+    tbody.innerHTML = brands
+      .map((b: any) => {
+        let badge = 'badge-unknown';
+        let label = '待确认';
+        let reason = b.note;
+        if (router) {
+          badge = 'badge-unknown';
+          label = '待确认（路由共享）';
+          reason = '路由器部署涉及局域网多终端共享与防分享条款，须向服务商确认允许路由器使用。' + b.note;
+        } else if (b.deviceLimit === 'unlimited_vendor_reported') {
+          badge = 'badge-match';
+          label = '资料初步符合';
+        } else if (typeof b.deviceLimit === 'number') {
+          if (b.deviceLimit >= n) { badge = 'badge-match'; label = '资料初步符合'; }
+          else { badge = 'badge-mismatch'; label = '不符合'; }
+        }
+        return `<tr>
+          <td><a href="${esc(b.url)}"><strong>${esc(b.name)}</strong></a></td>
+          <td>${b.deviceLimit === 'unlimited_vendor_reported' ? '资料记载不限设备' : typeof b.deviceLimit === 'number' ? `上限 ${b.deviceLimit} 台` : '未注明'}</td>
+          <td><span class="badge ${badge}">${esc(label)}</span></td>
+          <td style="font-size:13px;color:var(--jc-muted);">${esc(reason)}</td>
+        </tr>`;
+      })
+      .join('');
+  }
+  document.getElementById('dv-btn')?.addEventListener('click', run);
+  document.getElementById('dv-count')?.addEventListener('input', run);
+  document.getElementById('dv-router')?.addEventListener('change', run);
+</script>

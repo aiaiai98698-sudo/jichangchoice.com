@@ -1,0 +1,98 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+
+const SYMPTOMS = [
+  {
+    id: 'sub_fail',
+    title: '订阅更新失败 / 无法拉取配置',
+    causes: ['订阅链接被墙或域名更换', '本地系统代理未关闭导致死循环拉取', '客户端版本过旧不识别新协议字段（如 VLESS Reality / Hysteria2）'],
+    steps: ['先暂时关闭代理开关，用直连或移动流量测试订阅地址能否返回内容', '登录机场官网核对是否已启用新订阅域名，切勿将订阅链接粘贴到陌生第三方转换站', '将 Clash Verge Rev / FlClash / v2rayN / Shadowrocket 更新至官方最新稳定版'],
+    verify: '配置成功刷新且节点列表出现最新地区名称与流量余量。',
+  },
+  {
+    id: 'timeout',
+    title: '全部节点超时 / 无法连接',
+    causes: ['本机系统时间偏差超过 90 秒（TLS/VMess/VLESS 握手直接失败）', '套餐已到期或本月流量已用尽', '本地防火墙、杀毒软件或双代理软件端口冲突'],
+    steps: ['开启操作系统“自动同步网络时间”，确认误差小于 5 秒', '核对套餐剩余流量与到期日，确认未触发同时在线设备限制', '关闭其他 VPN/加速器，排查 7890/7897/10808 等端口占用并重启 TUN/系统代理'],
+    verify: '延迟测试出现有效毫秒响应，浏览器可正常打开目标测试页。',
+  },
+  {
+    id: 'dns_leak',
+    title: '能连上节点但网页打不开或极慢',
+    causes: ['DNS 污染或 Fake-IP 与本地局域网路由冲突', '开启了全局代理导致国内网站绕远路', '当前节点处于晚高峰拥堵或高丢包时段'],
+    steps: ['切换为规则模式（Rule）而非全局模式（Global）', '清除浏览器与操作系统 DNS 缓存，检查客户端 DNS 是否启用 DoH/DoT', '切换至同地区其他备用节点或不同落地地区（如香港↔日本↔新加坡）对比延迟'],
+    verify: '国内直连与海外代理分流正常，页面首字节响应恢复正常。',
+  },
+  {
+    id: 'ai_block',
+    title: 'ChatGPT / Claude / Gemini 提示不可用或风控',
+    causes: ['当前出口节点位于不受支持地区（如部分香港节点不支持 OpenAI/Claude）', '共享出口 IP 被目标平台临时限流或风控', '浏览器缓存、语言/时区或账号地区资格本身受限'],
+    steps: ['切换至目标服务官方支持地区的节点（常见为美国、日本、新加坡、台湾等，按官方支持列表为准）', '开启无痕窗口测试，排除旧 Cookie 与登录态残留', '区分“网络出口可达”与“平台账号风控”，不要误将账号封禁归咎于机场故障'],
+    verify: '目标服务官网登录页与接口正常返回，无地区不支持提示。',
+  },
+];
+---
+
+<BaseLayout
+  title="机场连接与订阅故障诊断助手 - 机场选择 JichangChoice"
+  description="按真实故障症状（订阅更新失败、全部节点超时、网页打不开、AI 服务风控）提供结构化原因分析、逐条排查指令与验证标准。"
+  canonicalPath="/tools/diagnostics/"
+  pageType="WebApplication"
+  breadcrumbs={[{ name: '首页', href: '/' }, { name: '全部工具', href: '/tools/' }, { name: '故障诊断助手', href: '/tools/diagnostics/' }]}
+>
+  <section class="section" style="padding-top:28px;">
+    <div class="container">
+      <nav class="breadcrumbs"><a href="/">首页</a><span>/</span><a href="/tools/">工具</a><span>/</span><span>故障诊断助手</span></nav>
+      <div class="section-head">
+        <div>
+          <div class="section-eyebrow">核心工具 11 · 本地症状分诊 · 不收集任何配置与日志</div>
+          <h1 class="section-title" style="font-size:clamp(26px,3.2vw,38px);">网络与订阅故障诊断助手</h1>
+          <p class="section-sub">选择你当前遇到的症状，按顺序执行无风险排查并核对验证标准。</p>
+        </div>
+        <a href="/troubleshooting/" class="btn btn-secondary">阅读故障排查完整百科</a>
+      </div>
+
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px;" role="tablist" aria-label="故障症状分类">
+        {SYMPTOMS.map((s, idx) => (
+          <button type="button" class:list={['btn', idx === 0 ? 'btn-primary' : 'btn-secondary', 'diag-tab']} data-target={s.id}>
+            {s.title}
+          </button>
+        ))}
+      </div>
+
+      {SYMPTOMS.map((s, idx) => (
+        <div class="card diag-panel" id={`panel-${s.id}`} style={idx === 0 ? '' : 'display:none;'}>
+          <h2 style="margin:0 0 14px;font-size:22px;">{s.title}</h2>
+          <div class="grid-2">
+            <div>
+              <h3>最常见原因</h3>
+              <ul>{s.causes.map((c) => <li>{c}</li>)}</ul>
+            </div>
+            <div>
+              <h3>按顺序执行的排查步骤</h3>
+              <ol>{s.steps.map((st) => <li>{st}</li>)}</ol>
+            </div>
+          </div>
+          <div class="disclosure-bar" style="margin-top:14px;">
+            <strong>修复验证标准：</strong>{s.verify}
+          </div>
+        </div>
+      ))}
+    </div>
+  </section>
+</BaseLayout>
+
+<script>
+  const tabs = Array.from(document.querySelectorAll('.diag-tab'));
+  const panels = Array.from(document.querySelectorAll('.diag-panel')) as HTMLElement[];
+  tabs.forEach((t) => {
+    t.addEventListener('click', () => {
+      const target = t.getAttribute('data-target');
+      tabs.forEach((b) => {
+        b.classList.toggle('btn-primary', b === t);
+        b.classList.toggle('btn-secondary', b !== t);
+      });
+      panels.forEach((p) => { p.style.display = p.id === `panel-${target}` ? '' : 'none'; });
+    });
+  });
+</script>

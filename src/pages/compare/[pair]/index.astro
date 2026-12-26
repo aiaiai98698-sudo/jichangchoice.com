@@ -1,0 +1,264 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { CURATED_COMPARISONS } from '../../../lib/brand-comparisons';
+import {
+  getBrands,
+  getPlans,
+  getEvidence,
+  formatCycleZh,
+  formatDateYmd,
+} from '../../../lib/data';
+import { SITE } from '../../../lib/navigation';
+
+export function getStaticPaths() {
+  return CURATED_COMPARISONS.map((cmp) => ({
+    params: { pair: cmp.pair },
+    props: { cmp },
+  }));
+}
+
+const { cmp } = Astro.props;
+const allBrands = getBrands();
+const allPlans = getPlans();
+const allEvidence = getEvidence();
+
+const brandA = allBrands.find((b) => b.slug === cmp.brandA)!;
+const brandB = allBrands.find((b) => b.slug === cmp.brandB)!;
+const plansA = allPlans.filter((p) => p.brandId === cmp.brandA && (!brandA.slug.includes('guangsuyun') || p.isPrimaryFixed));
+const plansB = allPlans.filter((p) => p.brandId === cmp.brandB);
+const evA = allEvidence.filter((e) => e.brandId === cmp.brandA);
+const evB = allEvidence.filter((e) => e.brandId === cmp.brandB);
+const others = CURATED_COMPARISONS.filter((c) => cmp.relatedPairs.includes(c.pair));
+
+const faqJsonLd = {
+  '@type': 'FAQPage',
+  '@id': `${SITE.origin}/compare/${cmp.pair}/#faq`,
+  mainEntity: cmp.faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
+};
+---
+
+<BaseLayout
+  title={cmp.seoTitle}
+  description={cmp.description}
+  canonicalPath={`/compare/${cmp.pair}/`}
+  pageType="Article"
+  dateModified={formatDateYmd(cmp.updatedAt)}
+  breadcrumbs={[
+    { name: '首页', href: '/' },
+    { name: '方案对比', href: '/compare/' },
+    { name: `${brandA.name} vs ${brandB.name}`, href: `/compare/${cmp.pair}/` },
+  ]}
+  extraJsonLd={faqJsonLd}
+>
+  <section class="section" style="padding-top:28px;">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="面包屑">
+        <a href="/">首页</a><span>/</span><a href="/compare/">方案对比</a><span>/</span><span>{brandA.name} vs {brandB.name}</span>
+      </nav>
+
+      <div class="section-head">
+        <div>
+          <div class="section-eyebrow">{cmp.eyebrow}</div>
+          <h1 class="section-title" style="font-size:clamp(25px,3.2vw,38px);">{cmp.title}</h1>
+          <p class="section-sub">
+            核对问题：{cmp.commonQuestion} · 更新日期：<span class="num">{formatDateYmd(cmp.updatedAt)}</span>
+          </p>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <a href={`/brands/${brandA.slug}/`} class="btn btn-secondary btn-sm">{brandA.name} 完整档案</a>
+          <a href={`/brands/${brandB.slug}/`} class="btn btn-secondary btn-sm">{brandB.name} 完整档案</a>
+          <a href="/tools/break-even/" class="btn btn-primary btn-sm">打开临界点计算器</a>
+        </div>
+      </div>
+
+      <!-- Answer-First 直接结论 -->
+      <div class="card" style="margin-bottom:26px;border-left:4px solid var(--jc-blue);">
+        <h2 style="margin:0 0 10px;font-size:20px;">直接结论（Answer-First）</h2>
+        <p style="margin:0;color:var(--jc-ink);font-size:15.5px;line-height:1.8;">{cmp.directAnswer}</p>
+        <p style="margin:12px 0 0;font-size:13px;color:var(--jc-muted);">
+          测算前提：{cmp.usageAssumptions.note} 本页全部对比结论均基于原始资料与统一算法，不按佣金排序，不假定未核验折扣或长期实测表现。
+        </p>
+      </div>
+
+      <!-- 核心维度横向对照表 -->
+      <section style="margin-bottom:32px;">
+        <h2 style="font-size:22px;margin:0 0 12px;">七项核心决策维度对照</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>对比维度</th>
+                <th>{brandA.name}</th>
+                <th>{brandB.name}</th>
+                <th>决策提示</th>
+              </tr>
+            </thead>
+            <tbody>
+              {cmp.keyDifferences.map((d) => (
+                <tr>
+                  <td><strong>{d.dimension}</strong></td>
+                  <td>{d.aText}</td>
+                  <td>{d.bText}</td>
+                  <td style="font-size:13px;color:var(--jc-blue-dark);">{d.verdict}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- 按人群与场景选型 -->
+      <section style="margin-bottom:32px;">
+        <h2 style="font-size:22px;margin:0 0 14px;">不同需求该选哪一家？</h2>
+        <div class="grid-2">
+          {cmp.scenarios.map((s) => (
+            <div class="card">
+              <div style="font-size:12.5px;font-weight:700;color:var(--jc-blue);margin-bottom:4px;">{s.profile}</div>
+              <h3 style="margin:0 0 8px;font-size:17.5px;">{s.pick}</h3>
+              <p style="margin:0;font-size:14px;color:var(--jc-muted);">{s.reason}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <!-- 可复算成本与临界点明细 -->
+      <section class="card-lab" style="margin-bottom:32px;">
+        <div class="section-eyebrow">可复算数学依据</div>
+        <h2 style="font-size:21px;margin:0 0 12px;color:#F1F6FF;">成本、临界点与流量寿命核算</h2>
+        <ul style="margin:0;padding-left:20px;color:#DCE9FF;line-height:1.85;font-size:14.5px;">
+          {cmp.mathNotes.map((n) => (
+            <li style="margin-bottom:8px;">{n}</li>
+          ))}
+        </ul>
+      </section>
+
+      <!-- 原始套餐价格表并排展示 -->
+      <section style="margin-bottom:32px;">
+        <h2 style="font-size:22px;margin:0 0 14px;">两家原始套餐记录对照</h2>
+        <div class="grid-2">
+          <div class="card">
+            <h3 style="margin:0 0 10px;"><a href={`/brands/${brandA.slug}/`}>{brandA.name}</a>（{plansA.length} 条{brandA.slug === 'guangsuyun' ? '固定主推档' : '明细行'}）</h3>
+            {plansA.length > 0 ? (
+              <div class="table-wrap">
+                <table style="min-width:360px;">
+                  <thead><tr><th>套餐</th><th>周期</th><th class="num">实付</th><th class="num">流量</th></tr></thead>
+                  <tbody>
+                    {plansA.map((p) => (
+                      <tr>
+                        <td>{p.name}</td>
+                        <td>{formatCycleZh(p.billingCycle)}</td>
+                        <td class="num">{p.priceCny !== null ? `¥${p.priceCny}` : '未知'}</td>
+                        <td class="num">{p.billingCycle === 'one_time' ? `${p.totalQuotaGb ?? '—'}GB 总` : `${p.monthlyQuotaGb ?? p.totalQuotaGb ?? '—'}GB/月`}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            ) : (
+              <p style="font-size:14px;color:var(--jc-muted);margin:0;">当前 plans.json 无逐档明细表（仅种子摘要价格），购前请前往官方核对实时价表。</p>
+            )}
+            <p style="font-size:12.5px;color:var(--jc-muted);margin:10px 0 0;">本站实测快照：{evA.length} 张{evA.length === 0 ? '（暂无快照 / NOT_RUN）' : ''}</p>
+          </div>
+
+          <div class="card">
+            <h3 style="margin:0 0 10px;"><a href={`/brands/${brandB.slug}/`}>{brandB.name}</a>（{plansB.length} 条明细行）</h3>
+            {plansB.length > 0 ? (
+              <div class="table-wrap">
+                <table style="min-width:360px;">
+                  <thead><tr><th>套餐</th><th>周期</th><th class="num">实付</th><th class="num">流量</th></tr></thead>
+                  <tbody>
+                    {plansB.map((p) => (
+                      <tr>
+                        <td>{p.name}</td>
+                        <td>{formatCycleZh(p.billingCycle)}</td>
+                        <td class="num">{p.priceCny !== null ? `¥${p.priceCny}` : '未知'}</td>
+                        <td class="num">{p.billingCycle === 'one_time' ? `${p.totalQuotaGb ?? '—'}GB 总` : `${p.monthlyQuotaGb ?? p.totalQuotaGb ?? '—'}GB/月`}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            ) : (
+              <p style="font-size:14px;color:var(--jc-muted);margin:0;">当前 plans.json 无逐档明细表（仅种子摘要价格），购前请前往官方核对实时价表。</p>
+            )}
+            <p style="font-size:12.5px;color:var(--jc-muted);margin:10px 0 0;">本站实测快照：{evB.length} 张{evB.length === 0 ? '（暂无快照 / NOT_RUN）' : ''}</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 局限与未核实提醒 -->
+      <section style="margin-bottom:32px;">
+        <h2 style="font-size:21px;margin:0 0 12px;">证据边界与购前必核限制</h2>
+        <div class="notice-warn">
+          <ul style="margin:0;padding-left:20px;line-height:1.8;">
+            {cmp.caveats.map((c) => (
+              <li style="margin-bottom:6px;">{c}</li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <!-- 关联证据快照预览（如有） -->
+      {(evA.length > 0 || evB.length > 0) && (
+        <section style="margin-bottom:32px;">
+          <h2 style="font-size:21px;margin:0 0 12px;">两家已归档快照预览（点击查看原图）</h2>
+          <p style="font-size:13.5px;color:var(--jc-muted);margin:0 0 12px;">以下为单次原始测试快照（处核验归档阶段），仅供核查协议与异常节点，不作为长期速度排名依据。</p>
+          <div class="grid-2">
+            {[...evA.slice(0, 1), ...evB.slice(0, 1)].map((ev) => (
+              <figure class="card" style="margin:0;">
+                <div style="margin-bottom:8px;">
+                  <strong><a href={`/brands/${ev.brandId}/`}>{ev.brandName}</a> · {ev.title}</strong>
+                </div>
+                <a href={ev.publicPath} target="_blank" rel="noopener noreferrer">
+                  <img
+                    src={`/evidence/thumbs/${ev.fileName}`}
+                    srcset={`/evidence/thumbs/${ev.fileName} 560w, ${ev.publicPath} ${ev.width}w`}
+                    sizes="(max-width: 680px) 92vw, 560px"
+                    alt={ev.alt}
+                    width={ev.width}
+                    height={ev.height}
+                    loading="lazy"
+                    decoding="async"
+                    style="width:100%;height:auto;border-radius:10px;border:1px solid var(--jc-border);"
+                  />
+                </a>
+                <figcaption style="font-size:12.5px;color:var(--jc-muted);margin-top:8px;">日期：{formatDateYmd(ev.testedDate)} · 协议：{ev.protocolDisplayed}</figcaption>
+              </figure>
+            ))}
+          </div>
+        </section>
+      )}
+
+      <!-- AEO 问答（与 JSON-LD 逐字一致） -->
+      <section style="margin-bottom:32px;">
+        <h2 style="font-size:22px;margin:0 0 14px;">常见对比问答</h2>
+        <div class="grid-2">
+          {cmp.faqs.map((f) => (
+            <div class="card">
+              <h3 style="font-size:16.5px;margin:0 0 8px;">{f.q}</h3>
+              <p style="margin:0;font-size:14px;color:var(--jc-muted);">{f.a}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <!-- 更多精选横评 -->
+      <section>
+        <h2 style="font-size:20px;margin:0 0 12px;">更多精选双品牌横评</h2>
+        <div class="grid-3">
+          {others.map((o) => (
+            <a href={`/compare/${o.pair}/`} class="card" style="display:block;text-decoration:none;color:inherit;">
+              <span class="badge badge-blue">{o.eyebrow.split(' · ')[1]}</span>
+              <h3 style="margin:8px 0 6px;font-size:16.5px;color:var(--jc-ink);">{o.title}</h3>
+              <p style="margin:0;font-size:13px;color:var(--jc-muted);">查看完整对比 →</p>
+            </a>
+          ))}
+        </div>
+      </section>
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,33 @@
+{
+  "version": "1.0.0",
+  "threeStates": [
+    {
+      "code": "MATCH",
+      "labelZh": "符合条件",
+      "color": "#147D57",
+      "description": "全部必要条件具备资料证据且均满足用户设定阈值。"
+    },
+    {
+      "code": "MISMATCH",
+      "labelZh": "不符合",
+      "color": "#B93A45",
+      "description": "至少一项必要条件与套餐已知事实存在明确冲突。"
+    },
+    {
+      "code": "UNKNOWN",
+      "labelZh": "待确认",
+      "color": "#87620C",
+      "description": "无已知冲突，但至少一项必要条件缺少事实证据，购前必须向服务商核实。"
+    }
+  ],
+  "defaultExampleFilter": {
+    "firstPaymentBudgetCny": 100,
+    "monthlyTrafficGb": 50,
+    "billingCyclePreference": "any",
+    "deviceCount": 1,
+    "requireClash": false,
+    "acceptPrepay": true,
+    "acceptOneTime": true,
+    "isExamplePreset": true
+  }
+}

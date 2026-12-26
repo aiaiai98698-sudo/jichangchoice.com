@@ -1,0 +1,38 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE } from '../../lib/navigation';
+import { getDataStatus } from '../../lib/data';
+
+const status = getDataStatus();
+---
+
+<BaseLayout
+  title="关于机场选择 JichangChoice - 独立消费决策知识门户"
+  description="了解机场选择 JichangChoice（jichangchoice.com）的定位、独立内容原则、三态条件筛选理念与事实数据治理标准。"
+  canonicalPath="/about/"
+  pageType="WebPage"
+  breadcrumbs={[{ name: '首页', href: '/' }, { name: '关于本站', href: '/about/' }]}
+>
+  <section class="section" style="padding-top:28px;">
+    <div class="container">
+      <nav class="breadcrumbs"><a href="/">首页</a><span>/</span><span>关于本站</span></nav>
+      <div class="prose" style="max-width:82ch;">
+        <h1>关于机场选择（JichangChoice）</h1>
+        <p>
+          机场选择（<code>{SITE.domain}</code>）是一个以用户真实消费需求为起点的独立机场选购、套餐比较、客户端兼容与网络技术知识门户。与依赖黑盒综合排名的传统评测站不同，我们把<strong>首次预算上限、每月计费流量、预计使用月份、设备并发限制与客户端兼容条件</strong>放到决策起点，让每位读者都能看懂某个套餐“为什么符合”“为什么不符合”以及“哪些条款还缺证据必须待确认”。
+        </p>
+        <h2>我们维护的公开资产</h2>
+        <ul>
+          <li>{status.counts.brands} 家机场品牌档案与 {status.counts.rawPriceRows} 条原始价格记录（4 家历史品牌已独立隔离）</li>
+          <li>{status.counts.evidenceAssets} 张保留完整时间戳与异常节点的实测/解锁证据快照</li>
+          <li>13 个纯本地运行的免费消费决策工具与可复算研究脚本</li>
+          <li>{status.counts.clients} 款第三方代理客户端、{status.counts.aiTools} 款 AI 工具、{status.counts.shortDramaTools} 款 AI 短剧工具、{status.counts.freeResources} 项免费资源与 {status.counts.softwareTasks} 项软件实操任务</li>
+        </ul>
+        <h2>独立编辑边界</h2>
+        <p>
+          本站不冒充任何机场品牌官方网站，不贩卖节点服务，不提供破解软件或共享账号，也不虚构用户评价、历史测速或搜索收录数据。若对事实数据或冲突记录有勘误建议，欢迎通过<a href="/contact/">联系方式</a>反馈。
+        </p>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

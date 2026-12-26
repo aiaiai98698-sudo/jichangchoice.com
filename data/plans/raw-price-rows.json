@@ -1,0 +1,5078 @@
+[
+  {
+    "rawRowId": "raw-guangsuyun-1",
+    "brandId": "guangsuyun",
+    "brandName": "光速云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 195,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "光速云·极速版",
+      "月付",
+      "¥25",
+      "168GB",
+      "每月"
+    ],
+    "rawLine": "| 光速云·极速版 | 月付 | ¥25 | 168GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-guangsuyun-2",
+    "brandId": "guangsuyun",
+    "brandName": "光速云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 196,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "光速云·流光版",
+      "月付",
+      "¥34",
+      "268GB",
+      "每月"
+    ],
+    "rawLine": "| 光速云·流光版 | 月付 | ¥34 | 268GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-guangsuyun-3",
+    "brandId": "guangsuyun",
+    "brandName": "光速云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 197,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "光速云·量子版",
+      "月付",
+      "¥68",
+      "568GB",
+      "每月"
+    ],
+    "rawLine": "| 光速云·量子版 | 月付 | ¥68 | 568GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-guangsuyun-4",
+    "brandId": "guangsuyun",
+    "brandName": "光速云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 198,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "光速云·无界版",
+      "月付",
+      "¥138",
+      "900GB",
+      "每月"
+    ],
+    "rawLine": "| 光速云·无界版 | 月付 | ¥138 | 900GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-guangsuyun-5",
+    "brandId": "guangsuyun",
+    "brandName": "光速云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 199,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "光速云·定制套餐",
+      "月付",
+      "¥680",
+      "500GB",
+      "每月"
+    ],
+    "rawLine": "| 光速云·定制套餐 | 月付 | ¥680 | 500GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-guangsuyun-6",
+    "brandId": "guangsuyun",
+    "brandName": "光速云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 200,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "光速云·轻量版",
+      "年付",
+      "¥99",
+      "69GB",
+      "每月"
+    ],
+    "rawLine": "| 光速云·轻量版 | 年付 | ¥99 | 69GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-guangsuyun-7",
+    "brandId": "guangsuyun",
+    "brandName": "光速云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 201,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "光速云·致敬斯诺克147永久套餐",
+      "一次性付费",
+      "¥147",
+      "247GB",
+      "一次性（原文：不过期）"
+    ],
+    "rawLine": "| 光速云·致敬斯诺克147永久套餐 | 一次性付费 | ¥147 | 247GB | 一次性（原文：不过期） |"
+  },
+  {
+    "rawRowId": "raw-twilight-8",
+    "brandId": "twilight",
+    "brandName": "暮光加速",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 349,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "【暮光·基础版】",
+      "月付",
+      "¥20",
+      "120GB",
+      "每月"
+    ],
+    "rawLine": "| 【暮光·基础版】 | 月付 | ¥20 | 120GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-twilight-9",
+    "brandId": "twilight",
+    "brandName": "暮光加速",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 350,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "【暮光·标准版】",
+      "月付",
+      "¥40",
+      "240GB",
+      "每月"
+    ],
+    "rawLine": "| 【暮光·标准版】 | 月付 | ¥40 | 240GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-twilight-10",
+    "brandId": "twilight",
+    "brandName": "暮光加速",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 351,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "【暮光·旗舰版】",
+      "月付",
+      "¥100",
+      "700GB",
+      "每月"
+    ],
+    "rawLine": "| 【暮光·旗舰版】 | 月付 | ¥100 | 700GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-twilight-11",
+    "brandId": "twilight",
+    "brandName": "暮光加速",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 352,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "【暮光·至尊版】",
+      "月付",
+      "¥180",
+      "1500GB",
+      "每月"
+    ],
+    "rawLine": "| 【暮光·至尊版】 | 月付 | ¥180 | 1500GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-twilight-12",
+    "brandId": "twilight",
+    "brandName": "暮光加速",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 353,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "独享私人定制节点",
+      "月付",
+      "¥600",
+      "500GB",
+      "每月"
+    ],
+    "rawLine": "| 独享私人定制节点 | 月付 | ¥600 | 500GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-twilight-13",
+    "brandId": "twilight",
+    "brandName": "暮光加速",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 354,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "【暮光·年付轻量版】",
+      "年付",
+      "¥109",
+      "70GB",
+      "每月"
+    ],
+    "rawLine": "| 【暮光·年付轻量版】 | 年付 | ¥109 | 70GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-twilight-14",
+    "brandId": "twilight",
+    "brandName": "暮光加速",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 355,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "【暮光·不限时轻量包】",
+      "一次性付费",
+      "¥219",
+      "150GB",
+      "一次性"
+    ],
+    "rawLine": "| 【暮光·不限时轻量包】 | 一次性付费 | ¥219 | 150GB | 一次性 |"
+  },
+  {
+    "rawRowId": "raw-twilight-15",
+    "brandId": "twilight",
+    "brandName": "暮光加速",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 356,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "【暮光·不限时标准包】",
+      "一次性付费",
+      "¥529",
+      "400GB",
+      "一次性"
+    ],
+    "rawLine": "| 【暮光·不限时标准包】 | 一次性付费 | ¥529 | 400GB | 一次性 |"
+  },
+  {
+    "rawRowId": "raw-twilight-16",
+    "brandId": "twilight",
+    "brandName": "暮光加速",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 357,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "【暮光·不限时大容量包】",
+      "一次性付费",
+      "¥959",
+      "800GB",
+      "一次性"
+    ],
+    "rawLine": "| 【暮光·不限时大容量包】 | 一次性付费 | ¥959 | 800GB | 一次性 |"
+  },
+  {
+    "rawRowId": "raw-flycat-17",
+    "brandId": "flycat",
+    "brandName": "飞猫云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 495,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "飞猫·星耀版",
+      "月付",
+      "¥25",
+      "150GB",
+      "每月"
+    ],
+    "rawLine": "| 飞猫·星耀版 | 月付 | ¥25 | 150GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-flycat-18",
+    "brandId": "flycat",
+    "brandName": "飞猫云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 496,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "飞猫·星环版",
+      "月付",
+      "¥45",
+      "300GB",
+      "每月"
+    ],
+    "rawLine": "| 飞猫·星环版 | 月付 | ¥45 | 300GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-flycat-19",
+    "brandId": "flycat",
+    "brandName": "飞猫云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 497,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "飞猫·银河版",
+      "月付",
+      "¥85",
+      "600GB",
+      "每月"
+    ],
+    "rawLine": "| 飞猫·银河版 | 月付 | ¥85 | 600GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-flycat-20",
+    "brandId": "flycat",
+    "brandName": "飞猫云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 498,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "飞猫·宇宙版",
+      "月付",
+      "¥150",
+      "1000GB",
+      "每月"
+    ],
+    "rawLine": "| 飞猫·宇宙版 | 月付 | ¥150 | 1000GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-flycat-21",
+    "brandId": "flycat",
+    "brandName": "飞猫云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 499,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "飞猫·定制套餐",
+      "月付",
+      "¥550",
+      "500GB",
+      "每月"
+    ],
+    "rawLine": "| 飞猫·定制套餐 | 月付 | ¥550 | 500GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-flycat-22",
+    "brandId": "flycat",
+    "brandName": "飞猫云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 500,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "飞猫·学生版",
+      "年付",
+      "¥84",
+      "50GB",
+      "每月"
+    ],
+    "rawLine": "| 飞猫·学生版 | 年付 | ¥84 | 50GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-flycat-23",
+    "brandId": "flycat",
+    "brandName": "飞猫云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 501,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "飞猫·不限时套餐",
+      "一次性付费",
+      "¥680",
+      "1000GB",
+      "一次性"
+    ],
+    "rawLine": "| 飞猫·不限时套餐 | 一次性付费 | ¥680 | 1000GB | 一次性 |"
+  },
+  {
+    "rawRowId": "raw-breezenet-24",
+    "brandId": "breezenet",
+    "brandName": "微风网络",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 639,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "乘风 (Riding)",
+      "月付",
+      "¥27",
+      "200GB",
+      "每月"
+    ],
+    "rawLine": "| 乘风 (Riding) | 月付 | ¥27 | 200GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-breezenet-25",
+    "brandId": "breezenet",
+    "brandName": "微风网络",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 640,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "破风 (Breaking)",
+      "月付",
+      "¥57",
+      "500GB",
+      "每月"
+    ],
+    "rawLine": "| 破风 (Breaking) | 月付 | ¥57 | 500GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-breezenet-26",
+    "brandId": "breezenet",
+    "brandName": "微风网络",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 641,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "御风 (Mastery)",
+      "月付",
+      "¥127",
+      "1200GB",
+      "每月"
+    ],
+    "rawLine": "| 御风 (Mastery) | 月付 | ¥127 | 1200GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-breezenet-27",
+    "brandId": "breezenet",
+    "brandName": "微风网络",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 642,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "清风 (Breeze)",
+      "年付",
+      "¥137",
+      "100GB",
+      "每月"
+    ],
+    "rawLine": "| 清风 (Breeze) | 年付 | ¥137 | 100GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-breezenet-28",
+    "brandId": "breezenet",
+    "brandName": "微风网络",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 643,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "信风·不限时",
+      "一次性付费",
+      "¥200",
+      "270GB",
+      "一次性"
+    ],
+    "rawLine": "| 信风·不限时 | 一次性付费 | ¥200 | 270GB | 一次性 |"
+  },
+  {
+    "rawRowId": "raw-breezenet-29",
+    "brandId": "breezenet",
+    "brandName": "微风网络",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 644,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "长风·不限时",
+      "一次性付费",
+      "¥370",
+      "570GB",
+      "一次性"
+    ],
+    "rawLine": "| 长风·不限时 | 一次性付费 | ¥370 | 570GB | 一次性 |"
+  },
+  {
+    "rawRowId": "raw-xingdaomeng-30",
+    "brandId": "xingdaomeng",
+    "brandName": "星岛梦",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 912,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "星岛梦·超量150G",
+      "月付",
+      "¥25",
+      "150GB",
+      "每月"
+    ],
+    "rawLine": "| 星岛梦·超量150G | 月付 | ¥25 | 150GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-xingdaomeng-31",
+    "brandId": "xingdaomeng",
+    "brandName": "星岛梦",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 913,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "星岛梦·进阶300G",
+      "月付",
+      "¥50",
+      "300GB",
+      "每月"
+    ],
+    "rawLine": "| 星岛梦·进阶300G | 月付 | ¥50 | 300GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-xingdaomeng-32",
+    "brandId": "xingdaomeng",
+    "brandName": "星岛梦",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 914,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "星岛梦·闪光500G",
+      "月付",
+      "¥70",
+      "500GB",
+      "每月"
+    ],
+    "rawLine": "| 星岛梦·闪光500G | 月付 | ¥70 | 500GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-xingdaomeng-33",
+    "brandId": "xingdaomeng",
+    "brandName": "星岛梦",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 915,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "星岛梦·旗舰1T版",
+      "月付",
+      "¥130",
+      "1000GB",
+      "每月"
+    ],
+    "rawLine": "| 星岛梦·旗舰1T版 | 月付 | ¥130 | 1000GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-xingdaomeng-34",
+    "brandId": "xingdaomeng",
+    "brandName": "星岛梦",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 916,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "星岛梦·定制套餐",
+      "月付",
+      "¥680",
+      "500GB",
+      "每月"
+    ],
+    "rawLine": "| 星岛梦·定制套餐 | 月付 | ¥680 | 500GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-xingdaomeng-35",
+    "brandId": "xingdaomeng",
+    "brandName": "星岛梦",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 917,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "星岛梦·贴心小包",
+      "年付",
+      "¥96",
+      "60GB",
+      "每月"
+    ],
+    "rawLine": "| 星岛梦·贴心小包 | 年付 | ¥96 | 60GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-xingdaomeng-36",
+    "brandId": "xingdaomeng",
+    "brandName": "星岛梦",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 918,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "星岛梦·永久不限时100",
+      "一次性付费",
+      "¥100",
+      "100GB",
+      "一次性"
+    ],
+    "rawLine": "| 星岛梦·永久不限时100 | 一次性付费 | ¥100 | 100GB | 一次性 |"
+  },
+  {
+    "rawRowId": "raw-xingdaomeng-37",
+    "brandId": "xingdaomeng",
+    "brandName": "星岛梦",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 919,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "星岛梦·永久不限时300",
+      "一次性付费",
+      "¥300",
+      "300GB",
+      "一次性"
+    ],
+    "rawLine": "| 星岛梦·永久不限时300 | 一次性付费 | ¥300 | 300GB | 一次性 |"
+  },
+  {
+    "rawRowId": "raw-xingdaomeng-38",
+    "brandId": "xingdaomeng",
+    "brandName": "星岛梦",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 920,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "星岛梦·永久不限时1TB",
+      "一次性付费",
+      "¥600",
+      "1000GB",
+      "一次性"
+    ],
+    "rawLine": "| 星岛梦·永久不限时1TB | 一次性付费 | ¥600 | 1000GB | 一次性 |"
+  },
+  {
+    "rawRowId": "raw-invisible-39",
+    "brandId": "invisible",
+    "brandName": "隐形人",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 1322,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "隐形人 白银纪元",
+      "月付",
+      "¥24",
+      "144GB",
+      "每月"
+    ],
+    "rawLine": "| 隐形人 白银纪元 | 月付 | ¥24 | 144GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-invisible-40",
+    "brandId": "invisible",
+    "brandName": "隐形人",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 1323,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "隐形人 黄金序列",
+      "月付",
+      "¥48",
+      "360GB",
+      "每月"
+    ],
+    "rawLine": "| 隐形人 黄金序列 | 月付 | ¥48 | 360GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-invisible-41",
+    "brandId": "invisible",
+    "brandName": "隐形人",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 1324,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "隐形人 铂金至臻",
+      "月付",
+      "¥105",
+      "750GB",
+      "每月"
+    ],
+    "rawLine": "| 隐形人 铂金至臻 | 月付 | ¥105 | 750GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-invisible-42",
+    "brandId": "invisible",
+    "brandName": "隐形人",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 1325,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "隐形人 钻石穹顶",
+      "月付",
+      "¥185",
+      "1.6TB",
+      "每月"
+    ],
+    "rawLine": "| 隐形人 钻石穹顶 | 月付 | ¥185 | 1.6TB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-invisible-43",
+    "brandId": "invisible",
+    "brandName": "隐形人",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 1326,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "王者定制版",
+      "月付",
+      "¥680",
+      "500GB",
+      "每月"
+    ],
+    "rawLine": "| 王者定制版 | 月付 | ¥680 | 500GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-invisible-44",
+    "brandId": "invisible",
+    "brandName": "隐形人",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 1327,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "星耀风暴 365天不熄",
+      "年付",
+      "¥109",
+      "80GB",
+      "每月"
+    ],
+    "rawLine": "| 星耀风暴 365天不熄 | 年付 | ¥109 | 80GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-invisible-45",
+    "brandId": "invisible",
+    "brandName": "隐形人",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 1328,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "一次性小流量",
+      "一次性付费",
+      "¥229",
+      "160GB",
+      "一次性"
+    ],
+    "rawLine": "| 一次性小流量 | 一次性付费 | ¥229 | 160GB | 一次性 |"
+  },
+  {
+    "rawRowId": "raw-invisible-46",
+    "brandId": "invisible",
+    "brandName": "隐形人",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 1329,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "一次性标准流量包",
+      "一次性付费",
+      "¥549",
+      "420GB",
+      "一次性"
+    ],
+    "rawLine": "| 一次性标准流量包 | 一次性付费 | ¥549 | 420GB | 一次性 |"
+  },
+  {
+    "rawRowId": "raw-invisible-47",
+    "brandId": "invisible",
+    "brandName": "隐形人",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 1330,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "一次性精英流量包",
+      "一次性付费",
+      "¥1199",
+      "1.0TB",
+      "一次性"
+    ],
+    "rawLine": "| 一次性精英流量包 | 一次性付费 | ¥1199 | 1.0TB | 一次性 |"
+  },
+  {
+    "rawRowId": "raw-u1s1-48",
+    "brandId": "u1s1",
+    "brandName": "U1S1",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 1468,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "u1s1·普通人真够了包",
+      "月付",
+      "¥20",
+      "120GB",
+      "每月"
+    ],
+    "rawLine": "| u1s1·普通人真够了包 | 月付 | ¥20 | 120GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-u1s1-49",
+    "brandId": "u1s1",
+    "brandName": "U1S1",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 1469,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "u1s1·你以为用不到包",
+      "月付",
+      "¥40",
+      "300GB",
+      "每月"
+    ],
+    "rawLine": "| u1s1·你以为用不到包 | 月付 | ¥40 | 300GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-u1s1-50",
+    "brandId": "u1s1",
+    "brandName": "U1S1",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 1470,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "u1s1·瘾大就拉满包",
+      "月付",
+      "¥100",
+      "700GB",
+      "每月"
+    ],
+    "rawLine": "| u1s1·瘾大就拉满包 | 月付 | ¥100 | 700GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-u1s1-51",
+    "brandId": "u1s1",
+    "brandName": "U1S1",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 1471,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "u1s1·我全都要包",
+      "月付",
+      "¥180",
+      "1500GB",
+      "每月"
+    ],
+    "rawLine": "| u1s1·我全都要包 | 月付 | ¥180 | 1500GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-u1s1-52",
+    "brandId": "u1s1",
+    "brandName": "U1S1",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 1472,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "u1s1·就是好用包",
+      "年付",
+      "¥96",
+      "60GB",
+      "每月"
+    ],
+    "rawLine": "| u1s1·就是好用包 | 年付 | ¥96 | 60GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-weitu-53",
+    "brandId": "weitu",
+    "brandName": "唯兔云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 1615,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "唯兔云·节假日限时开启（14.9元）",
+      "月付",
+      "¥14.9",
+      "100GB",
+      "每月"
+    ],
+    "rawLine": "| 唯兔云·节假日限时开启（14.9元） | 月付 | ¥14.9 | 100GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-weitu-54",
+    "brandId": "weitu",
+    "brandName": "唯兔云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 1616,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "唯兔云·普通版",
+      "月付",
+      "¥19.90",
+      "150GB",
+      "每月"
+    ],
+    "rawLine": "| 唯兔云·普通版 | 月付 | ¥19.90 | 150GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-weitu-55",
+    "brandId": "weitu",
+    "brandName": "唯兔云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 1617,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "唯兔云·进阶版",
+      "月付",
+      "¥29.90",
+      "200GB",
+      "每月"
+    ],
+    "rawLine": "| 唯兔云·进阶版 | 月付 | ¥29.90 | 200GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-weitu-56",
+    "brandId": "weitu",
+    "brandName": "唯兔云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 1618,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "唯兔云·专业版",
+      "月付",
+      "¥59.90",
+      "500GB",
+      "每月"
+    ],
+    "rawLine": "| 唯兔云·专业版 | 月付 | ¥59.90 | 500GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-weitu-57",
+    "brandId": "weitu",
+    "brandName": "唯兔云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 1619,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "唯兔云·至尊版",
+      "月付",
+      "¥119.90",
+      "1000GB",
+      "每月"
+    ],
+    "rawLine": "| 唯兔云·至尊版 | 月付 | ¥119.90 | 1000GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-weitu-58",
+    "brandId": "weitu",
+    "brandName": "唯兔云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 1620,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "唯兔云·年付加强专线",
+      "年付",
+      "¥120",
+      "75GB",
+      "每月"
+    ],
+    "rawLine": "| 唯兔云·年付加强专线 | 年付 | ¥120 | 75GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-weitu-59",
+    "brandId": "weitu",
+    "brandName": "唯兔云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 1621,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "唯兔云·年付版限量款",
+      "年付",
+      "¥79.90",
+      "45GB",
+      "每月"
+    ],
+    "rawLine": "| 唯兔云·年付版限量款 | 年付 | ¥79.90 | 45GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-weitu-60",
+    "brandId": "weitu",
+    "brandName": "唯兔云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 1622,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "唯兔云·永久不限时",
+      "一次性付费",
+      "¥100",
+      "100GB",
+      "一次性"
+    ],
+    "rawLine": "| 唯兔云·永久不限时 | 一次性付费 | ¥100 | 100GB | 一次性 |"
+  },
+  {
+    "rawRowId": "raw-weitu-61",
+    "brandId": "weitu",
+    "brandName": "唯兔云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 1623,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "唯兔云·永久不限时",
+      "一次性付费",
+      "¥160",
+      "200GB",
+      "一次性"
+    ],
+    "rawLine": "| 唯兔云·永久不限时 | 一次性付费 | ¥160 | 200GB | 一次性 |"
+  },
+  {
+    "rawRowId": "raw-weitu-62",
+    "brandId": "weitu",
+    "brandName": "唯兔云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 1624,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "唯兔云·永久不限时",
+      "一次性付费",
+      "¥340",
+      "500GB",
+      "一次性"
+    ],
+    "rawLine": "| 唯兔云·永久不限时 | 一次性付费 | ¥340 | 500GB | 一次性 |"
+  },
+  {
+    "rawRowId": "raw-kuaili-63",
+    "brandId": "kuaili",
+    "brandName": "快狸",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 1891,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "月付50GB档",
+      "月付",
+      "¥15",
+      "50GB",
+      "每月"
+    ],
+    "rawLine": "| 月付50GB档 | 月付 | ¥15 | 50GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-kuaili-64",
+    "brandId": "kuaili",
+    "brandName": "快狸",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 1892,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "月付100GB档",
+      "月付",
+      "¥22",
+      "100GB",
+      "每月"
+    ],
+    "rawLine": "| 月付100GB档 | 月付 | ¥22 | 100GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-kuaili-65",
+    "brandId": "kuaili",
+    "brandName": "快狸",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 1893,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "月付250GB档",
+      "月付",
+      "¥35",
+      "250GB",
+      "每月"
+    ],
+    "rawLine": "| 月付250GB档 | 月付 | ¥35 | 250GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-kuaili-66",
+    "brandId": "kuaili",
+    "brandName": "快狸",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 1894,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "月付500GB档",
+      "月付",
+      "¥95",
+      "500GB",
+      "每月"
+    ],
+    "rawLine": "| 月付500GB档 | 月付 | ¥95 | 500GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-kuaili-67",
+    "brandId": "kuaili",
+    "brandName": "快狸",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 1895,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "月付1TB档",
+      "月付",
+      "¥180",
+      "1.0TB",
+      "每月"
+    ],
+    "rawLine": "| 月付1TB档 | 月付 | ¥180 | 1.0TB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-kuaili-68",
+    "brandId": "kuaili",
+    "brandName": "快狸",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 1896,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "年付30GB档",
+      "年付",
+      "¥120",
+      "30GB",
+      "原文未注明重置周期"
+    ],
+    "rawLine": "| 年付30GB档 | 年付 | ¥120 | 30GB | 原文未注明重置周期 |"
+  },
+  {
+    "rawRowId": "raw-ermaoyun-69",
+    "brandId": "ermaoyun",
+    "brandName": "二猫云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 2049,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "二猫云·白猫套餐",
+      "月付",
+      "¥20",
+      "130GB",
+      "每月"
+    ],
+    "rawLine": "| 二猫云·白猫套餐 | 月付 | ¥20 | 130GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-ermaoyun-70",
+    "brandId": "ermaoyun",
+    "brandName": "二猫云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 2050,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "二猫云·橘猫畅玩版",
+      "月付",
+      "¥40",
+      "230GB",
+      "每月"
+    ],
+    "rawLine": "| 二猫云·橘猫畅玩版 | 月付 | ¥40 | 230GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-ermaoyun-71",
+    "brandId": "ermaoyun",
+    "brandName": "二猫云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 2051,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "二猫云·牛奶猫尊享版",
+      "月付",
+      "¥80",
+      "430GB",
+      "每月"
+    ],
+    "rawLine": "| 二猫云·牛奶猫尊享版 | 月付 | ¥80 | 430GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-ermaoyun-72",
+    "brandId": "ermaoyun",
+    "brandName": "二猫云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 2052,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "二猫云·黑猫重度用户版",
+      "月付",
+      "¥160",
+      "850GB",
+      "每月"
+    ],
+    "rawLine": "| 二猫云·黑猫重度用户版 | 月付 | ¥160 | 850GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-ermaoyun-73",
+    "brandId": "ermaoyun",
+    "brandName": "二猫云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 2053,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "二猫年付小包",
+      "年付",
+      "¥89",
+      "60GB",
+      "每月"
+    ],
+    "rawLine": "| 二猫年付小包 | 年付 | ¥89 | 60GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-ermaoyun-74",
+    "brandId": "ermaoyun",
+    "brandName": "二猫云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 2054,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "二猫云·不限时套餐",
+      "一次性付费",
+      "¥99",
+      "100GB",
+      "一次性"
+    ],
+    "rawLine": "| 二猫云·不限时套餐 | 一次性付费 | ¥99 | 100GB | 一次性 |"
+  },
+  {
+    "rawRowId": "raw-roxi-75",
+    "brandId": "roxi",
+    "brandName": "Roxi",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 2196,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "VIP 月付",
+      "月付",
+      "¥18.75",
+      "300GB",
+      "30天"
+    ],
+    "rawLine": "| VIP 月付 | 月付 | ¥18.75 | 300GB | 30天 |"
+  },
+  {
+    "rawRowId": "raw-roxi-76",
+    "brandId": "roxi",
+    "brandName": "Roxi",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 2197,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "VIP 季付",
+      "季付",
+      "¥51",
+      "300GB/月",
+      "90天"
+    ],
+    "rawLine": "| VIP 季付 | 季付 | ¥51 | 300GB/月 | 90天 |"
+  },
+  {
+    "rawRowId": "raw-roxi-77",
+    "brandId": "roxi",
+    "brandName": "Roxi",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 2198,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "VIP 年付",
+      "年付",
+      "¥180",
+      "300GB/月",
+      "365天"
+    ],
+    "rawLine": "| VIP 年付 | 年付 | ¥180 | 300GB/月 | 365天 |"
+  },
+  {
+    "rawRowId": "raw-roxi-78",
+    "brandId": "roxi",
+    "brandName": "Roxi",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 2210,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "SVIP 月付",
+      "月付",
+      "¥37.50",
+      "800GB",
+      "30天"
+    ],
+    "rawLine": "| SVIP 月付 | 月付 | ¥37.50 | 800GB | 30天 |"
+  },
+  {
+    "rawRowId": "raw-roxi-79",
+    "brandId": "roxi",
+    "brandName": "Roxi",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 2211,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "SVIP 季付",
+      "季付",
+      "¥95.62",
+      "800GB/月",
+      "90天"
+    ],
+    "rawLine": "| SVIP 季付 | 季付 | ¥95.62 | 800GB/月 | 90天 |"
+  },
+  {
+    "rawRowId": "raw-roxi-80",
+    "brandId": "roxi",
+    "brandName": "Roxi",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 2212,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "SVIP 年付",
+      "年付",
+      "¥360",
+      "800GB/月",
+      "365天"
+    ],
+    "rawLine": "| SVIP 年付 | 年付 | ¥360 | 800GB/月 | 365天 |"
+  },
+  {
+    "rawRowId": "raw-xiaoming-cloud-81",
+    "brandId": "xiaoming-cloud",
+    "brandName": "小明Cloud",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 2430,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "月付-600G",
+      "月付",
+      "¥5",
+      "600GB",
+      "每月"
+    ],
+    "rawLine": "| 月付-600G | 月付 | ¥5 | 600GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-xiaoming-cloud-82",
+    "brandId": "xiaoming-cloud",
+    "brandName": "小明Cloud",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 2431,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "月付-1500G",
+      "月付",
+      "¥7.9",
+      "1500GB",
+      "每月"
+    ],
+    "rawLine": "| 月付-1500G | 月付 | ¥7.9 | 1500GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-xiaoming-cloud-83",
+    "brandId": "xiaoming-cloud",
+    "brandName": "小明Cloud",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 2432,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "月付-3000G",
+      "月付",
+      "¥16",
+      "3000GB",
+      "每月"
+    ],
+    "rawLine": "| 月付-3000G | 月付 | ¥16 | 3000GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-xiaoming-cloud-84",
+    "brandId": "xiaoming-cloud",
+    "brandName": "小明Cloud",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 2433,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "365天-600G",
+      "1年",
+      "¥20",
+      "600GB",
+      "1年"
+    ],
+    "rawLine": "| 365天-600G | 1年 | ¥20 | 600GB | 1年 |"
+  },
+  {
+    "rawRowId": "raw-xiaoming-cloud-85",
+    "brandId": "xiaoming-cloud",
+    "brandName": "小明Cloud",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 2434,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "365天-2000G",
+      "1年",
+      "¥40",
+      "2000GB",
+      "1年"
+    ],
+    "rawLine": "| 365天-2000G | 1年 | ¥40 | 2000GB | 1年 |"
+  },
+  {
+    "rawRowId": "raw-worryfree-86",
+    "brandId": "worryfree",
+    "brandName": "无忧链接",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 2574,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "舒心链接",
+      "月付",
+      "¥19",
+      "100GB",
+      "每月"
+    ],
+    "rawLine": "| 舒心链接 | 月付 | ¥19 | 100GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-worryfree-87",
+    "brandId": "worryfree",
+    "brandName": "无忧链接",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 2575,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "省心链接",
+      "月付",
+      "¥33",
+      "200GB",
+      "每月"
+    ],
+    "rawLine": "| 省心链接 | 月付 | ¥33 | 200GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-worryfree-88",
+    "brandId": "worryfree",
+    "brandName": "无忧链接",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 2576,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "随心链接",
+      "月付",
+      "¥77",
+      "500GB",
+      "每月"
+    ],
+    "rawLine": "| 随心链接 | 月付 | ¥77 | 500GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-worryfree-89",
+    "brandId": "worryfree",
+    "brandName": "无忧链接",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 2577,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "忘忧链接",
+      "月付",
+      "¥117",
+      "1000GB",
+      "每月"
+    ],
+    "rawLine": "| 忘忧链接 | 月付 | ¥117 | 1000GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-worryfree-90",
+    "brandId": "worryfree",
+    "brandName": "无忧链接",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 2578,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "MINI链接",
+      "年付",
+      "¥79",
+      "40GB",
+      "每月"
+    ],
+    "rawLine": "| MINI链接 | 年付 | ¥79 | 40GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-worryfree-91",
+    "brandId": "worryfree",
+    "brandName": "无忧链接",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 2579,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "100G永久不限时 无忧链接",
+      "一次性付费",
+      "¥108",
+      "100GB",
+      "一次性"
+    ],
+    "rawLine": "| 100G永久不限时 无忧链接 | 一次性付费 | ¥108 | 100GB | 一次性 |"
+  },
+  {
+    "rawRowId": "raw-worryfree-92",
+    "brandId": "worryfree",
+    "brandName": "无忧链接",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 2580,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "300G永久不限时 无忧链接",
+      "一次性付费",
+      "¥298",
+      "300GB",
+      "一次性"
+    ],
+    "rawLine": "| 300G永久不限时 无忧链接 | 一次性付费 | ¥298 | 300GB | 一次性 |"
+  },
+  {
+    "rawRowId": "raw-firefly-93",
+    "brandId": "firefly",
+    "brandName": "Firefly",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 2723,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "Firefly Lite",
+      "月付",
+      "¥25",
+      "150GB",
+      "每月"
+    ],
+    "rawLine": "| Firefly Lite | 月付 | ¥25 | 150GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-firefly-94",
+    "brandId": "firefly",
+    "brandName": "Firefly",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 2724,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "Firefly Plus",
+      "月付",
+      "¥45",
+      "300GB",
+      "每月"
+    ],
+    "rawLine": "| Firefly Plus | 月付 | ¥45 | 300GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-firefly-95",
+    "brandId": "firefly",
+    "brandName": "Firefly",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 2725,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "Firefly Blaze",
+      "月付",
+      "¥85",
+      "600GB",
+      "每月"
+    ],
+    "rawLine": "| Firefly Blaze | 月付 | ¥85 | 600GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-firefly-96",
+    "brandId": "firefly",
+    "brandName": "Firefly",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 2726,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "Firefly Nova",
+      "月付",
+      "¥150",
+      "1000GB",
+      "每月"
+    ],
+    "rawLine": "| Firefly Nova | 月付 | ¥150 | 1000GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-firefly-97",
+    "brandId": "firefly",
+    "brandName": "Firefly",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 2727,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "Firefly 年付版",
+      "年付",
+      "¥96",
+      "60GB",
+      "每月"
+    ],
+    "rawLine": "| Firefly 年付版 | 年付 | ¥96 | 60GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-firefly-98",
+    "brandId": "firefly",
+    "brandName": "Firefly",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 2728,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "Firefly 不限时",
+      "一次性付费",
+      "¥100",
+      "100GB",
+      "一次性"
+    ],
+    "rawLine": "| Firefly 不限时 | 一次性付费 | ¥100 | 100GB | 一次性 |"
+  },
+  {
+    "rawRowId": "raw-firefly-99",
+    "brandId": "firefly",
+    "brandName": "Firefly",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 2762,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "Firefly Lite",
+      "季付",
+      "¥67",
+      "150G/月",
+      "每月"
+    ],
+    "rawLine": "| Firefly Lite | 季付 | ¥67 | 150G/月 | 每月 |"
+  },
+  {
+    "rawRowId": "raw-firefly-100",
+    "brandId": "firefly",
+    "brandName": "Firefly",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 2763,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "Firefly Plus",
+      "季付",
+      "¥121",
+      "300G/月",
+      "每月"
+    ],
+    "rawLine": "| Firefly Plus | 季付 | ¥121 | 300G/月 | 每月 |"
+  },
+  {
+    "rawRowId": "raw-firefly-101",
+    "brandId": "firefly",
+    "brandName": "Firefly",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 2764,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "Firefly Blaze",
+      "季付",
+      "¥229",
+      "600G/月",
+      "每月"
+    ],
+    "rawLine": "| Firefly Blaze | 季付 | ¥229 | 600G/月 | 每月 |"
+  },
+  {
+    "rawRowId": "raw-firefly-102",
+    "brandId": "firefly",
+    "brandName": "Firefly",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 2765,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "Firefly Nova",
+      "季付",
+      "¥400",
+      "1000G/月",
+      "每月"
+    ],
+    "rawLine": "| Firefly Nova | 季付 | ¥400 | 1000G/月 | 每月 |"
+  },
+  {
+    "rawRowId": "raw-firefly-103",
+    "brandId": "firefly",
+    "brandName": "Firefly",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 2766,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "Firefly Lite",
+      "半年付",
+      "¥127",
+      "150G/月",
+      "每月"
+    ],
+    "rawLine": "| Firefly Lite | 半年付 | ¥127 | 150G/月 | 每月 |"
+  },
+  {
+    "rawRowId": "raw-firefly-104",
+    "brandId": "firefly",
+    "brandName": "Firefly",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 2767,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "Firefly Plus",
+      "半年付",
+      "¥229",
+      "300G/月",
+      "每月"
+    ],
+    "rawLine": "| Firefly Plus | 半年付 | ¥229 | 300G/月 | 每月 |"
+  },
+  {
+    "rawRowId": "raw-firefly-105",
+    "brandId": "firefly",
+    "brandName": "Firefly",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 2768,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "Firefly Blaze",
+      "半年付",
+      "¥433",
+      "600G/月",
+      "每月"
+    ],
+    "rawLine": "| Firefly Blaze | 半年付 | ¥433 | 600G/月 | 每月 |"
+  },
+  {
+    "rawRowId": "raw-firefly-106",
+    "brandId": "firefly",
+    "brandName": "Firefly",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 2769,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "Firefly Nova",
+      "半年付",
+      "¥750",
+      "1000G/月",
+      "每月"
+    ],
+    "rawLine": "| Firefly Nova | 半年付 | ¥750 | 1000G/月 | 每月 |"
+  },
+  {
+    "rawRowId": "raw-firefly-107",
+    "brandId": "firefly",
+    "brandName": "Firefly",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 2770,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "Firefly Lite",
+      "年付",
+      "¥240",
+      "150G/月",
+      "每月"
+    ],
+    "rawLine": "| Firefly Lite | 年付 | ¥240 | 150G/月 | 每月 |"
+  },
+  {
+    "rawRowId": "raw-firefly-108",
+    "brandId": "firefly",
+    "brandName": "Firefly",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 2771,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "Firefly Plus",
+      "年付",
+      "¥432",
+      "300G/月",
+      "每月"
+    ],
+    "rawLine": "| Firefly Plus | 年付 | ¥432 | 300G/月 | 每月 |"
+  },
+  {
+    "rawRowId": "raw-firefly-109",
+    "brandId": "firefly",
+    "brandName": "Firefly",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 2772,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "Firefly Blaze",
+      "年付",
+      "¥816",
+      "600G/月",
+      "每月"
+    ],
+    "rawLine": "| Firefly Blaze | 年付 | ¥816 | 600G/月 | 每月 |"
+  },
+  {
+    "rawRowId": "raw-firefly-110",
+    "brandId": "firefly",
+    "brandName": "Firefly",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 2773,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "Firefly Nova",
+      "年付",
+      "¥1360",
+      "1000G/月",
+      "每月"
+    ],
+    "rawLine": "| Firefly Nova | 年付 | ¥1360 | 1000G/月 | 每月 |"
+  },
+  {
+    "rawRowId": "raw-firefly-111",
+    "brandId": "firefly",
+    "brandName": "Firefly",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 2774,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "Firefly Lite",
+      "两年付",
+      "¥420",
+      "150G/月",
+      "每月"
+    ],
+    "rawLine": "| Firefly Lite | 两年付 | ¥420 | 150G/月 | 每月 |"
+  },
+  {
+    "rawRowId": "raw-firefly-112",
+    "brandId": "firefly",
+    "brandName": "Firefly",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 2775,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "Firefly Plus",
+      "两年付",
+      "¥756",
+      "300G/月",
+      "每月"
+    ],
+    "rawLine": "| Firefly Plus | 两年付 | ¥756 | 300G/月 | 每月 |"
+  },
+  {
+    "rawRowId": "raw-firefly-113",
+    "brandId": "firefly",
+    "brandName": "Firefly",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 2776,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "Firefly Blaze",
+      "两年付",
+      "¥1428",
+      "600G/月",
+      "每月"
+    ],
+    "rawLine": "| Firefly Blaze | 两年付 | ¥1428 | 600G/月 | 每月 |"
+  },
+  {
+    "rawRowId": "raw-firefly-114",
+    "brandId": "firefly",
+    "brandName": "Firefly",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 2777,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "Firefly Nova",
+      "两年付",
+      "¥2399",
+      "1000G/月",
+      "每月"
+    ],
+    "rawLine": "| Firefly Nova | 两年付 | ¥2399 | 1000G/月 | 每月 |"
+  },
+  {
+    "rawRowId": "raw-firefly-115",
+    "brandId": "firefly",
+    "brandName": "Firefly",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 2778,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "Firefly Lite",
+      "三年付",
+      "¥540",
+      "150G/月",
+      "每月"
+    ],
+    "rawLine": "| Firefly Lite | 三年付 | ¥540 | 150G/月 | 每月 |"
+  },
+  {
+    "rawRowId": "raw-firefly-116",
+    "brandId": "firefly",
+    "brandName": "Firefly",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 2779,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "Firefly Plus",
+      "三年付",
+      "¥972",
+      "300G/月",
+      "每月"
+    ],
+    "rawLine": "| Firefly Plus | 三年付 | ¥972 | 300G/月 | 每月 |"
+  },
+  {
+    "rawRowId": "raw-firefly-117",
+    "brandId": "firefly",
+    "brandName": "Firefly",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 2780,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "Firefly Blaze",
+      "三年付",
+      "¥1836",
+      "600G/月",
+      "每月"
+    ],
+    "rawLine": "| Firefly Blaze | 三年付 | ¥1836 | 600G/月 | 每月 |"
+  },
+  {
+    "rawRowId": "raw-firefly-118",
+    "brandId": "firefly",
+    "brandName": "Firefly",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 2781,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "Firefly Nova",
+      "三年付",
+      "¥3119",
+      "1000G/月",
+      "每月"
+    ],
+    "rawLine": "| Firefly Nova | 三年付 | ¥3119 | 1000G/月 | 每月 |"
+  },
+  {
+    "rawRowId": "raw-civetnet-119",
+    "brandId": "civetnet",
+    "brandName": "灵猫网络",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 3034,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "灵猫·月付Small",
+      "月付",
+      "¥25",
+      "150GB",
+      "每月"
+    ],
+    "rawLine": "| 灵猫·月付Small | 月付 | ¥25 | 150GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-civetnet-120",
+    "brandId": "civetnet",
+    "brandName": "灵猫网络",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 3035,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "灵猫·月付Big",
+      "月付",
+      "¥45",
+      "300GB",
+      "每月"
+    ],
+    "rawLine": "| 灵猫·月付Big | 月付 | ¥45 | 300GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-civetnet-121",
+    "brandId": "civetnet",
+    "brandName": "灵猫网络",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 3036,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "灵猫·季付Big",
+      "季付",
+      "¥125",
+      "300GB",
+      "每月"
+    ],
+    "rawLine": "| 灵猫·季付Big | 季付 | ¥125 | 300GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-civetnet-122",
+    "brandId": "civetnet",
+    "brandName": "灵猫网络",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 3037,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "灵猫·年付小包",
+      "年付",
+      "¥85",
+      "45GB",
+      "每月"
+    ],
+    "rawLine": "| 灵猫·年付小包 | 年付 | ¥85 | 45GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-civetnet-123",
+    "brandId": "civetnet",
+    "brandName": "灵猫网络",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 3038,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "灵猫·年付Small",
+      "年付",
+      "¥195",
+      "150GB",
+      "每月"
+    ],
+    "rawLine": "| 灵猫·年付Small | 年付 | ¥195 | 150GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-civetnet-124",
+    "brandId": "civetnet",
+    "brandName": "灵猫网络",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 3039,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "灵猫·年付Big",
+      "年付",
+      "¥295",
+      "300GB",
+      "每月"
+    ],
+    "rawLine": "| 灵猫·年付Big | 年付 | ¥295 | 300GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-yifanyun-125",
+    "brandId": "yifanyun",
+    "brandName": "一翻云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 3171,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "轻享版",
+      "月付",
+      "¥20",
+      "150GB",
+      "每月"
+    ],
+    "rawLine": "| 轻享版 | 月付 | ¥20 | 150GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-yifanyun-126",
+    "brandId": "yifanyun",
+    "brandName": "一翻云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 3172,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "舒享版",
+      "月付",
+      "¥35",
+      "350GB",
+      "每月"
+    ],
+    "rawLine": "| 舒享版 | 月付 | ¥35 | 350GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-yifanyun-127",
+    "brandId": "yifanyun",
+    "brandName": "一翻云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 3173,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "尊享版",
+      "月付",
+      "¥55",
+      "600GB",
+      "每月"
+    ],
+    "rawLine": "| 尊享版 | 月付 | ¥55 | 600GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-yifanyun-128",
+    "brandId": "yifanyun",
+    "brandName": "一翻云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 3174,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "极致版",
+      "月付",
+      "¥95",
+      "1.2TB",
+      "每月"
+    ],
+    "rawLine": "| 极致版 | 月付 | ¥95 | 1.2TB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-yifanyun-129",
+    "brandId": "yifanyun",
+    "brandName": "一翻云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 3175,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "98¥·年付小包",
+      "年付",
+      "¥98",
+      "60GB",
+      "每月"
+    ],
+    "rawLine": "| 98¥·年付小包 | 年付 | ¥98 | 60GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-yifanyun-130",
+    "brandId": "yifanyun",
+    "brandName": "一翻云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 3176,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "轻享版·不限时包",
+      "一次性付费",
+      "¥100",
+      "100GB",
+      "一次性"
+    ],
+    "rawLine": "| 轻享版·不限时包 | 一次性付费 | ¥100 | 100GB | 一次性 |"
+  },
+  {
+    "rawRowId": "raw-yifanyun-131",
+    "brandId": "yifanyun",
+    "brandName": "一翻云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 3177,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "舒享版·不限时包",
+      "一次性付费",
+      "¥200",
+      "250GB",
+      "一次性"
+    ],
+    "rawLine": "| 舒享版·不限时包 | 一次性付费 | ¥200 | 250GB | 一次性 |"
+  },
+  {
+    "rawRowId": "raw-yifanyun-132",
+    "brandId": "yifanyun",
+    "brandName": "一翻云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 3178,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "尊享版·不限时包",
+      "一次性付费",
+      "¥400",
+      "500GB",
+      "一次性"
+    ],
+    "rawLine": "| 尊享版·不限时包 | 一次性付费 | ¥400 | 500GB | 一次性 |"
+  },
+  {
+    "rawRowId": "raw-sogoyun-133",
+    "brandId": "sogoyun",
+    "brandName": "SOGO云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 3315,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "基础版",
+      "月付",
+      "¥25",
+      "150GB",
+      "每月"
+    ],
+    "rawLine": "| 基础版 | 月付 | ¥25 | 150GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-sogoyun-134",
+    "brandId": "sogoyun",
+    "brandName": "SOGO云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 3316,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "优选版",
+      "月付",
+      "¥45",
+      "350GB",
+      "每月"
+    ],
+    "rawLine": "| 优选版 | 月付 | ¥45 | 350GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-sogoyun-135",
+    "brandId": "sogoyun",
+    "brandName": "SOGO云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 3317,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "强化版",
+      "月付",
+      "¥80",
+      "550GB",
+      "每月"
+    ],
+    "rawLine": "| 强化版 | 月付 | ¥80 | 550GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-sogoyun-136",
+    "brandId": "sogoyun",
+    "brandName": "SOGO云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 3318,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "顶配版",
+      "月付",
+      "¥150",
+      "1.1TB",
+      "每月"
+    ],
+    "rawLine": "| 顶配版 | 月付 | ¥150 | 1.1TB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-sogoyun-137",
+    "brandId": "sogoyun",
+    "brandName": "SOGO云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 3319,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "小包-年付版",
+      "年付",
+      "¥98",
+      "60GB",
+      "每月"
+    ],
+    "rawLine": "| 小包-年付版 | 年付 | ¥98 | 60GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-sogoyun-138",
+    "brandId": "sogoyun",
+    "brandName": "SOGO云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 3320,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "SOGO基础餐不限时版",
+      "一次性付费",
+      "¥120",
+      "120GB",
+      "一次性"
+    ],
+    "rawLine": "| SOGO基础餐不限时版 | 一次性付费 | ¥120 | 120GB | 一次性 |"
+  },
+  {
+    "rawRowId": "raw-sogoyun-139",
+    "brandId": "sogoyun",
+    "brandName": "SOGO云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 3321,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "SOGO优选餐不限时版",
+      "一次性付费",
+      "¥220",
+      "250GB",
+      "一次性"
+    ],
+    "rawLine": "| SOGO优选餐不限时版 | 一次性付费 | ¥220 | 250GB | 一次性 |"
+  },
+  {
+    "rawRowId": "raw-sogoyun-140",
+    "brandId": "sogoyun",
+    "brandName": "SOGO云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 3322,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "SOGO强化餐不限时版",
+      "一次性付费",
+      "¥450",
+      "500GB",
+      "一次性"
+    ],
+    "rawLine": "| SOGO强化餐不限时版 | 一次性付费 | ¥450 | 500GB | 一次性 |"
+  },
+  {
+    "rawRowId": "raw-sogoyun-141",
+    "brandId": "sogoyun",
+    "brandName": "SOGO云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 3323,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "SOGO至尊餐不限时版",
+      "一次性付费",
+      "¥850",
+      "1.0TB",
+      "一次性"
+    ],
+    "rawLine": "| SOGO至尊餐不限时版 | 一次性付费 | ¥850 | 1.0TB | 一次性 |"
+  },
+  {
+    "rawRowId": "raw-flashleap-142",
+    "brandId": "flashleap",
+    "brandName": "闪跃",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 3586,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "闪动 (Flicker)",
+      "月付",
+      "¥24",
+      "150GB",
+      "每月"
+    ],
+    "rawLine": "| 闪动 (Flicker) | 月付 | ¥24 | 150GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-flashleap-143",
+    "brandId": "flashleap",
+    "brandName": "闪跃",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 3587,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "飞跃 (Leap)",
+      "月付",
+      "¥44",
+      "300GB",
+      "每月"
+    ],
+    "rawLine": "| 飞跃 (Leap) | 月付 | ¥44 | 300GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-flashleap-144",
+    "brandId": "flashleap",
+    "brandName": "闪跃",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 3588,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "瞬移 (Teleport)",
+      "月付",
+      "¥84",
+      "600GB",
+      "每月"
+    ],
+    "rawLine": "| 瞬移 (Teleport) | 月付 | ¥84 | 600GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-flashleap-145",
+    "brandId": "flashleap",
+    "brandName": "闪跃",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 3589,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "跃迁 (Warp)",
+      "月付",
+      "¥134",
+      "1000GB",
+      "每月"
+    ],
+    "rawLine": "| 跃迁 (Warp) | 月付 | ¥134 | 1000GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-flashleap-146",
+    "brandId": "flashleap",
+    "brandName": "闪跃",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 3590,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "闪跃年付版",
+      "年付",
+      "¥96",
+      "60GB",
+      "每月"
+    ],
+    "rawLine": "| 闪跃年付版 | 年付 | ¥96 | 60GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-globalcloud-147",
+    "brandId": "globalcloud",
+    "brandName": "全球云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 3726,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "BGP 智能优化·入门方案",
+      "月付",
+      "¥20",
+      "120GB",
+      "每月"
+    ],
+    "rawLine": "| BGP 智能优化·入门方案 | 月付 | ¥20 | 120GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-globalcloud-148",
+    "brandId": "globalcloud",
+    "brandName": "全球云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 3727,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "BGP 智能优化·进阶方案",
+      "月付",
+      "¥40",
+      "300GB",
+      "每月"
+    ],
+    "rawLine": "| BGP 智能优化·进阶方案 | 月付 | ¥40 | 300GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-globalcloud-149",
+    "brandId": "globalcloud",
+    "brandName": "全球云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 3728,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "BGP 智能优化·高端方案",
+      "月付",
+      "¥100",
+      "700GB",
+      "每月"
+    ],
+    "rawLine": "| BGP 智能优化·高端方案 | 月付 | ¥100 | 700GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-globalcloud-150",
+    "brandId": "globalcloud",
+    "brandName": "全球云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 3729,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "BGP 智能优化·商业方案",
+      "月付",
+      "¥180",
+      "1500GB",
+      "每月"
+    ],
+    "rawLine": "| BGP 智能优化·商业方案 | 月付 | ¥180 | 1500GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-globalcloud-151",
+    "brandId": "globalcloud",
+    "brandName": "全球云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 3730,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "独享私人专线节点",
+      "月付",
+      "¥680",
+      "500GB",
+      "每月"
+    ],
+    "rawLine": "| 独享私人专线节点 | 月付 | ¥680 | 500GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-globalcloud-152",
+    "brandId": "globalcloud",
+    "brandName": "全球云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 3731,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "轻量版",
+      "年付",
+      "¥99",
+      "59GB",
+      "每月"
+    ],
+    "rawLine": "| 轻量版 | 年付 | ¥99 | 59GB | 每月 |"
+  },
+  {
+    "rawRowId": "raw-globalcloud-153",
+    "brandId": "globalcloud",
+    "brandName": "全球云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 3732,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "BGP 智能优化·不限时轻量包",
+      "一次性付费",
+      "¥100",
+      "100GB",
+      "一次性"
+    ],
+    "rawLine": "| BGP 智能优化·不限时轻量包 | 一次性付费 | ¥100 | 100GB | 一次性 |"
+  },
+  {
+    "rawRowId": "raw-globalcloud-154",
+    "brandId": "globalcloud",
+    "brandName": "全球云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 3733,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "BGP 智能优化·不限时标准包",
+      "一次性付费",
+      "¥360",
+      "400GB",
+      "一次性"
+    ],
+    "rawLine": "| BGP 智能优化·不限时标准包 | 一次性付费 | ¥360 | 400GB | 一次性 |"
+  },
+  {
+    "rawRowId": "raw-globalcloud-155",
+    "brandId": "globalcloud",
+    "brandName": "全球云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 3734,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "BGP 智能优化·不限时大容量包",
+      "一次性付费",
+      "¥700",
+      "800GB",
+      "一次性"
+    ],
+    "rawLine": "| BGP 智能优化·不限时大容量包 | 一次性付费 | ¥700 | 800GB | 一次性 |"
+  },
+  {
+    "rawRowId": "raw-lingdongcloud-156",
+    "brandId": "lingdongcloud",
+    "brandName": "灵动云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4637,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "灵动·拂风",
+      "月付",
+      "¥20",
+      "100G/月",
+      "每月"
+    ],
+    "rawLine": "| 灵动·拂风 | 月付 | ¥20 | 100G/月 | 每月 |"
+  },
+  {
+    "rawRowId": "raw-lingdongcloud-157",
+    "brandId": "lingdongcloud",
+    "brandName": "灵动云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4638,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "灵动·驭浪",
+      "月付",
+      "¥50",
+      "300G/月",
+      "每月"
+    ],
+    "rawLine": "| 灵动·驭浪 | 月付 | ¥50 | 300G/月 | 每月 |"
+  },
+  {
+    "rawRowId": "raw-lingdongcloud-158",
+    "brandId": "lingdongcloud",
+    "brandName": "灵动云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4639,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "灵动·破晓",
+      "月付",
+      "¥100",
+      "700G/月",
+      "每月"
+    ],
+    "rawLine": "| 灵动·破晓 | 月付 | ¥100 | 700G/月 | 每月 |"
+  },
+  {
+    "rawRowId": "raw-lingdongcloud-159",
+    "brandId": "lingdongcloud",
+    "brandName": "灵动云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4640,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "灵动·凌霄",
+      "月付",
+      "¥180",
+      "1.5T/月",
+      "每月"
+    ],
+    "rawLine": "| 灵动·凌霄 | 月付 | ¥180 | 1.5T/月 | 每月 |"
+  },
+  {
+    "rawRowId": "raw-lingdongcloud-160",
+    "brandId": "lingdongcloud",
+    "brandName": "灵动云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4641,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "灵动云·至尊私人定制",
+      "月付",
+      "¥620",
+      "每月"
+    ],
+    "rawLine": "| 灵动云·至尊私人定制 | 月付 | ¥620  | 每月 |"
+  },
+  {
+    "rawRowId": "raw-lingdongcloud-161",
+    "brandId": "lingdongcloud",
+    "brandName": "灵动云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4642,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "灵动·拂风",
+      "季付",
+      "¥57",
+      "100G/月",
+      "每月"
+    ],
+    "rawLine": "| 灵动·拂风 | 季付 | ¥57 | 100G/月 | 每月 |"
+  },
+  {
+    "rawRowId": "raw-lingdongcloud-162",
+    "brandId": "lingdongcloud",
+    "brandName": "灵动云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4643,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "灵动·驭浪",
+      "季付",
+      "¥142.5",
+      "300G/月",
+      "每月"
+    ],
+    "rawLine": "| 灵动·驭浪 | 季付 | ¥142.5 | 300G/月 | 每月 |"
+  },
+  {
+    "rawRowId": "raw-lingdongcloud-163",
+    "brandId": "lingdongcloud",
+    "brandName": "灵动云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4644,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "灵动·破晓",
+      "季付",
+      "¥285",
+      "700G/月",
+      "每月"
+    ],
+    "rawLine": "| 灵动·破晓 | 季付 | ¥285 | 700G/月 | 每月 |"
+  },
+  {
+    "rawRowId": "raw-lingdongcloud-164",
+    "brandId": "lingdongcloud",
+    "brandName": "灵动云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4645,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "灵动·凌霄",
+      "季付",
+      "¥513",
+      "1.5T/月",
+      "每月"
+    ],
+    "rawLine": "| 灵动·凌霄 | 季付 | ¥513 | 1.5T/月 | 每月 |"
+  },
+  {
+    "rawRowId": "raw-lingdongcloud-165",
+    "brandId": "lingdongcloud",
+    "brandName": "灵动云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4646,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "灵动·拂风",
+      "半年付",
+      "¥108",
+      "100G/月",
+      "每月"
+    ],
+    "rawLine": "| 灵动·拂风 | 半年付 | ¥108 | 100G/月 | 每月 |"
+  },
+  {
+    "rawRowId": "raw-lingdongcloud-166",
+    "brandId": "lingdongcloud",
+    "brandName": "灵动云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4647,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "灵动·驭浪",
+      "半年付",
+      "¥270",
+      "300G/月",
+      "每月"
+    ],
+    "rawLine": "| 灵动·驭浪 | 半年付 | ¥270 | 300G/月 | 每月 |"
+  },
+  {
+    "rawRowId": "raw-lingdongcloud-167",
+    "brandId": "lingdongcloud",
+    "brandName": "灵动云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4648,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "灵动·破晓",
+      "半年付",
+      "¥540",
+      "700G/月",
+      "每月"
+    ],
+    "rawLine": "| 灵动·破晓 | 半年付 | ¥540 | 700G/月 | 每月 |"
+  },
+  {
+    "rawRowId": "raw-lingdongcloud-168",
+    "brandId": "lingdongcloud",
+    "brandName": "灵动云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4649,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "灵动·凌霄",
+      "半年付",
+      "¥972",
+      "1.5T/月",
+      "每月"
+    ],
+    "rawLine": "| 灵动·凌霄 | 半年付 | ¥972 | 1.5T/月 | 每月 |"
+  },
+  {
+    "rawRowId": "raw-lingdongcloud-169",
+    "brandId": "lingdongcloud",
+    "brandName": "灵动云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4650,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "灵动·拂风",
+      "年付",
+      "¥204",
+      "100G/月",
+      "每月"
+    ],
+    "rawLine": "| 灵动·拂风 | 年付 | ¥204 | 100G/月 | 每月 |"
+  },
+  {
+    "rawRowId": "raw-lingdongcloud-170",
+    "brandId": "lingdongcloud",
+    "brandName": "灵动云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4651,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "灵动·驭浪",
+      "年付",
+      "¥510",
+      "300G/月",
+      "每月"
+    ],
+    "rawLine": "| 灵动·驭浪 | 年付 | ¥510 | 300G/月 | 每月 |"
+  },
+  {
+    "rawRowId": "raw-lingdongcloud-171",
+    "brandId": "lingdongcloud",
+    "brandName": "灵动云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4652,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "灵动·破晓",
+      "年付",
+      "¥1020",
+      "700G/月",
+      "每月"
+    ],
+    "rawLine": "| 灵动·破晓 | 年付 | ¥1020 | 700G/月 | 每月 |"
+  },
+  {
+    "rawRowId": "raw-lingdongcloud-172",
+    "brandId": "lingdongcloud",
+    "brandName": "灵动云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4653,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "灵动·凌霄",
+      "年付",
+      "¥1836",
+      "1.5T/月",
+      "每月"
+    ],
+    "rawLine": "| 灵动·凌霄 | 年付 | ¥1836 | 1.5T/月 | 每月 |"
+  },
+  {
+    "rawRowId": "raw-lingdongcloud-173",
+    "brandId": "lingdongcloud",
+    "brandName": "灵动云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4654,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "灵动·穿云",
+      "年付",
+      "¥99",
+      "70G/月",
+      "每月"
+    ],
+    "rawLine": "| 灵动·穿云 | 年付 | ¥99 | 70G/月 | 每月 |"
+  },
+  {
+    "rawRowId": "raw-lingdongcloud-174",
+    "brandId": "lingdongcloud",
+    "brandName": "灵动云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4655,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "灵动·拂风",
+      "两年付",
+      "¥384",
+      "100G/月",
+      "每月"
+    ],
+    "rawLine": "| 灵动·拂风 | 两年付 | ¥384 | 100G/月 | 每月 |"
+  },
+  {
+    "rawRowId": "raw-lingdongcloud-175",
+    "brandId": "lingdongcloud",
+    "brandName": "灵动云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4656,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "灵动·驭浪",
+      "两年付",
+      "¥960",
+      "300G/月",
+      "每月"
+    ],
+    "rawLine": "| 灵动·驭浪 | 两年付 | ¥960 | 300G/月 | 每月 |"
+  },
+  {
+    "rawRowId": "raw-lingdongcloud-176",
+    "brandId": "lingdongcloud",
+    "brandName": "灵动云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4657,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "灵动·破晓",
+      "两年付",
+      "¥1920",
+      "700G/月",
+      "每月"
+    ],
+    "rawLine": "| 灵动·破晓 | 两年付 | ¥1920 | 700G/月 | 每月 |"
+  },
+  {
+    "rawRowId": "raw-lingdongcloud-177",
+    "brandId": "lingdongcloud",
+    "brandName": "灵动云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4658,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "灵动·凌霄",
+      "两年付",
+      "¥3456",
+      "1.5T/月",
+      "每月"
+    ],
+    "rawLine": "| 灵动·凌霄 | 两年付 | ¥3456 | 1.5T/月 | 每月 |"
+  },
+  {
+    "rawRowId": "raw-lingdongcloud-178",
+    "brandId": "lingdongcloud",
+    "brandName": "灵动云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4659,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "灵动·拂风",
+      "三年付",
+      "¥540",
+      "100G/月",
+      "每月"
+    ],
+    "rawLine": "| 灵动·拂风 | 三年付 | ¥540 | 100G/月 | 每月 |"
+  },
+  {
+    "rawRowId": "raw-lingdongcloud-179",
+    "brandId": "lingdongcloud",
+    "brandName": "灵动云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4660,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "灵动·驭浪",
+      "三年付",
+      "¥1350",
+      "300G/月",
+      "每月"
+    ],
+    "rawLine": "| 灵动·驭浪 | 三年付 | ¥1350 | 300G/月 | 每月 |"
+  },
+  {
+    "rawRowId": "raw-lingdongcloud-180",
+    "brandId": "lingdongcloud",
+    "brandName": "灵动云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4661,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "灵动·破晓",
+      "三年付",
+      "¥2700",
+      "700G/月",
+      "每月"
+    ],
+    "rawLine": "| 灵动·破晓 | 三年付 | ¥2700 | 700G/月 | 每月 |"
+  },
+  {
+    "rawRowId": "raw-lingdongcloud-181",
+    "brandId": "lingdongcloud",
+    "brandName": "灵动云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4662,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "灵动·凌霄",
+      "三年付",
+      "¥4860",
+      "1.5T/月",
+      "每月"
+    ],
+    "rawLine": "| 灵动·凌霄 | 三年付 | ¥4860 | 1.5T/月 | 每月 |"
+  },
+  {
+    "rawRowId": "raw-lingdongcloud-182",
+    "brandId": "lingdongcloud",
+    "brandName": "灵动云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4663,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "灵动·闲云（小流量包）",
+      "一次性付费",
+      "¥199",
+      "150G",
+      "一次性（套餐内流量总额）"
+    ],
+    "rawLine": "| 灵动·闲云（小流量包） | 一次性付费 | ¥199 | 150G | 一次性（套餐内流量总额） |"
+  },
+  {
+    "rawRowId": "raw-lingdongcloud-183",
+    "brandId": "lingdongcloud",
+    "brandName": "灵动云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4664,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "灵动·惊云（标准流量包）",
+      "一次性付费",
+      "¥499",
+      "400G",
+      "一次性（套餐内流量总额）"
+    ],
+    "rawLine": "| 灵动·惊云（标准流量包） | 一次性付费 | ¥499 | 400G | 一次性（套餐内流量总额） |"
+  },
+  {
+    "rawRowId": "raw-lingdongcloud-184",
+    "brandId": "lingdongcloud",
+    "brandName": "灵动云",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4665,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "灵动·飞云（精英流量包）",
+      "一次性付费",
+      "¥899",
+      "800G",
+      "一次性（套餐内流量总额）"
+    ],
+    "rawLine": "| 灵动·飞云（精英流量包） | 一次性付费 | ¥899 | 800G | 一次性（套餐内流量总额） |"
+  },
+  {
+    "rawRowId": "raw-wavenet-185",
+    "brandId": "wavenet",
+    "brandName": "浪网",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4798,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "浪网 高端",
+      "月付",
+      "¥120",
+      "800G",
+      "每月"
+    ],
+    "rawLine": "| 浪网 高端 | 月付 | ¥120 | 800G | 每月 |"
+  },
+  {
+    "rawRowId": "raw-wavenet-186",
+    "brandId": "wavenet",
+    "brandName": "浪网",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4799,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "浪网 商业",
+      "月付",
+      "¥200",
+      "2000G",
+      "每月"
+    ],
+    "rawLine": "| 浪网 商业 | 月付 | ¥200 | 2000G | 每月 |"
+  },
+  {
+    "rawRowId": "raw-wavenet-187",
+    "brandId": "wavenet",
+    "brandName": "浪网",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4800,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "浪网 定制线路包",
+      "月付",
+      "¥640",
+      "500G",
+      "每月"
+    ],
+    "rawLine": "| 浪网 定制线路包 | 月付 | ¥640 | 500G | 每月 |"
+  },
+  {
+    "rawRowId": "raw-wavenet-188",
+    "brandId": "wavenet",
+    "brandName": "浪网",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4801,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "浪网 进阶",
+      "月付",
+      "¥70",
+      "450G",
+      "每月"
+    ],
+    "rawLine": "| 浪网 进阶 | 月付 | ¥70 | 450G | 每月 |"
+  },
+  {
+    "rawRowId": "raw-wavenet-189",
+    "brandId": "wavenet",
+    "brandName": "浪网",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4802,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "浪网 入门",
+      "月付",
+      "¥30",
+      "",
+      "每月"
+    ],
+    "rawLine": "| 浪网 入门 | 月付 | ¥30 |  | 每月 |"
+  },
+  {
+    "rawRowId": "raw-wavenet-190",
+    "brandId": "wavenet",
+    "brandName": "浪网",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4803,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "浪网 高端",
+      "季付",
+      "¥342",
+      "800G",
+      "每月"
+    ],
+    "rawLine": "| 浪网 高端 | 季付 | ¥342 | 800G | 每月 |"
+  },
+  {
+    "rawRowId": "raw-wavenet-191",
+    "brandId": "wavenet",
+    "brandName": "浪网",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4804,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "浪网 商业",
+      "季付",
+      "¥570",
+      "2000G",
+      "每月"
+    ],
+    "rawLine": "| 浪网 商业 | 季付 | ¥570 | 2000G | 每月 |"
+  },
+  {
+    "rawRowId": "raw-wavenet-192",
+    "brandId": "wavenet",
+    "brandName": "浪网",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4805,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "浪网 进阶",
+      "季付",
+      "¥199.5",
+      "450G",
+      "每月"
+    ],
+    "rawLine": "| 浪网 进阶 | 季付 | ¥199.5 | 450G | 每月 |"
+  },
+  {
+    "rawRowId": "raw-wavenet-193",
+    "brandId": "wavenet",
+    "brandName": "浪网",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4806,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "浪网 入门",
+      "季付",
+      "¥85.5",
+      "每月"
+    ],
+    "rawLine": "| 浪网 入门 | 季付 | ¥85.5 | 每月 |"
+  },
+  {
+    "rawRowId": "raw-wavenet-194",
+    "brandId": "wavenet",
+    "brandName": "浪网",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4807,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "浪网 高端",
+      "半年付",
+      "¥648",
+      "800G",
+      "每月"
+    ],
+    "rawLine": "| 浪网 高端 | 半年付 | ¥648 | 800G | 每月 |"
+  },
+  {
+    "rawRowId": "raw-wavenet-195",
+    "brandId": "wavenet",
+    "brandName": "浪网",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4808,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "浪网 商业",
+      "半年付",
+      "¥1080",
+      "2000G",
+      "每月"
+    ],
+    "rawLine": "| 浪网 商业 | 半年付 | ¥1080 | 2000G | 每月 |"
+  },
+  {
+    "rawRowId": "raw-wavenet-196",
+    "brandId": "wavenet",
+    "brandName": "浪网",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4809,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "浪网 进阶",
+      "半年付",
+      "¥378",
+      "450G",
+      "每月"
+    ],
+    "rawLine": "| 浪网 进阶 | 半年付 | ¥378 | 450G | 每月 |"
+  },
+  {
+    "rawRowId": "raw-wavenet-197",
+    "brandId": "wavenet",
+    "brandName": "浪网",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4810,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "浪网 入门",
+      "半年付",
+      "¥162",
+      "每月"
+    ],
+    "rawLine": "| 浪网 入门 | 半年付 | ¥162  | 每月 |"
+  },
+  {
+    "rawRowId": "raw-wavenet-198",
+    "brandId": "wavenet",
+    "brandName": "浪网",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4811,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "浪网 高端",
+      "年付",
+      "¥1224",
+      "800G",
+      "每月"
+    ],
+    "rawLine": "| 浪网 高端 | 年付 | ¥1224 | 800G | 每月 |"
+  },
+  {
+    "rawRowId": "raw-wavenet-199",
+    "brandId": "wavenet",
+    "brandName": "浪网",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4812,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "浪网 商业",
+      "年付",
+      "¥2040",
+      "2000G",
+      "每月"
+    ],
+    "rawLine": "| 浪网 商业 | 年付 | ¥2040 | 2000G | 每月 |"
+  },
+  {
+    "rawRowId": "raw-wavenet-200",
+    "brandId": "wavenet",
+    "brandName": "浪网",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4813,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "浪网 年付标准",
+      "年付",
+      "¥119",
+      "80G",
+      "每月"
+    ],
+    "rawLine": "| 浪网 年付标准 | 年付 | ¥119 | 80G | 每月 |"
+  },
+  {
+    "rawRowId": "raw-wavenet-201",
+    "brandId": "wavenet",
+    "brandName": "浪网",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4814,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "浪网 进阶",
+      "年付",
+      "¥714",
+      "450G",
+      "每月"
+    ],
+    "rawLine": "| 浪网 进阶 | 年付 | ¥714 | 450G | 每月 |"
+  },
+  {
+    "rawRowId": "raw-wavenet-202",
+    "brandId": "wavenet",
+    "brandName": "浪网",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4815,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "浪网 入门",
+      "年付",
+      "¥306",
+      "每月"
+    ],
+    "rawLine": "| 浪网 入门 | 年付 | ¥306  | 每月 |"
+  },
+  {
+    "rawRowId": "raw-wavenet-203",
+    "brandId": "wavenet",
+    "brandName": "浪网",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4816,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "浪网 高端",
+      "两年付",
+      "¥2304",
+      "800G",
+      "每月"
+    ],
+    "rawLine": "| 浪网 高端 | 两年付 | ¥2304 | 800G | 每月 |"
+  },
+  {
+    "rawRowId": "raw-wavenet-204",
+    "brandId": "wavenet",
+    "brandName": "浪网",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4817,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "浪网 商业",
+      "两年付",
+      "¥3840",
+      "2000G",
+      "每月"
+    ],
+    "rawLine": "| 浪网 商业 | 两年付 | ¥3840 | 2000G | 每月 |"
+  },
+  {
+    "rawRowId": "raw-wavenet-205",
+    "brandId": "wavenet",
+    "brandName": "浪网",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4818,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "浪网 进阶",
+      "两年付",
+      "¥1344",
+      "450G",
+      "每月"
+    ],
+    "rawLine": "| 浪网 进阶 | 两年付 | ¥1344 | 450G | 每月 |"
+  },
+  {
+    "rawRowId": "raw-wavenet-206",
+    "brandId": "wavenet",
+    "brandName": "浪网",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4819,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "浪网 入门",
+      "两年付",
+      "¥576",
+      "每月"
+    ],
+    "rawLine": "| 浪网 入门 | 两年付 | ¥576 | 每月 |"
+  },
+  {
+    "rawRowId": "raw-wavenet-207",
+    "brandId": "wavenet",
+    "brandName": "浪网",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4820,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "浪网 高端",
+      "三年付",
+      "¥3240",
+      "800G",
+      "每月"
+    ],
+    "rawLine": "| 浪网 高端 | 三年付 | ¥3240 | 800G | 每月 |"
+  },
+  {
+    "rawRowId": "raw-wavenet-208",
+    "brandId": "wavenet",
+    "brandName": "浪网",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4821,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "浪网 商业",
+      "三年付",
+      "¥5400",
+      "2000G",
+      "每月"
+    ],
+    "rawLine": "| 浪网 商业 | 三年付 | ¥5400 | 2000G | 每月 |"
+  },
+  {
+    "rawRowId": "raw-wavenet-209",
+    "brandId": "wavenet",
+    "brandName": "浪网",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4822,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "浪网 进阶",
+      "三年付",
+      "¥1890",
+      "450G",
+      "每月"
+    ],
+    "rawLine": "| 浪网 进阶 | 三年付 | ¥1890 | 450G | 每月 |"
+  },
+  {
+    "rawRowId": "raw-wavenet-210",
+    "brandId": "wavenet",
+    "brandName": "浪网",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4823,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "浪网 入门",
+      "三年付",
+      "¥810",
+      "每月"
+    ],
+    "rawLine": "| 浪网 入门 | 三年付 | ¥810 | 每月 |"
+  },
+  {
+    "rawRowId": "raw-wavenet-211",
+    "brandId": "wavenet",
+    "brandName": "浪网",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4824,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "浪网 小流量包",
+      "一次性付费",
+      "¥239",
+      "180G",
+      "一次性（套餐内流量总额）"
+    ],
+    "rawLine": "| 浪网 小流量包 | 一次性付费 | ¥239 | 180G | 一次性（套餐内流量总额） |"
+  },
+  {
+    "rawRowId": "raw-wavenet-212",
+    "brandId": "wavenet",
+    "brandName": "浪网",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4825,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "浪网 标准流量包",
+      "一次性付费",
+      "¥569",
+      "450G",
+      "一次性（套餐内流量总额）"
+    ],
+    "rawLine": "| 浪网 标准流量包 | 一次性付费 | ¥569 | 450G | 一次性（套餐内流量总额） |"
+  },
+  {
+    "rawRowId": "raw-wavenet-213",
+    "brandId": "wavenet",
+    "brandName": "浪网",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4826,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "浪网 精英流量包",
+      "一次性付费",
+      "¥1099",
+      "900G",
+      "一次性（套餐内流量总额）"
+    ],
+    "rawLine": "| 浪网 精英流量包 | 一次性付费 | ¥1099 | 900G | 一次性（套餐内流量总额） |"
+  },
+  {
+    "rawRowId": "raw-edgenova-214",
+    "brandId": "edgenova",
+    "brandName": "边缘节点",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4958,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "限时月付",
+      "月付",
+      "¥15",
+      "72G",
+      "每月"
+    ],
+    "rawLine": "| 限时月付 | 月付 | ¥15 | 72G | 每月 |"
+  },
+  {
+    "rawRowId": "raw-edgenova-215",
+    "brandId": "edgenova",
+    "brandName": "边缘节点",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4959,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "极界·标准",
+      "月付",
+      "¥25",
+      "120G",
+      "每月"
+    ],
+    "rawLine": "| 极界·标准 | 月付 | ¥25 | 120G | 每月 |"
+  },
+  {
+    "rawRowId": "raw-edgenova-216",
+    "brandId": "edgenova",
+    "brandName": "边缘节点",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4960,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "极界·进阶",
+      "月付",
+      "¥50",
+      "250G",
+      "每月"
+    ],
+    "rawLine": "| 极界·进阶 | 月付 | ¥50 | 250G | 每月 |"
+  },
+  {
+    "rawRowId": "raw-edgenova-217",
+    "brandId": "edgenova",
+    "brandName": "边缘节点",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4961,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "极界·高级",
+      "月付",
+      "¥100",
+      "500G",
+      "每月"
+    ],
+    "rawLine": "| 极界·高级 | 月付 | ¥100 | 500G | 每月 |"
+  },
+  {
+    "rawRowId": "raw-edgenova-218",
+    "brandId": "edgenova",
+    "brandName": "边缘节点",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4962,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "极界·极限",
+      "月付",
+      "¥200",
+      "1000G",
+      "每月"
+    ],
+    "rawLine": "| 极界·极限 | 月付 | ¥200 | 1000G | 每月 |"
+  },
+  {
+    "rawRowId": "raw-edgenova-219",
+    "brandId": "edgenova",
+    "brandName": "边缘节点",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4963,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "极界·标准",
+      "季付",
+      "¥70",
+      "120G",
+      "每月"
+    ],
+    "rawLine": "| 极界·标准 | 季付 | ¥70 | 120G | 每月 |"
+  },
+  {
+    "rawRowId": "raw-edgenova-220",
+    "brandId": "edgenova",
+    "brandName": "边缘节点",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4964,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "极界·进阶",
+      "季付",
+      "¥145",
+      "250G",
+      "每月"
+    ],
+    "rawLine": "| 极界·进阶 | 季付 | ¥145 | 250G | 每月 |"
+  },
+  {
+    "rawRowId": "raw-edgenova-221",
+    "brandId": "edgenova",
+    "brandName": "边缘节点",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4965,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "极界·高级",
+      "季付",
+      "¥290",
+      "500G",
+      "每月"
+    ],
+    "rawLine": "| 极界·高级 | 季付 | ¥290 | 500G | 每月 |"
+  },
+  {
+    "rawRowId": "raw-edgenova-222",
+    "brandId": "edgenova",
+    "brandName": "边缘节点",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4966,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "极界·极限",
+      "季付",
+      "¥580",
+      "1000G",
+      "每月"
+    ],
+    "rawLine": "| 极界·极限 | 季付 | ¥580 | 1000G | 每月 |"
+  },
+  {
+    "rawRowId": "raw-edgenova-223",
+    "brandId": "edgenova",
+    "brandName": "边缘节点",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4967,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "极界·标准",
+      "半年付",
+      "¥130",
+      "120G",
+      "每月"
+    ],
+    "rawLine": "| 极界·标准 | 半年付 | ¥130 | 120G | 每月 |"
+  },
+  {
+    "rawRowId": "raw-edgenova-224",
+    "brandId": "edgenova",
+    "brandName": "边缘节点",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4968,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "极界·进阶",
+      "半年付",
+      "¥280",
+      "250G",
+      "每月"
+    ],
+    "rawLine": "| 极界·进阶 | 半年付 | ¥280 | 250G | 每月 |"
+  },
+  {
+    "rawRowId": "raw-edgenova-225",
+    "brandId": "edgenova",
+    "brandName": "边缘节点",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4969,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "极界·高级",
+      "半年付",
+      "¥580",
+      "500G",
+      "每月"
+    ],
+    "rawLine": "| 极界·高级 | 半年付 | ¥580 | 500G | 每月 |"
+  },
+  {
+    "rawRowId": "raw-edgenova-226",
+    "brandId": "edgenova",
+    "brandName": "边缘节点",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4970,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "极界·极限",
+      "半年付",
+      "¥1150",
+      "1000G",
+      "每月"
+    ],
+    "rawLine": "| 极界·极限 | 半年付 | ¥1150 | 1000G | 每月 |"
+  },
+  {
+    "rawRowId": "raw-edgenova-227",
+    "brandId": "edgenova",
+    "brandName": "边缘节点",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4971,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "限时年付",
+      "年付",
+      "¥108",
+      "45G",
+      "每月"
+    ],
+    "rawLine": "| 限时年付 | 年付 | ¥108 | 45G | 每月 |"
+  },
+  {
+    "rawRowId": "raw-edgenova-228",
+    "brandId": "edgenova",
+    "brandName": "边缘节点",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4972,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "极界·标准",
+      "年付",
+      "¥270",
+      "120G",
+      "每月"
+    ],
+    "rawLine": "| 极界·标准 | 年付 | ¥270 | 120G | 每月 |"
+  },
+  {
+    "rawRowId": "raw-edgenova-229",
+    "brandId": "edgenova",
+    "brandName": "边缘节点",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4973,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "极界·进阶",
+      "年付",
+      "¥570",
+      "250G",
+      "每月"
+    ],
+    "rawLine": "| 极界·进阶 | 年付 | ¥570 | 250G | 每月 |"
+  },
+  {
+    "rawRowId": "raw-edgenova-230",
+    "brandId": "edgenova",
+    "brandName": "边缘节点",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4974,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "极界·高级",
+      "年付",
+      "¥1100",
+      "500G",
+      "每月"
+    ],
+    "rawLine": "| 极界·高级 | 年付 | ¥1100 | 500G | 每月 |"
+  },
+  {
+    "rawRowId": "raw-edgenova-231",
+    "brandId": "edgenova",
+    "brandName": "边缘节点",
+    "sourceFile": "private-source/kb-txt/推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+    "sourceLine": 4975,
+    "headers": [
+      "套餐名称",
+      "计费方式",
+      "价格（CNY）",
+      "流量",
+      "流量周期"
+    ],
+    "cells": [
+      "极界·极限",
+      "年付",
+      "¥2300",
+      "1000G",
+      "每月"
+    ],
+    "rawLine": "| 极界·极限 | 年付 | ¥2300 | 1000G | 每月 |"
+  }
+]

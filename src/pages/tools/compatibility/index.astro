@@ -1,0 +1,146 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import ToolMethodBox from '../../../components/ToolMethodBox.astro';
+import { getClients, getCompatibility, formatDataStatusZh } from '../../../lib/data';
+
+const clients = getClients();
+const matrix = getCompatibility().filter((m) => !m.isHistorical);
+---
+
+<BaseLayout
+  title="代理客户端与机场订阅兼容查询工具 - 机场选择 JichangChoice"
+  description="按 Windows、Android、iOS、macOS、Linux、OpenWrt 六大平台筛选 28 款代理客户端，并交叉核查 30 家机场的 Clash、Shadowrocket 与自研客户端兼容状态。"
+  canonicalPath="/tools/compatibility/"
+  pageType="WebApplication"
+  breadcrumbs={[{ name: '首页', href: '/' }, { name: '全部工具', href: '/tools/' }, { name: '客户端兼容查询', href: '/tools/compatibility/' }]}
+>
+  <section class="section" style="padding-top:28px;">
+    <div class="container">
+      <nav class="breadcrumbs"><a href="/">首页</a><span>/</span><a href="/tools/">工具</a><span>/</span><span>客户端兼容查询</span></nav>
+      <div class="section-head">
+        <div>
+          <div class="section-eyebrow">核心工具 09 · 28 款软件 × 30 家品牌矩阵</div>
+          <h1 class="section-title" style="font-size:clamp(26px,3.2vw,38px);">客户端与订阅格式兼容查询</h1>
+          <p class="section-sub">先按操作系统筛选合适的第三方开源/商业客户端，再核查目标机场是否明确支持该订阅格式。</p>
+        </div>
+        <a href="/clients/" class="btn btn-secondary">查看全部 28 款客户端档案</a>
+      </div>
+
+      <div class="card" style="margin-bottom:20px;">
+        <div class="grid-3">
+          <div class="field">
+            <label for="cp-os">按操作系统筛选客户端</label>
+            <select id="cp-os">
+              <option value="all" selected>全部平台（28 款）</option>
+              <option value="windows">Windows</option>
+              <option value="android">Android</option>
+              <option value="ios">iOS / iPadOS</option>
+              <option value="macos">macOS</option>
+              <option value="linux">Linux</option>
+              <option value="openwrt">OpenWrt 路由器</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="cp-brand">搜索品牌兼容状态</label>
+            <input id="cp-brand" type="text" placeholder="输入品牌名，例如 光速云、暮光加速、快狸" />
+          </div>
+          <div class="field" style="justify-content:flex-end;">
+            <button type="button" id="cp-reset" class="btn btn-secondary">重置筛选</button>
+          </div>
+        </div>
+      </div>
+
+      <h2 style="font-size:20px;margin:0 0 12px;">一、按平台匹配的客户端清单</h2>
+      <div class="table-wrap" style="margin-bottom:28px;">
+        <table>
+          <thead>
+            <tr>
+              <th>客户端</th>
+              <th>适用平台</th>
+              <th>核心 / 内核</th>
+              <th>常见订阅格式</th>
+              <th>档案入口</th>
+            </tr>
+          </thead>
+          <tbody id="cp-clients-tbody">
+            {clients.map((c) => (
+              <tr data-platforms={c.platforms.join(',')}>
+                <td><strong>{c.name}</strong></td>
+                <td>{c.platformsRaw}</td>
+                <td>{c.core}</td>
+                <td>{c.subscriptionFormats.join(' / ')}</td>
+                <td><a href={c.canonicalUrl}>查看档案 →</a></td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <h2 style="font-size:20px;margin:0 0 12px;">二、品牌订阅兼容证据矩阵（缺失证据严格标为待确认）</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>品牌</th>
+              <th>Clash / Mihomo</th>
+              <th>Shadowrocket</th>
+              <th>官方自研客户端</th>
+              <th>原始资料备注</th>
+            </tr>
+          </thead>
+          <tbody id="cp-brands-tbody">
+            {matrix.map((m) => (
+              <tr data-name={m.brandName.toLowerCase()}>
+                <td><a href={`/brands/${m.brandId}/`}><strong>{m.brandName}</strong></a></td>
+                <td><span class:list={['badge', m.clash === 'supported' ? 'badge-match' : 'badge-unknown']}>{formatDataStatusZh(m.clash)}</span></td>
+                <td><span class:list={['badge', m.shadowrocket === 'supported' ? 'badge-match' : 'badge-unknown']}>{formatDataStatusZh(m.shadowrocket)}</span></td>
+                <td><span class:list={['badge', m.proprietary === 'supported' ? 'badge-blue' : 'badge-unknown']}>{formatDataStatusZh(m.proprietary)}</span></td>
+                <td style="font-size:13px;color:var(--jc-muted);">{m.notes}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <ToolMethodBox
+        formula="兼容查询严格分离“客户端软件自身支持平台/格式”与“机场套餐是否开放对应第三方订阅”。原始资料未写明支持的品牌一律标为待确认，仅在特定一次性档开放的标为仅限特定套餐。"
+        inputs="目标操作系统（Windows / Android / iOS / macOS / Linux / OpenWrt）与待核查的品牌名称关键词。"
+        limits="客户端软件授权（如 iOS 商店买断）与机场订阅费用彼此独立；本站仅链接官方仓库或正规商店，不提供来源不明的安装包或共享账号。"
+        relatedLinks={[
+          { label: 'Clash / Mihomo 专区', href: '/clash/' },
+          { label: '订阅格式与教程', href: '/subscriptions/' },
+          { label: 'Windows 客户端', href: '/clients/windows/' },
+          { label: 'macOS 客户端', href: '/clients/macos/' },
+          { label: 'Linux 客户端', href: '/clients/linux/' },
+          { label: 'OpenWrt 路由器', href: '/clients/openwrt/' },
+        ]}
+      />
+    </div>
+  </section>
+</BaseLayout>
+
+<script>
+  const osSel = document.getElementById('cp-os') as HTMLSelectElement | null;
+  const brandIn = document.getElementById('cp-brand') as HTMLInputElement | null;
+  const resetBtn = document.getElementById('cp-reset');
+
+  function apply() {
+    const os = osSel?.value || 'all';
+    document.querySelectorAll('#cp-clients-tbody tr').forEach((tr) => {
+      const ps = (tr.getAttribute('data-platforms') || '').split(',');
+      (tr as HTMLElement).style.display = os === 'all' || ps.includes(os) ? '' : 'none';
+    });
+    const q = (brandIn?.value || '').trim().toLowerCase();
+    document.querySelectorAll('#cp-brands-tbody tr').forEach((tr) => {
+      const n = tr.getAttribute('data-name') || '';
+      (tr as HTMLElement).style.display = !q || n.includes(q) ? '' : 'none';
+    });
+  }
+  osSel?.addEventListener('change', apply);
+  brandIn?.addEventListener('input', apply);
+  resetBtn?.addEventListener('click', () => {
+    if (osSel) osSel.value = 'all';
+    if (brandIn) brandIn.value = '';
+    apply();
+  });
+</script>

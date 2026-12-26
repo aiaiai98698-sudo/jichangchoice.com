@@ -1,0 +1,60 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getBreakEvenResearch, getEvidence, getDataStatus } from '../../lib/data';
+
+const be = getBreakEvenResearch();
+const evidence = getEvidence();
+const status = getDataStatus();
+---
+
+<BaseLayout
+  title="选择实验室：原创消费研究与实测证据中心 - 机场选择 JichangChoice"
+  description="机场选择原创研究实验室：汇总付款周期临界点可复算研究、一次性流量寿命模型、24 张实测证据档案与长期观测计划，绝不伪造趋势与排名。"
+  canonicalPath="/research/"
+  pageType="CollectionPage"
+  breadcrumbs={[{ name: '首页', href: '/' }, { name: '原创研究实验室', href: '/research/' }]}
+>
+  <section class="section section-lab" style="padding-top:34px;">
+    <div class="container">
+      <nav class="breadcrumbs" style="color:#9BB3FF;"><a href="/" style="color:#9BB3FF;">首页</a><span>/</span><span>选择实验室</span></nav>
+      <div class="section-eyebrow">CHOICE LAB · 可复算研究与实测治理</div>
+      <h1 class="section-title" style="color:#fff;font-size:clamp(28px,3.6vw,42px);">机场选择原创研究实验室</h1>
+      <p class="section-sub">
+        所有研究均公开公式、输入数据、排除规则与统计局限。无连续多日实测样本前，绝不绘制伪造的 28 天或 365 天历史延迟趋势图。
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid-3">
+        <a href="/research/monthly-vs-annual/" class="card" style="display:block;text-decoration:none;color:inherit;">
+          <span class="badge badge-lime" style="margin-bottom:10px;">S++ 旗舰研究 01</span>
+          <h2 style="font-size:20px;margin:0 0 8px;color:var(--jc-ink);">用几个月，年付才划算？付款周期临界点研究</h2>
+          <p>覆盖 {be.samplesCount} 组首批双周期样本与 5 组一次性流量寿命复算案例，提供公开脚本与计算器。</p>
+        </a>
+        <a href="/evidence/" class="card" style="display:block;text-decoration:none;color:inherit;">
+          <span class="badge badge-match" style="margin-bottom:10px;">原始证据库</span>
+          <h2 style="font-size:20px;margin:0 0 8px;color:var(--jc-ink);">24 张节点测速与流媒体/AI 检测快照</h2>
+          <p>收录 {evidence.length} 张单次实测原图，完整保留 0B 与异常延迟节点及局限说明。</p>
+        </a>
+        <a href="/methodology/" class="card" style="display:block;text-decoration:none;color:inherit;">
+          <span class="badge badge-blue" style="margin-bottom:10px;">方法论与口径</span>
+          <h2 style="font-size:20px;margin:0 0 8px;color:var(--jc-ink);">三态筛选算法、复算公式与长期观测规划</h2>
+          <p>查阅 28/90/365 天规划边界（当前长期趋势状态：未运行）、{status.counts.conflicts} 项冲突处理原则与数据分类定义。</p>
+        </a>
+      </div>
+      <div class="card" style="margin-top:28px;background:#FAFBFD;">
+        <h2 style="font-size:19px;margin:0 0 10px;">研究复算治理、证据隔离与长期观测规划</h2>
+        <div class="grid-2">
+          <p style="font-size:14.5px;color:var(--jc-ink);margin:0;line-height:1.78;">
+            机场选择选择实验室坚持三项硬原则：第一，每项核心研究必须同时公开数学公式、输入口径、排除规则与可运行复算脚本，读者随时可以打开交互工具填入自己的价格与月耗独立验证；第二，24 张实测与解锁原图均完整保留 0B、超时、失败与非晚高峰样本标注，绝不靠删减异常节点制造美化榜单；第三，商业推荐位与客观筛选、比较和临界点研究完全解耦。
+          </p>
+          <p style="font-size:14.5px;color:var(--jc-muted);margin:0;line-height:1.78;">
+            关于长期观测计划：28 天基础记录、90 天中期追踪与 365 天历史趋势分析目前属于采集框架规划状态（无连续多日自有实测序列，诚实标记为未运行）。你也可以直接进入<a href="/guide/choosing-an-airport/">完整选购指南</a>、<a href="/plans/">套餐横向比较</a>、<a href="/routes/">网络线路研究</a>、<a href="/risks/">避坑与风险审计</a>或<a href="/brands/guangsuyun/">光速云深度研究</a>交叉核对结论。所有复算脚本、样本数据与方法口径均随源码透明公开，支持读者在本地独立复现与核验。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

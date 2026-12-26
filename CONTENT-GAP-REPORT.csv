@@ -1,0 +1,4 @@
+gapId,topic,canonicalURL,priority,reason,recommendedAction
+gap-01,品牌深度评测增量,/brands/,P1,全部24核心导航专题已达S++/S+，下一波优先对排名前15活跃品牌补齐深度场景对比,四波品牌深化
+gap-02,流媒体实测证据补充,/streaming/,P2,待取得更多授权多日测速与解锁截图后补充横向观测结论,待证据后扩容
+gap-03,GSC与Bing真实查询接入,/,P1,连接授权查询数据后优先优化高曝光低点击页面标题与首段答案,接入真实数据后执行

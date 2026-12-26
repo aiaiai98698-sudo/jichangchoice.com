@@ -1,0 +1,11 @@
+{
+  "testedAt": "2026-12-26",
+  "mode": "INDEXABLE=false isolated smoke test (.preview-smoke, dist untouched)",
+  "totalHtml": 130,
+  "noindexCount": 130,
+  "robotsDisallowAll": true,
+  "sitemapUrlCount": 0,
+  "errorCount": 0,
+  "status": "PASS",
+  "errors": []
+}

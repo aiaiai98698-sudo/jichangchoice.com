@@ -1,0 +1,273 @@
+{
+  "checkedAt": "2026-12-26",
+  "totalChecks": 55,
+  "passed": 55,
+  "failed": 0,
+  "status": "PASS",
+  "checks": [
+    {
+      "item": "file:dist/index.html",
+      "status": "PASS"
+    },
+    {
+      "item": "file:dist/404.html",
+      "status": "PASS"
+    },
+    {
+      "item": "file:dist/robots.txt",
+      "status": "PASS"
+    },
+    {
+      "item": "file:dist/sitemap.xml",
+      "status": "PASS"
+    },
+    {
+      "item": "file:dist/rss.xml",
+      "status": "PASS"
+    },
+    {
+      "item": "file:dist/_headers",
+      "status": "PASS"
+    },
+    {
+      "item": "file:dist/pagefind/pagefind.js",
+      "status": "PASS"
+    },
+    {
+      "item": "file:dist/og/jichangchoice-og.png",
+      "status": "PASS"
+    },
+    {
+      "item": "file:dist/compare/guangsuyun-vs-twilight/index.html",
+      "status": "PASS"
+    },
+    {
+      "item": "file:dist/compare/guangsuyun-vs-xingdaomeng/index.html",
+      "status": "PASS"
+    },
+    {
+      "item": "file:dist/compare/jilianyun-vs-guangnianti/index.html",
+      "status": "PASS"
+    },
+    {
+      "item": "file:dist/compare/flycat-vs-breezenet/index.html",
+      "status": "PASS"
+    },
+    {
+      "item": "file:.node-version",
+      "status": "PASS"
+    },
+    {
+      "item": "file:DATA-STATUS.json",
+      "status": "PASS"
+    },
+    {
+      "item": "file:PAGE-DEPTH-MANIFEST.json",
+      "status": "PASS"
+    },
+    {
+      "item": "file:CONTENT-FINGERPRINTS.json",
+      "status": "PASS"
+    },
+    {
+      "item": "file:KEYWORD-MASTER.csv",
+      "status": "PASS"
+    },
+    {
+      "item": "file:PAGE-KEYWORD-MATRIX.csv",
+      "status": "PASS"
+    },
+    {
+      "item": "file:PAGE-AUDIT.csv",
+      "status": "PASS"
+    },
+    {
+      "item": "file:EVIDENCE-REGISTRY.json",
+      "status": "PASS"
+    },
+    {
+      "item": "file:RESEARCH-MANIFEST.json",
+      "status": "PASS"
+    },
+    {
+      "item": "file:SEO-AUDIT.md",
+      "status": "PASS"
+    },
+    {
+      "item": "file:INTERNAL-LINK-GRAPH.json",
+      "status": "PASS"
+    },
+    {
+      "item": "file:reports/content-audit-report.json",
+      "status": "PASS"
+    },
+    {
+      "item": "file:reports/seo-audit-report.json",
+      "status": "PASS"
+    },
+    {
+      "item": "file:reports/schema-audit-report.json",
+      "status": "PASS"
+    },
+    {
+      "item": "file:reports/privacy-audit-report.json",
+      "status": "PASS"
+    },
+    {
+      "item": "content-audit",
+      "status": "PASS"
+    },
+    {
+      "item": "seo-audit",
+      "status": "PASS"
+    },
+    {
+      "item": "schema-audit",
+      "status": "PASS"
+    },
+    {
+      "item": "privacy-audit",
+      "status": "PASS"
+    },
+    {
+      "item": "zero-broken-links",
+      "status": "PASS"
+    },
+    {
+      "item": "zero-orphan-pages",
+      "status": "PASS"
+    },
+    {
+      "item": "flagship-depth:/guide/choosing-an-airport/",
+      "status": "PASS",
+      "actual": 15659,
+      "committed": 12000
+    },
+    {
+      "item": "flagship-depth:/research/monthly-vs-annual/",
+      "status": "PASS",
+      "actual": 14565,
+      "committed": 12000
+    },
+    {
+      "item": "flagship-depth:/brands/guangsuyun/",
+      "status": "PASS",
+      "actual": 13127,
+      "committed": 10000
+    },
+    {
+      "item": "flagship-depth:/beginners/",
+      "status": "PASS",
+      "actual": 15728,
+      "committed": 12000
+    },
+    {
+      "item": "flagship-depth:/plans/",
+      "status": "PASS",
+      "actual": 18799,
+      "committed": 15000
+    },
+    {
+      "item": "flagship-depth:/budget/",
+      "status": "PASS",
+      "actual": 13513,
+      "committed": 10000
+    },
+    {
+      "item": "flagship-depth:/multi-device/",
+      "status": "PASS",
+      "actual": 11754,
+      "committed": 10000
+    },
+    {
+      "item": "flagship-depth:/usage-based/",
+      "status": "PASS",
+      "actual": 16668,
+      "committed": 10000
+    },
+    {
+      "item": "flagship-depth:/risks/",
+      "status": "PASS",
+      "actual": 14570,
+      "committed": 12000
+    },
+    {
+      "item": "flagship-depth:/clash/",
+      "status": "PASS",
+      "actual": 14355,
+      "committed": 12000
+    },
+    {
+      "item": "flagship-depth:/routes/",
+      "status": "PASS",
+      "actual": 14349,
+      "committed": 12000
+    },
+    {
+      "item": "flagship-depth:/ai-network/",
+      "status": "PASS",
+      "actual": 12019,
+      "committed": 10000
+    },
+    {
+      "item": "flagship-depth:/monthly/",
+      "status": "PASS",
+      "actual": 7567,
+      "committed": 6000
+    },
+    {
+      "item": "flagship-depth:/pricing/",
+      "status": "PASS",
+      "actual": 8283,
+      "committed": 6000
+    },
+    {
+      "item": "flagship-depth:/deals/",
+      "status": "PASS",
+      "actual": 7925,
+      "committed": 6000
+    },
+    {
+      "item": "flagship-depth:/vpn/",
+      "status": "PASS",
+      "actual": 8125,
+      "committed": 6000
+    },
+    {
+      "item": "flagship-depth:/reviews/",
+      "status": "PASS",
+      "actual": 7863,
+      "committed": 6000
+    },
+    {
+      "item": "flagship-depth:/high-data/",
+      "status": "PASS",
+      "actual": 7470,
+      "committed": 6000
+    },
+    {
+      "item": "flagship-depth:/backup/",
+      "status": "PASS",
+      "actual": 7713,
+      "committed": 6000
+    },
+    {
+      "item": "flagship-depth:/streaming/",
+      "status": "PASS",
+      "actual": 8094,
+      "committed": 6000
+    },
+    {
+      "item": "flagship-depth:/subscriptions/",
+      "status": "PASS",
+      "actual": 8166,
+      "committed": 6000
+    },
+    {
+      "item": "flagship-depth:/troubleshooting/",
+      "status": "PASS",
+      "actual": 8358,
+      "committed": 6000
+    }
+  ]
+}

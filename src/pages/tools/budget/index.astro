@@ -1,0 +1,142 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import ToolMethodBox from '../../../components/ToolMethodBox.astro';
+import { getPlans } from '../../../lib/data';
+
+const activePlans = getPlans().filter((p) => !p.isHistorical && p.priceCny !== null);
+---
+
+<BaseLayout
+  title="首次付款预算计算器（杜绝折算月价误导） - 机场选择 JichangChoice"
+  description="输入今天实际愿意支付的最高人民币金额，实时筛选首付不超支的真实月付、年付及一次性套餐，并核对实际覆盖单位成本。"
+  canonicalPath="/tools/budget/"
+  pageType="WebApplication"
+  breadcrumbs={[{ name: '首页', href: '/' }, { name: '全部工具', href: '/tools/' }, { name: '首次付款预算计算器', href: '/tools/budget/' }]}
+>
+  <section class="section" style="padding-top:28px;">
+    <div class="container">
+      <nav class="breadcrumbs"><a href="/">首页</a><span>/</span><a href="/tools/">工具</a><span>/</span><span>首次付款预算计算器</span></nav>
+      <div class="section-head">
+        <div>
+          <div class="section-eyebrow">核心工具 03 · 实际首付边界</div>
+          <h1 class="section-title" style="font-size:clamp(26px,3.2vw,38px);">首次付款预算计算器</h1>
+          <p class="section-sub">严格按首次实付现金（而非年付折合月价）筛选套餐；30 元预算绝不会混入 99 元年付。</p>
+        </div>
+      </div>
+
+      <div class="card" style="margin-bottom:20px;">
+        <div class="grid-3">
+          <div class="field">
+            <label for="bg-cap">首次实际预算上限（元）</label>
+            <input id="bg-cap" type="number" min="1" max="1000" value="30" />
+          </div>
+          <div class="field">
+            <label for="bg-need">预期月消耗流量（GB，用于计算实际覆盖单价）</label>
+            <input id="bg-need" type="number" min="1" max="2000" value="50" />
+          </div>
+          <div class="field" style="justify-content:flex-end;">
+            <button type="button" id="bg-btn" class="btn btn-primary">按首付筛选</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="bg-summary" class="disclosure-bar" style="margin-bottom:16px;" aria-live="polite">
+        正在加载首次预算 ¥30 以内的符合档位…
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>品牌与套餐</th>
+              <th>计费周期</th>
+              <th class="num">首次实付</th>
+              <th class="num">名义额度</th>
+              <th class="num">名义单价</th>
+              <th class="num">按设定需求的实际覆盖单价</th>
+            </tr>
+          </thead>
+          <tbody id="bg-tbody">
+            {activePlans.filter((p) => (p.priceCny ?? 9999) <= 30).slice(0, 20).map((p) => (
+              <tr>
+                <td><a href={`/brands/${p.brandId}/`}><strong>{p.brandName}</strong></a> · {p.name}</td>
+                <td>{p.billingCycle === 'monthly' ? '月付' : p.billingCycle === 'annual' ? '年付' : p.billingCycle === 'one_time' ? '一次性' : p.billingCycle}</td>
+                <td class="num"><strong>¥{p.priceCny}</strong></td>
+                <td class="num">{p.monthlyQuotaGb ? `${p.monthlyQuotaGb}GB/月` : p.totalQuotaGb ? `${p.totalQuotaGb}GB 总额` : '未注明'}</td>
+                <td class="num">{p.monthlyQuotaGb && p.priceCny ? `¥${(p.priceCny / p.monthlyQuotaGb).toFixed(3)}/GB` : '—'}</td>
+                <td class="num">{p.monthlyQuotaGb && p.priceCny ? `¥${(p.priceCny / Math.min(50, p.monthlyQuotaGb)).toFixed(3)}/GB` : '—'}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <ToolMethodBox
+        formula="硬筛选条件为“实际首次付款金额 ≤ 预算上限”，严格剔除月均折算看似低廉但首次现金超支的年付或一次性档位；同时计算名义单价（实付 ÷ 额度）与按你月消耗核算的实际覆盖单位成本（实付 ÷ min(月需求, 额度)）。"
+        inputs="首次实际愿意支付的现金上限（元）以及每月预计计费消耗流量（GB，用于核算低利用率下的真实单 GB 成本）。"
+        limits="本工具排除 4 家历史归档品牌；部分原始资料仅提供年付折算月价而缺失实付总额的记录不会纳入确定性首付排序。"
+        faqs={[
+          { q: '为什么 30 元预算里看不到 99 元年付？', a: '因为 99 元年付要求当场一次性支付 99 元，违背 30 元现金上限约束；预算计算器坚持按实际首付现金流过滤。' },
+        ]}
+        relatedLinks={[
+          { label: '低价机场 S++ 指南', href: '/budget/' },
+          { label: '机场价格总览', href: '/pricing/' },
+          { label: '三态条件筛选器', href: '/selector/' },
+          { label: '多套餐方案对比', href: '/compare/' },
+        ]}
+      />
+    </div>
+  </section>
+</BaseLayout>
+
+<script type="application/json" id="bg-plans-json" set:html={JSON.stringify(activePlans.map((p) => ({
+  planId: p.planId,
+  brandId: p.brandId,
+  brandName: p.brandName,
+  name: p.name,
+  billingCycle: p.billingCycle,
+  priceCny: p.priceCny,
+  monthlyQuotaGb: p.monthlyQuotaGb,
+  totalQuotaGb: p.totalQuotaGb,
+})))} />
+<script>
+  import { calcCoverageEconomics } from '../../../lib/calculator-engine.mjs';
+
+  const plans = JSON.parse(document.getElementById('bg-plans-json')?.textContent || '[]');
+  const tbody = document.getElementById('bg-tbody');
+  const sum = document.getElementById('bg-summary');
+  const esc = (s: string) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  const cycleZh: Record<string, string> = { monthly: '月付', annual: '年付', one_time: '一次性', quarterly: '季付', semiannual: '半年付', free: '免费' };
+
+  function run() {
+    if (!tbody || !sum) return;
+    const cap = Number((document.getElementById('bg-cap') as HTMLInputElement).value);
+    const need = Number((document.getElementById('bg-need') as HTMLInputElement).value) || 50;
+    const matched = plans.filter((p: any) => p.priceCny !== null && p.priceCny <= cap).sort((a: any, b: any) => a.priceCny - b.priceCny);
+    sum.innerHTML = `在首次实付 ≤ <strong>¥${esc(String(cap))}</strong> 条件下，共找到 <strong class="num">${matched.length}</strong> 档非历史套餐（所有首付高于 ¥${esc(String(cap))} 的年付均已排除）。`;
+    if (matched.length === 0) {
+      tbody.innerHTML = '<tr><td colspan="6">当前预算下无非历史在售候选套餐，建议提高首次预算上限。</td></tr>';
+      return;
+    }
+    tbody.innerHTML = matched
+      .slice(0, 40)
+      .map((p: any) => {
+        const q = p.monthlyQuotaGb ?? p.totalQuotaGb;
+        const econ = q && p.priceCny > 0 ? calcCoverageEconomics({ demandGb: need, quotaGb: q, actualPaidCny: p.priceCny }) : null;
+        return `<tr>
+          <td><a href="/brands/${esc(p.brandId)}/"><strong>${esc(p.brandName)}</strong></a> · ${esc(p.name)}</td>
+          <td>${esc(cycleZh[p.billingCycle] || p.billingCycle)}</td>
+          <td class="num"><strong>¥${esc(String(p.priceCny))}</strong></td>
+          <td class="num">${p.monthlyQuotaGb ? `${p.monthlyQuotaGb}GB/月` : p.totalQuotaGb ? `${p.totalQuotaGb}GB 总额` : '未注明'}</td>
+          <td class="num">${econ?.valid ? `¥${econ.nominalUnitPrice}/GB` : '—'}</td>
+          <td class="num">${econ?.valid && econ.effectiveUnitCost ? `¥${econ.effectiveUnitCost}/GB` : '—'}</td>
+        </tr>`;
+      })
+      .join('');
+  }
+
+  document.getElementById('bg-btn')?.addEventListener('click', run);
+  document.getElementById('bg-cap')?.addEventListener('input', run);
+  document.getElementById('bg-need')?.addEventListener('input', run);
+  run();
+</script>

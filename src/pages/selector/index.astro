@@ -1,0 +1,322 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ToolMethodBox from '../../components/ToolMethodBox.astro';
+import { getPlans } from '../../lib/data';
+import { filterAndSortPlans } from '../../lib/selector-engine.mjs';
+
+const allPlans = getPlans();
+const slimPlans = allPlans.map((p) => ({
+  planId: p.planId,
+  brandId: p.brandId,
+  brandName: p.brandName,
+  name: p.name,
+  billingCycle: p.billingCycle,
+  priceCny: p.priceCny,
+  approxMonthlyCny: p.approxMonthlyCny,
+  currency: p.currency,
+  monthlyQuotaGb: p.monthlyQuotaGb,
+  totalQuotaGb: p.totalQuotaGb,
+  resetCycle: p.resetCycle,
+  deviceLimit: p.deviceLimit,
+  onlineLimit: p.onlineLimit,
+  supportsClash: p.supportsClash,
+  supportsShadowrocket: p.supportsShadowrocket,
+  supportsProprietary: p.supportsProprietary,
+  isHistorical: p.isHistorical,
+  sourceDate: p.sourceDate,
+  dataStatus: p.dataStatus,
+}));
+
+const initial = filterAndSortPlans(
+  slimPlans,
+  { firstPaymentBudgetCny: 100, monthlyTrafficGb: 50, billingCyclePreference: 'any', deviceCount: 1 },
+  'status_then_price',
+);
+---
+
+<BaseLayout
+  title="机场条件筛选器（三态必要条件判断） - 机场选择 JichangChoice"
+  description="输入首次付款预算、可接受月均成本、每月计费流量、预计使用月份、设备数与客户端要求，使用 MATCH/MISMATCH/UNKNOWN 三态算法筛选 34 家机场 231 条套餐记录。"
+  canonicalPath="/selector/"
+  pageType="WebApplication"
+  breadcrumbs={[{ name: '首页', href: '/' }, { name: '条件筛选器', href: '/selector/' }]}
+>
+  <section class="section" style="padding-top:28px;">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="面包屑">
+        <a href="/">首页</a><span>/</span><span>条件筛选器</span>
+      </nav>
+      <div class="section-head">
+        <div>
+          <div class="section-eyebrow">核心工具 01 · 浏览器本地运算 · 零佣金干预</div>
+          <h1 class="section-title" style="font-size:clamp(26px,3.2vw,38px);">机场三态条件筛选器</h1>
+          <p class="section-sub">
+            任意必要条件存在明确冲突即判为<strong>不符合</strong>；无冲突但缺少设备/兼容/价格证据时判为<strong>待确认</strong>；全部具备证据且满足才判为<strong>初步符合</strong>。
+          </p>
+        </div>
+        <a href="/compare/" class="btn btn-secondary">前往多套餐方案对比</a>
+      </div>
+
+      <form id="jc-full-selector" class="card" style="margin-bottom:24px;">
+        <div class="grid-4">
+          <div class="field">
+            <label for="sel-budget">首次付款预算上限（元）</label>
+            <input id="sel-budget" type="number" min="1" max="5000" step="1" value="100" />
+          </div>
+          <div class="field">
+            <label for="sel-avg">可接受月均成本（元，可选）</label>
+            <input id="sel-avg" type="number" min="1" max="2000" step="1" placeholder="不限" />
+          </div>
+          <div class="field">
+            <label for="sel-traffic">每月计费流量需求（GB）</label>
+            <input id="sel-traffic" type="number" min="0" max="5000" step="1" value="50" />
+          </div>
+          <div class="field">
+            <label for="sel-months">预计使用月份</label>
+            <input id="sel-months" type="number" min="1" max="36" step="1" value="3" />
+          </div>
+          <div class="field">
+            <label for="sel-cycle">付款周期偏好</label>
+            <select id="sel-cycle">
+              <option value="any" selected>不限周期</option>
+              <option value="monthly">月付</option>
+              <option value="annual">年付</option>
+              <option value="one_time">一次性总量</option>
+              <option value="quarterly">季付</option>
+              <option value="semiannual">半年付</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="sel-devices">设备数量</label>
+            <input id="sel-devices" type="number" min="1" max="20" step="1" value="1" />
+          </div>
+          <div class="field">
+            <label for="sel-client">客户端要求</label>
+            <select id="sel-client">
+              <option value="any" selected>不限客户端</option>
+              <option value="clash">必须支持 Clash / Mihomo 订阅</option>
+              <option value="shadowrocket">必须支持 Shadowrocket 订阅</option>
+              <option value="proprietary">需要官方自研/专属客户端</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="sel-sort">客观排序方式（零佣金）</label>
+            <select id="sel-sort">
+              <option value="status_then_price" selected>先按三态，再按首付升序</option>
+              <option value="price_asc">按首次实际付款升序</option>
+              <option value="quota_desc">按流量额度降序</option>
+              <option value="unit_price_asc">按名义单价升序</option>
+            </select>
+          </div>
+        </div>
+
+        <div style="display:flex;gap:18px;flex-wrap:wrap;margin-top:16px;align-items:center;font-size:14px;">
+          <label style="display:inline-flex;align-items:center;gap:6px;cursor:pointer;">
+            <input id="sel-online" type="checkbox" /> 要求多台设备同时在线（严格核查在线条款）
+          </label>
+          <label style="display:inline-flex;align-items:center;gap:6px;cursor:pointer;">
+            <input id="sel-prepay" type="checkbox" checked /> 接受年付/季付预付
+          </label>
+          <label style="display:inline-flex;align-items:center;gap:6px;cursor:pointer;">
+            <input id="sel-onetime" type="checkbox" checked /> 接受一次性流量包
+          </label>
+          <label style="display:inline-flex;align-items:center;gap:6px;cursor:pointer;">
+            <input id="sel-hide-mismatch" type="checkbox" /> 隐藏不符合项
+          </label>
+        </div>
+
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px;">
+          <button type="submit" class="btn btn-primary" id="sel-run-btn">执行三态筛选</button>
+          <button type="button" class="btn btn-secondary" id="sel-reset-btn">重置示例条件</button>
+          <button type="button" class="btn btn-secondary btn-sm" data-preset="budget30">测试案例：30元首付预算</button>
+          <button type="button" class="btn btn-secondary btn-sm" data-preset="traffic100">测试案例：100GB/月需求</button>
+          <button type="button" class="btn btn-secondary btn-sm" data-preset="devices3">测试案例：3台同时在线</button>
+        </div>
+      </form>
+
+      <div id="sel-summary" class="disclosure-bar" style="margin-bottom:18px;" aria-live="polite">
+        共评估 <strong class="num">{initial.summary.total}</strong> 条套餐记录：
+        <strong class="num" style="color:var(--jc-ok);">{initial.summary.match} 条初步符合</strong> ·
+        <strong class="num" style="color:var(--jc-warn);">{initial.summary.unknown} 条待确认</strong> ·
+        <strong class="num" style="color:var(--jc-fail);">{initial.summary.mismatch} 条不符合</strong>。
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>品牌与套餐</th>
+              <th>付款周期</th>
+              <th class="num">实际首付</th>
+              <th class="num">流量口径</th>
+              <th>三态结论</th>
+              <th>计算步骤、冲突与待确认依据</th>
+            </tr>
+          </thead>
+          <tbody id="sel-tbody">
+            {initial.results.slice(0, 40).map((r: any) => (
+              <tr data-brand={r.brandId} data-status={r.overallStatus}>
+                <td>
+                  <a href={r.brandUrl}><strong>{r.brandName}</strong></a>
+                  <div style="font-size:12.5px;color:var(--jc-muted);">{r.planName}</div>
+                </td>
+                <td>{r.billingCycleZh}</td>
+                <td class="num"><strong>{r.priceCny !== null ? `¥${r.priceCny}` : '待核实'}</strong></td>
+                <td class="num">
+                  {r.billingCycle === 'one_time'
+                    ? (r.totalQuotaGb !== null ? `${r.totalQuotaGb}GB 总量` : '未注明')
+                    : (r.monthlyQuotaGb !== null ? `${r.monthlyQuotaGb}GB/月` : (r.totalQuotaGb !== null ? `${r.totalQuotaGb}GB 总额` : '未注明'))}
+                </td>
+                <td>
+                  <span class:list={['badge', r.overallStatus === 'MATCH' ? 'badge-match' : r.overallStatus === 'UNKNOWN' ? 'badge-unknown' : 'badge-mismatch']}>
+                    {r.overallLabelZh}
+                  </span>
+                </td>
+                <td style="font-size:13px;color:var(--jc-muted);">
+                  {r.conflicts.map((c: any) => <div><strong style="color:var(--jc-fail);">冲突：</strong>{c.detail}</div>)}
+                  {r.missingEvidence.map((m: any) => <div><strong style="color:var(--jc-warn);">待核实：</strong>{m.detail}</div>)}
+                  {r.conflicts.length === 0 && r.missingEvidence.length === 0 && (
+                    <div>{r.satisfied.map((s: any) => s.detail).join(' ')}</div>
+                  )}
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <ToolMethodBox
+        formula="严格三态汇总逻辑：只要任意一项必要条件与套餐已知事实存在明确冲突，总体即判为“不符合”；不存在冲突但至少一项必要条件缺少证据（如未披露同时在线 IP 数、未给年付实际总额），强制判为“待确认”；仅全部必要条件有证据且满足时判为“初步符合”。排序默认先按三态、再按实际首次付款升序，零佣金干预。"
+        inputs="首次付款预算（元）、可选月均成本上限（元）、每月计费流量（GB，已含倍率）、预计使用月份、付款周期偏好、设备数与是否要求同时在线、客户端要求（Clash / Shadowrocket / 自研）。"
+        limits="所有数据源自原始资料快照，初步符合不代表实时在售核验已完成。全部运算仅在浏览器本地执行，不上传用户条件，不收集订阅链接或账号凭据。"
+        faqs={[
+          { q: '为什么预算 30 元时，99 元年付轻量版会被判为不符合？', a: '因为筛选器按“实际首次付款金额”核对预算上限。99 元年付虽然折合月均 8.25 元，但首次仍须实付 99 元，直接超出 30 元预算。' },
+          { q: '关闭推广外链后筛选结果会变吗？', a: '完全不会。筛选算法与商业推荐位彻底隔离，相同输入在任何模式下均产生完全可复现的客观结果。' },
+        ]}
+        relatedLinks={[
+          { label: '多套餐方案对比', href: '/compare/' },
+          { label: '付款临界点计算器', href: '/tools/break-even/' },
+          { label: '月度流量估算器', href: '/tools/traffic/' },
+          { label: '三态方法论说明', href: '/methodology/' },
+        ]}
+      />
+    </div>
+  </section>
+</BaseLayout>
+
+<script type="application/json" id="jc-full-plans-json" set:html={JSON.stringify(slimPlans)} />
+<script>
+  import { filterAndSortPlans } from '../../lib/selector-engine.mjs';
+
+  const plans = JSON.parse(document.getElementById('jc-full-plans-json')?.textContent || '[]');
+  const form = document.getElementById('jc-full-selector') as HTMLFormElement | null;
+  const tbody = document.getElementById('sel-tbody');
+  const summaryEl = document.getElementById('sel-summary');
+
+  const esc = (s: string) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+  const getVal = (id: string) => (document.getElementById(id) as HTMLInputElement | HTMLSelectElement).value;
+  const getChecked = (id: string) => (document.getElementById(id) as HTMLInputElement).checked;
+  const setVal = (id: string, v: string) => { (document.getElementById(id) as HTMLInputElement | HTMLSelectElement).value = v; };
+  const setChecked = (id: string, v: boolean) => { (document.getElementById(id) as HTMLInputElement).checked = v; };
+
+  // 读取 URL 查询参数
+  const params = new URLSearchParams(window.location.search);
+  if (params.get('budget')) setVal('sel-budget', params.get('budget')!);
+  if (params.get('traffic')) setVal('sel-traffic', params.get('traffic')!);
+  if (params.get('cycle')) setVal('sel-cycle', params.get('cycle')!);
+  if (params.get('devices')) setVal('sel-devices', params.get('devices')!);
+
+  function run() {
+    if (!tbody || !summaryEl) return;
+    const budgetRaw = getVal('sel-budget');
+    const avgRaw = getVal('sel-avg');
+    const trafficRaw = getVal('sel-traffic');
+    const months = Number(getVal('sel-months')) || 1;
+    const cycle = getVal('sel-cycle');
+    const devices = Number(getVal('sel-devices')) || 1;
+    const client = getVal('sel-client');
+    const sortBy = getVal('sel-sort');
+    const hideMismatch = getChecked('sel-hide-mismatch');
+
+    const out = filterAndSortPlans(
+      plans,
+      {
+        firstPaymentBudgetCny: budgetRaw === '' ? null : Number(budgetRaw),
+        maxMonthlyAvgCny: avgRaw === '' ? null : Number(avgRaw),
+        monthlyTrafficGb: trafficRaw === '' ? null : Number(trafficRaw),
+        expectedMonths: months,
+        billingCyclePreference: cycle,
+        deviceCount: devices,
+        requireSimultaneousOnline: getChecked('sel-online'),
+        clientRequirement: client,
+        acceptPrepay: getChecked('sel-prepay'),
+        acceptOneTime: getChecked('sel-onetime'),
+      },
+      sortBy,
+    );
+
+    summaryEl.innerHTML = `共评估 <strong class="num">${out.summary.total}</strong> 条套餐记录：<strong class="num" style="color:var(--jc-ok);">${out.summary.match} 条初步符合</strong> · <strong class="num" style="color:var(--jc-warn);">${out.summary.unknown} 条待确认</strong> · <strong class="num" style="color:var(--jc-fail);">${out.summary.mismatch} 条不符合</strong>（结果基于原始资料口径，购前请复核实时在售状态）。`;
+
+    const visible = hideMismatch ? out.results.filter((r: any) => r.overallStatus !== 'MISMATCH') : out.results;
+    if (visible.length === 0) {
+      tbody.innerHTML = '<tr><td colspan="6">当前严格条件下无匹配或待确认套餐，请放宽预算、流量或取消勾选“隐藏不符合项”。</td></tr>';
+      return;
+    }
+
+    tbody.innerHTML = visible
+      .map((r: any) => {
+        const cls = r.overallStatus === 'MATCH' ? 'badge-match' : r.overallStatus === 'UNKNOWN' ? 'badge-unknown' : 'badge-mismatch';
+        const quota =
+          r.billingCycle === 'one_time'
+            ? (r.totalQuotaGb !== null ? `${r.totalQuotaGb}GB 总量` : '未注明')
+            : (r.monthlyQuotaGb !== null ? `${r.monthlyQuotaGb}GB/月` : (r.totalQuotaGb !== null ? `${r.totalQuotaGb}GB 总额` : '未注明'));
+        const detailHtml = [
+          ...r.conflicts.map((c: any) => `<div><strong style="color:var(--jc-fail);">冲突：</strong>${esc(c.detail)}</div>`),
+          ...r.missingEvidence.map((m: any) => `<div><strong style="color:var(--jc-warn);">待核实：</strong>${esc(m.detail)}</div>`),
+          ...(r.conflicts.length === 0 && r.missingEvidence.length === 0
+            ? [`<div>${esc(r.satisfied.map((s: any) => s.detail).join(' '))}</div>`]
+            : []),
+        ].join('');
+        return `<tr data-brand="${esc(r.brandId)}" data-status="${esc(r.overallStatus)}">
+          <td><a href="${esc(r.brandUrl)}"><strong>${esc(r.brandName)}</strong></a><div style="font-size:12.5px;color:var(--jc-muted);">${esc(r.planName)}</div></td>
+          <td>${esc(r.billingCycleZh)}</td>
+          <td class="num"><strong>${r.priceCny !== null ? `¥${esc(String(r.priceCny))}` : '待核实'}</strong></td>
+          <td class="num">${esc(quota)}</td>
+          <td><span class="badge ${cls}">${esc(r.overallLabelZh)}</span></td>
+          <td style="font-size:13px;color:var(--jc-muted);">${detailHtml}</td>
+        </tr>`;
+      })
+      .join('');
+  }
+
+  form?.addEventListener('submit', (e) => { e.preventDefault(); run(); });
+  form?.querySelectorAll('input, select').forEach((el) => el.addEventListener('change', run));
+  document.getElementById('sel-reset-btn')?.addEventListener('click', () => {
+    setVal('sel-budget', '100');
+    setVal('sel-avg', '');
+    setVal('sel-traffic', '50');
+    setVal('sel-months', '3');
+    setVal('sel-cycle', 'any');
+    setVal('sel-devices', '1');
+    setVal('sel-client', 'any');
+    setVal('sel-sort', 'status_then_price');
+    setChecked('sel-online', false);
+    setChecked('sel-prepay', true);
+    setChecked('sel-onetime', true);
+    setChecked('sel-hide-mismatch', false);
+    run();
+  });
+
+  document.querySelectorAll('[data-preset]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const p = btn.getAttribute('data-preset');
+      if (p === 'budget30') { setVal('sel-budget', '30'); setVal('sel-traffic', '50'); setVal('sel-devices', '1'); setChecked('sel-online', false); }
+      if (p === 'traffic100') { setVal('sel-budget', '150'); setVal('sel-traffic', '100'); setVal('sel-devices', '1'); setChecked('sel-online', false); }
+      if (p === 'devices3') { setVal('sel-budget', '100'); setVal('sel-traffic', '50'); setVal('sel-devices', '3'); setChecked('sel-online', true); }
+      run();
+    });
+  });
+
+  if (params.toString()) run();
+</script>

@@ -1,0 +1,110 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getEvidence, formatDateYmd } from '../../lib/data';
+
+const evidence = getEvidence();
+const brandsInEvidence = [...new Map(evidence.map((e) => [e.brandId, e.brandName])).entries()];
+---
+
+<BaseLayout
+  title="实测与解锁研究证据浏览器（24 张原始快照档案） - 机场选择 JichangChoice"
+  description="浏览机场选择收录的全部 24 张节点测速与流媒体/AI 检测快照，逐张公开测试时间、后端带宽、协议、审核状态及统计局限，严禁以单次快照代替长期稳定性排名。"
+  canonicalPath="/evidence/"
+  pageType="CollectionPage"
+  breadcrumbs={[{ name: '首页', href: '/' }, { name: '研究证据浏览器', href: '/evidence/' }]}
+>
+  <section class="section" style="padding-top:28px;">
+    <div class="container">
+      <nav class="breadcrumbs"><a href="/">首页</a><span>/</span><span>研究证据浏览器</span></nav>
+      <div class="section-head">
+        <div>
+          <div class="section-eyebrow">核心工具 13 · 24 张原始测速与解锁证据</div>
+          <h1 class="section-title" style="font-size:clamp(26px,3.2vw,38px);">研究证据浏览器</h1>
+          <p class="section-sub">
+            所有图片均为单次原始测试快照，完整保留测试数值与 0B/失败节点，不裁剪时间、不美化结论（当前统一处核验归档阶段，原图内时间缺口均已在图注中说明）。单次截图不可直接用于跨品牌排名或长期稳定性承诺。
+          </p>
+        </div>
+      </div>
+
+      <div class="card" style="margin-bottom:22px;">
+        <div class="grid-3">
+          <div class="field">
+            <label for="ev-brand">按品牌筛选</label>
+            <select id="ev-brand">
+              <option value="all" selected>全部品牌（{brandsInEvidence.length} 家 / {evidence.length} 张）</option>
+              {brandsInEvidence.map(([id, name]) => (
+                <option value={id}>{name}</option>
+              ))}
+            </select>
+          </div>
+          <div class="field">
+            <label for="ev-cat">按证据类型筛选</label>
+            <select id="ev-cat">
+              <option value="all" selected>全部类型</option>
+              <option value="speedtest">节点测速快照</option>
+              <option value="unlock">流媒体 / AI 解锁快照</option>
+              <option value="speedtest_and_unlock">测速 + 解锁综合快照</option>
+            </select>
+          </div>
+          <div class="field" style="justify-content:flex-end;">
+            <span id="ev-count" style="font-size:14px;color:var(--jc-muted);">当前展示 {evidence.length} 张证据</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid-2" id="ev-grid">
+        {evidence.map((ev) => (
+          <article class="card ev-card" data-brand={ev.brandId} data-cat={ev.category}>
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
+              <a href={`/brands/${ev.brandId}/`}><strong>{ev.brandName}</strong></a>
+              <span style="font-size:12.5px;color:var(--jc-muted);">{formatDateYmd(ev.testedDate)}</span>
+            </div>
+            <h2 style="font-size:17px;margin:0 0 8px;">{ev.title}</h2>
+            <p style="font-size:13px;color:var(--jc-muted);margin:0 0 12px;">
+              协议：{ev.protocolDisplayed} · 环境：{ev.backendNote}
+            </p>
+            <figure style="margin:0;">
+              <a href={ev.publicPath} target="_blank" rel="noopener noreferrer" title="新标签查看高清原尺寸图片">
+                <img
+                  src={`/evidence/thumbs/${ev.fileName}`}
+                  srcset={`/evidence/thumbs/${ev.fileName} 560w, ${ev.publicPath} ${ev.width}w`}
+                  sizes="(max-width: 680px) 92vw, 560px"
+                  alt={ev.alt}
+                  width={ev.width}
+                  height={ev.height}
+                  loading="lazy"
+                  decoding="async"
+                  style="width:100%;height:auto;border-radius:10px;border:1px solid var(--jc-border);background:#0F1E36;"
+                />
+              </a>
+              <figcaption style="font-size:12.5px;color:var(--jc-muted);margin-top:10px;line-height:1.6;">
+                {ev.caption}
+              </figcaption>
+            </figure>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<script>
+  const bSel = document.getElementById('ev-brand') as HTMLSelectElement | null;
+  const cSel = document.getElementById('ev-cat') as HTMLSelectElement | null;
+  const count = document.getElementById('ev-count');
+  const cards = Array.from(document.querySelectorAll('.ev-card')) as HTMLElement[];
+
+  function filter() {
+    const b = bSel?.value || 'all';
+    const c = cSel?.value || 'all';
+    let visible = 0;
+    cards.forEach((card) => {
+      const ok = (b === 'all' || card.dataset.brand === b) && (c === 'all' || card.dataset.cat === c);
+      card.style.display = ok ? '' : 'none';
+      if (ok) visible++;
+    });
+    if (count) count.textContent = `当前展示 ${visible} 张证据`;
+  }
+  bSel?.addEventListener('change', filter);
+  cSel?.addEventListener('change', filter);
+</script>

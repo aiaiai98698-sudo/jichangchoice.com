@@ -1,0 +1,2076 @@
+{
+  "generatedAt": "2026-12-26",
+  "count": 345,
+  "relations": [
+    {
+      "from": "ai-chatgpt",
+      "relation": "used_in_short_drama_stage",
+      "to": "剧本策划与故事开发",
+      "via": "SD-001"
+    },
+    {
+      "from": "ai-claude",
+      "relation": "used_in_short_drama_stage",
+      "to": "剧本策划与故事开发",
+      "via": "SD-002"
+    },
+    {
+      "from": "ai-gemini",
+      "relation": "used_in_short_drama_stage",
+      "to": "剧本策划与故事开发",
+      "via": "SD-003"
+    },
+    {
+      "from": "ai-deepseek",
+      "relation": "used_in_short_drama_stage",
+      "to": "剧本策划与故事开发",
+      "via": "SD-004"
+    },
+    {
+      "from": "ai-kimi",
+      "relation": "used_in_short_drama_stage",
+      "to": "剧本策划与故事开发",
+      "via": "SD-005"
+    },
+    {
+      "from": "ai-doubao",
+      "relation": "used_in_short_drama_stage",
+      "to": "剧本策划与故事开发",
+      "via": "SD-006"
+    },
+    {
+      "from": "ai-midjourney",
+      "relation": "used_in_short_drama_stage",
+      "to": "角色设计与分镜图像",
+      "via": "SD-007"
+    },
+    {
+      "from": "ai-chatgpt-image",
+      "relation": "used_in_short_drama_stage",
+      "to": "角色设计与分镜图像",
+      "via": "SD-008"
+    },
+    {
+      "from": "ai-adobe-firefly",
+      "relation": "used_in_short_drama_stage",
+      "to": "角色设计与分镜图像",
+      "via": "SD-009"
+    },
+    {
+      "from": "sd-canva",
+      "relation": "used_in_short_drama_stage",
+      "to": "角色设计与分镜图像",
+      "via": "SD-010"
+    },
+    {
+      "from": "ai-flux",
+      "relation": "used_in_short_drama_stage",
+      "to": "角色设计与分镜图像",
+      "via": "SD-011"
+    },
+    {
+      "from": "sd-comfyui",
+      "relation": "used_in_short_drama_stage",
+      "to": "角色设计与分镜图像",
+      "via": "SD-012"
+    },
+    {
+      "from": "sd-kling",
+      "relation": "used_in_short_drama_stage",
+      "to": "视频生成模型与创作平台",
+      "via": "SD-013"
+    },
+    {
+      "from": "sd-seedance",
+      "relation": "used_in_short_drama_stage",
+      "to": "视频生成模型与创作平台",
+      "via": "SD-014"
+    },
+    {
+      "from": "sd-vidu",
+      "relation": "used_in_short_drama_stage",
+      "to": "视频生成模型与创作平台",
+      "via": "SD-015"
+    },
+    {
+      "from": "sd-hailuo",
+      "relation": "used_in_short_drama_stage",
+      "to": "视频生成模型与创作平台",
+      "via": "SD-016"
+    },
+    {
+      "from": "sd-pixverse",
+      "relation": "used_in_short_drama_stage",
+      "to": "视频生成模型与创作平台",
+      "via": "SD-017"
+    },
+    {
+      "from": "sd-wan",
+      "relation": "used_in_short_drama_stage",
+      "to": "视频生成模型与创作平台",
+      "via": "SD-018"
+    },
+    {
+      "from": "ai-runway",
+      "relation": "used_in_short_drama_stage",
+      "to": "视频生成模型与创作平台",
+      "via": "SD-019"
+    },
+    {
+      "from": "sd-google-flow",
+      "relation": "used_in_short_drama_stage",
+      "to": "视频生成模型与创作平台",
+      "via": "SD-020"
+    },
+    {
+      "from": "sd-luma",
+      "relation": "used_in_short_drama_stage",
+      "to": "视频生成模型与创作平台",
+      "via": "SD-021"
+    },
+    {
+      "from": "sd-pika",
+      "relation": "used_in_short_drama_stage",
+      "to": "视频生成模型与创作平台",
+      "via": "SD-022"
+    },
+    {
+      "from": "sd-jimeng",
+      "relation": "used_in_short_drama_stage",
+      "to": "一站式创作与短剧工作室",
+      "via": "SD-023"
+    },
+    {
+      "from": "sd-ltx-studio",
+      "relation": "used_in_short_drama_stage",
+      "to": "一站式创作与短剧工作室",
+      "via": "SD-024"
+    },
+    {
+      "from": "sd-higgsfield",
+      "relation": "used_in_short_drama_stage",
+      "to": "一站式创作与短剧工作室",
+      "via": "SD-025"
+    },
+    {
+      "from": "sd-invideo",
+      "relation": "used_in_short_drama_stage",
+      "to": "一站式创作与短剧工作室",
+      "via": "SD-026"
+    },
+    {
+      "from": "sd-synthesia",
+      "relation": "used_in_short_drama_stage",
+      "to": "一站式创作与短剧工作室",
+      "via": "SD-027"
+    },
+    {
+      "from": "ai-elevenlabs",
+      "relation": "used_in_short_drama_stage",
+      "to": "配音、音乐与音频制作",
+      "via": "SD-028"
+    },
+    {
+      "from": "sd-minimax-audio",
+      "relation": "used_in_short_drama_stage",
+      "to": "配音、音乐与音频制作",
+      "via": "SD-029"
+    },
+    {
+      "from": "ai-suno",
+      "relation": "used_in_short_drama_stage",
+      "to": "配音、音乐与音频制作",
+      "via": "SD-030"
+    },
+    {
+      "from": "ai-udio",
+      "relation": "used_in_short_drama_stage",
+      "to": "配音、音乐与音频制作",
+      "via": "SD-031"
+    },
+    {
+      "from": "sd-audacity",
+      "relation": "used_in_short_drama_stage",
+      "to": "配音、音乐与音频制作",
+      "via": "SD-032"
+    },
+    {
+      "from": "sd-heygen",
+      "relation": "used_in_short_drama_stage",
+      "to": "配音、音乐与音频制作",
+      "via": "SD-033"
+    },
+    {
+      "from": "sd-adobe-podcast",
+      "relation": "used_in_short_drama_stage",
+      "to": "配音、音乐与音频制作",
+      "via": "SD-034"
+    },
+    {
+      "from": "sd-jianying",
+      "relation": "used_in_short_drama_stage",
+      "to": "剪辑、字幕与画质交付",
+      "via": "SD-035"
+    },
+    {
+      "from": "sd-capcut",
+      "relation": "used_in_short_drama_stage",
+      "to": "剪辑、字幕与画质交付",
+      "via": "SD-036"
+    },
+    {
+      "from": "sd-premiere",
+      "relation": "used_in_short_drama_stage",
+      "to": "剪辑、字幕与画质交付",
+      "via": "SD-037"
+    },
+    {
+      "from": "sd-davinci-resolve",
+      "relation": "used_in_short_drama_stage",
+      "to": "剪辑、字幕与画质交付",
+      "via": "SD-038"
+    },
+    {
+      "from": "sd-whisper",
+      "relation": "used_in_short_drama_stage",
+      "to": "剪辑、字幕与画质交付",
+      "via": "SD-039"
+    },
+    {
+      "from": "sd-topaz-video",
+      "relation": "used_in_short_drama_stage",
+      "to": "剪辑、字幕与画质交付",
+      "via": "SD-040"
+    },
+    {
+      "from": "SW-W1",
+      "relation": "targets_software_entity",
+      "to": "windows-default",
+      "domain": "Windows 软件教程"
+    },
+    {
+      "from": "SW-W2",
+      "relation": "targets_software_entity",
+      "to": "windows-startup",
+      "domain": "Windows 软件教程"
+    },
+    {
+      "from": "SW-W3",
+      "relation": "targets_software_entity",
+      "to": "windows-storage",
+      "domain": "Windows 软件教程"
+    },
+    {
+      "from": "SW-W4",
+      "relation": "targets_software_entity",
+      "to": "windows-snipping",
+      "domain": "Windows 软件教程"
+    },
+    {
+      "from": "SW-W5",
+      "relation": "targets_software_entity",
+      "to": "powertoys-fancyzones",
+      "domain": "Windows 软件教程"
+    },
+    {
+      "from": "SW-M1",
+      "relation": "targets_software_entity",
+      "to": "mac-capture",
+      "domain": "macOS 软件教程"
+    },
+    {
+      "from": "SW-M2",
+      "relation": "targets_software_entity",
+      "to": "mac-preview",
+      "domain": "macOS 软件教程"
+    },
+    {
+      "from": "SW-M3",
+      "relation": "targets_software_entity",
+      "to": "mac-time-machine",
+      "domain": "macOS 软件教程"
+    },
+    {
+      "from": "SW-M4",
+      "relation": "targets_software_entity",
+      "to": "mac-shortcuts",
+      "domain": "macOS 软件教程"
+    },
+    {
+      "from": "SW-M5",
+      "relation": "targets_software_entity",
+      "to": "mac-activity-monitor",
+      "domain": "macOS 软件教程"
+    },
+    {
+      "from": "SW-O1",
+      "relation": "targets_software_entity",
+      "to": "github",
+      "domain": "开源软件"
+    },
+    {
+      "from": "SW-O2",
+      "relation": "targets_software_entity",
+      "to": "fr-031",
+      "domain": "开源软件"
+    },
+    {
+      "from": "SW-O3",
+      "relation": "targets_software_entity",
+      "to": "fr-033",
+      "domain": "开源软件"
+    },
+    {
+      "from": "SW-O4",
+      "relation": "targets_software_entity",
+      "to": "fr-035",
+      "domain": "开源软件"
+    },
+    {
+      "from": "SW-O5",
+      "relation": "targets_software_entity",
+      "to": "fr-036",
+      "domain": "开源软件"
+    },
+    {
+      "from": "SW-A1",
+      "relation": "targets_software_entity",
+      "to": "ai-chatgpt",
+      "domain": "AI 软件工具"
+    },
+    {
+      "from": "SW-A2",
+      "relation": "targets_software_entity",
+      "to": "ai-codex",
+      "domain": "AI 软件工具"
+    },
+    {
+      "from": "SW-A3",
+      "relation": "targets_software_entity",
+      "to": "ai-github-copilot",
+      "domain": "AI 软件工具"
+    },
+    {
+      "from": "SW-A4",
+      "relation": "targets_software_entity",
+      "to": "ai-ollama",
+      "domain": "AI 软件工具"
+    },
+    {
+      "from": "SW-A5",
+      "relation": "targets_software_entity",
+      "to": "ai-claude",
+      "domain": "AI 软件工具"
+    },
+    {
+      "from": "SW-D1",
+      "relation": "targets_software_entity",
+      "to": "git",
+      "domain": "开发者工具"
+    },
+    {
+      "from": "SW-D2",
+      "relation": "targets_software_entity",
+      "to": "vscode",
+      "domain": "开发者工具"
+    },
+    {
+      "from": "SW-D3",
+      "relation": "targets_software_entity",
+      "to": "docker",
+      "domain": "开发者工具"
+    },
+    {
+      "from": "SW-D4",
+      "relation": "targets_software_entity",
+      "to": "npm",
+      "domain": "开发者工具"
+    },
+    {
+      "from": "SW-D5",
+      "relation": "targets_software_entity",
+      "to": "github",
+      "domain": "开发者工具"
+    },
+    {
+      "from": "SW-F1",
+      "relation": "targets_software_entity",
+      "to": "excel",
+      "domain": "办公软件"
+    },
+    {
+      "from": "SW-F2",
+      "relation": "targets_software_entity",
+      "to": "excel",
+      "domain": "办公软件"
+    },
+    {
+      "from": "SW-F3",
+      "relation": "targets_software_entity",
+      "to": "fr-025",
+      "domain": "办公软件"
+    },
+    {
+      "from": "SW-F4",
+      "relation": "targets_software_entity",
+      "to": "fr-030",
+      "domain": "办公软件"
+    },
+    {
+      "from": "SW-F5",
+      "relation": "targets_software_entity",
+      "to": "word",
+      "domain": "办公软件"
+    },
+    {
+      "from": "SW-B1",
+      "relation": "targets_software_entity",
+      "to": "chrome-extensions",
+      "domain": "浏览器工具"
+    },
+    {
+      "from": "SW-B2",
+      "relation": "targets_software_entity",
+      "to": "edge-extensions",
+      "domain": "浏览器工具"
+    },
+    {
+      "from": "SW-B3",
+      "relation": "targets_software_entity",
+      "to": "firefox",
+      "domain": "浏览器工具"
+    },
+    {
+      "from": "SW-B4",
+      "relation": "targets_software_entity",
+      "to": "chrome",
+      "domain": "浏览器工具"
+    },
+    {
+      "from": "SW-B5",
+      "relation": "targets_software_entity",
+      "to": "chrome-devtools",
+      "domain": "浏览器工具"
+    },
+    {
+      "from": "SW-C1",
+      "relation": "targets_software_entity",
+      "to": "clash-verge-rev",
+      "domain": "网络客户端"
+    },
+    {
+      "from": "SW-C2",
+      "relation": "targets_software_entity",
+      "to": "mihomo",
+      "domain": "网络客户端"
+    },
+    {
+      "from": "SW-C3",
+      "relation": "targets_software_entity",
+      "to": "shadowrocket",
+      "domain": "网络客户端"
+    },
+    {
+      "from": "SW-C4",
+      "relation": "targets_software_entity",
+      "to": "v2rayn",
+      "domain": "网络客户端"
+    },
+    {
+      "from": "SW-C5",
+      "relation": "targets_software_entity",
+      "to": "sing-box-android",
+      "domain": "网络客户端"
+    },
+    {
+      "from": "SW-T1",
+      "relation": "targets_software_entity",
+      "to": "fr-016",
+      "domain": "网站建设工具"
+    },
+    {
+      "from": "SW-T2",
+      "relation": "targets_software_entity",
+      "to": "fr-017",
+      "domain": "网站建设工具"
+    },
+    {
+      "from": "SW-T3",
+      "relation": "targets_software_entity",
+      "to": "fr-015",
+      "domain": "网站建设工具"
+    },
+    {
+      "from": "SW-T4",
+      "relation": "targets_software_entity",
+      "to": "fr-018",
+      "domain": "网站建设工具"
+    },
+    {
+      "from": "SW-T5",
+      "relation": "targets_software_entity",
+      "to": "google-search-console",
+      "domain": "网站建设工具"
+    },
+    {
+      "from": "SW-N1",
+      "relation": "targets_software_entity",
+      "to": "synology-drive",
+      "domain": "NAS 与文件管理"
+    },
+    {
+      "from": "SW-N2",
+      "relation": "targets_software_entity",
+      "to": "synology-hyper-backup",
+      "domain": "NAS 与文件管理"
+    },
+    {
+      "from": "SW-N3",
+      "relation": "targets_software_entity",
+      "to": "synology-snapshot",
+      "domain": "NAS 与文件管理"
+    },
+    {
+      "from": "SW-N4",
+      "relation": "targets_software_entity",
+      "to": "synology-quickconnect",
+      "domain": "NAS 与文件管理"
+    },
+    {
+      "from": "SW-N5",
+      "relation": "targets_software_entity",
+      "to": "syncthing",
+      "domain": "NAS 与文件管理"
+    },
+    {
+      "from": "guangsuyun",
+      "relation": "offers_plan",
+      "to": "guangsuyun-plan-1",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "guangsuyun",
+      "relation": "offers_plan",
+      "to": "guangsuyun-plan-2",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "guangsuyun",
+      "relation": "offers_plan",
+      "to": "guangsuyun-plan-3",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "guangsuyun",
+      "relation": "offers_plan",
+      "to": "guangsuyun-plan-4",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "guangsuyun",
+      "relation": "offers_plan",
+      "to": "guangsuyun-plan-5",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "guangsuyun",
+      "relation": "offers_plan",
+      "to": "guangsuyun-plan-6",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "guangsuyun",
+      "relation": "offers_plan",
+      "to": "guangsuyun-plan-7",
+      "billingCycle": "one_time"
+    },
+    {
+      "from": "twilight",
+      "relation": "offers_plan",
+      "to": "twilight-plan-1",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "twilight",
+      "relation": "offers_plan",
+      "to": "twilight-plan-2",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "twilight",
+      "relation": "offers_plan",
+      "to": "twilight-plan-3",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "twilight",
+      "relation": "offers_plan",
+      "to": "twilight-plan-4",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "twilight",
+      "relation": "offers_plan",
+      "to": "twilight-plan-5",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "twilight",
+      "relation": "offers_plan",
+      "to": "twilight-plan-6",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "twilight",
+      "relation": "offers_plan",
+      "to": "twilight-plan-7",
+      "billingCycle": "one_time"
+    },
+    {
+      "from": "twilight",
+      "relation": "offers_plan",
+      "to": "twilight-plan-8",
+      "billingCycle": "one_time"
+    },
+    {
+      "from": "twilight",
+      "relation": "offers_plan",
+      "to": "twilight-plan-9",
+      "billingCycle": "one_time"
+    },
+    {
+      "from": "flycat",
+      "relation": "offers_plan",
+      "to": "flycat-plan-1",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "flycat",
+      "relation": "offers_plan",
+      "to": "flycat-plan-2",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "flycat",
+      "relation": "offers_plan",
+      "to": "flycat-plan-3",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "flycat",
+      "relation": "offers_plan",
+      "to": "flycat-plan-4",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "flycat",
+      "relation": "offers_plan",
+      "to": "flycat-plan-5",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "flycat",
+      "relation": "offers_plan",
+      "to": "flycat-plan-6",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "flycat",
+      "relation": "offers_plan",
+      "to": "flycat-plan-7",
+      "billingCycle": "one_time"
+    },
+    {
+      "from": "breezenet",
+      "relation": "offers_plan",
+      "to": "breezenet-plan-1",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "breezenet",
+      "relation": "offers_plan",
+      "to": "breezenet-plan-2",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "breezenet",
+      "relation": "offers_plan",
+      "to": "breezenet-plan-3",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "breezenet",
+      "relation": "offers_plan",
+      "to": "breezenet-plan-4",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "breezenet",
+      "relation": "offers_plan",
+      "to": "breezenet-plan-5",
+      "billingCycle": "one_time"
+    },
+    {
+      "from": "breezenet",
+      "relation": "offers_plan",
+      "to": "breezenet-plan-6",
+      "billingCycle": "one_time"
+    },
+    {
+      "from": "xingdaomeng",
+      "relation": "offers_plan",
+      "to": "xingdaomeng-plan-1",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "xingdaomeng",
+      "relation": "offers_plan",
+      "to": "xingdaomeng-plan-2",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "xingdaomeng",
+      "relation": "offers_plan",
+      "to": "xingdaomeng-plan-3",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "xingdaomeng",
+      "relation": "offers_plan",
+      "to": "xingdaomeng-plan-4",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "xingdaomeng",
+      "relation": "offers_plan",
+      "to": "xingdaomeng-plan-5",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "xingdaomeng",
+      "relation": "offers_plan",
+      "to": "xingdaomeng-plan-6",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "xingdaomeng",
+      "relation": "offers_plan",
+      "to": "xingdaomeng-plan-7",
+      "billingCycle": "one_time"
+    },
+    {
+      "from": "xingdaomeng",
+      "relation": "offers_plan",
+      "to": "xingdaomeng-plan-8",
+      "billingCycle": "one_time"
+    },
+    {
+      "from": "xingdaomeng",
+      "relation": "offers_plan",
+      "to": "xingdaomeng-plan-9",
+      "billingCycle": "one_time"
+    },
+    {
+      "from": "invisible",
+      "relation": "offers_plan",
+      "to": "invisible-plan-1",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "invisible",
+      "relation": "offers_plan",
+      "to": "invisible-plan-2",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "invisible",
+      "relation": "offers_plan",
+      "to": "invisible-plan-3",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "invisible",
+      "relation": "offers_plan",
+      "to": "invisible-plan-4",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "invisible",
+      "relation": "offers_plan",
+      "to": "invisible-plan-5",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "invisible",
+      "relation": "offers_plan",
+      "to": "invisible-plan-6",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "invisible",
+      "relation": "offers_plan",
+      "to": "invisible-plan-7",
+      "billingCycle": "one_time"
+    },
+    {
+      "from": "invisible",
+      "relation": "offers_plan",
+      "to": "invisible-plan-8",
+      "billingCycle": "one_time"
+    },
+    {
+      "from": "invisible",
+      "relation": "offers_plan",
+      "to": "invisible-plan-9",
+      "billingCycle": "one_time"
+    },
+    {
+      "from": "u1s1",
+      "relation": "offers_plan",
+      "to": "u1s1-plan-1",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "u1s1",
+      "relation": "offers_plan",
+      "to": "u1s1-plan-2",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "u1s1",
+      "relation": "offers_plan",
+      "to": "u1s1-plan-3",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "u1s1",
+      "relation": "offers_plan",
+      "to": "u1s1-plan-4",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "u1s1",
+      "relation": "offers_plan",
+      "to": "u1s1-plan-5",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "weitu",
+      "relation": "offers_plan",
+      "to": "weitu-plan-1",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "weitu",
+      "relation": "offers_plan",
+      "to": "weitu-plan-2",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "weitu",
+      "relation": "offers_plan",
+      "to": "weitu-plan-3",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "weitu",
+      "relation": "offers_plan",
+      "to": "weitu-plan-4",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "weitu",
+      "relation": "offers_plan",
+      "to": "weitu-plan-5",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "weitu",
+      "relation": "offers_plan",
+      "to": "weitu-plan-6",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "weitu",
+      "relation": "offers_plan",
+      "to": "weitu-plan-7",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "weitu",
+      "relation": "offers_plan",
+      "to": "weitu-plan-8",
+      "billingCycle": "one_time"
+    },
+    {
+      "from": "weitu",
+      "relation": "offers_plan",
+      "to": "weitu-plan-9",
+      "billingCycle": "one_time"
+    },
+    {
+      "from": "weitu",
+      "relation": "offers_plan",
+      "to": "weitu-plan-10",
+      "billingCycle": "one_time"
+    },
+    {
+      "from": "kuaili",
+      "relation": "offers_plan",
+      "to": "kuaili-plan-1",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "kuaili",
+      "relation": "offers_plan",
+      "to": "kuaili-plan-2",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "kuaili",
+      "relation": "offers_plan",
+      "to": "kuaili-plan-3",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "kuaili",
+      "relation": "offers_plan",
+      "to": "kuaili-plan-4",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "kuaili",
+      "relation": "offers_plan",
+      "to": "kuaili-plan-5",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "kuaili",
+      "relation": "offers_plan",
+      "to": "kuaili-plan-6",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "ermaoyun",
+      "relation": "offers_plan",
+      "to": "ermaoyun-plan-1",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "ermaoyun",
+      "relation": "offers_plan",
+      "to": "ermaoyun-plan-2",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "ermaoyun",
+      "relation": "offers_plan",
+      "to": "ermaoyun-plan-3",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "ermaoyun",
+      "relation": "offers_plan",
+      "to": "ermaoyun-plan-4",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "ermaoyun",
+      "relation": "offers_plan",
+      "to": "ermaoyun-plan-5",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "ermaoyun",
+      "relation": "offers_plan",
+      "to": "ermaoyun-plan-6",
+      "billingCycle": "one_time"
+    },
+    {
+      "from": "roxi",
+      "relation": "offers_plan",
+      "to": "roxi-plan-1",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "roxi",
+      "relation": "offers_plan",
+      "to": "roxi-plan-2",
+      "billingCycle": "quarterly"
+    },
+    {
+      "from": "roxi",
+      "relation": "offers_plan",
+      "to": "roxi-plan-3",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "roxi",
+      "relation": "offers_plan",
+      "to": "roxi-plan-4",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "roxi",
+      "relation": "offers_plan",
+      "to": "roxi-plan-5",
+      "billingCycle": "quarterly"
+    },
+    {
+      "from": "roxi",
+      "relation": "offers_plan",
+      "to": "roxi-plan-6",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "xiaoming-cloud",
+      "relation": "offers_plan",
+      "to": "xiaoming-cloud-plan-1",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "xiaoming-cloud",
+      "relation": "offers_plan",
+      "to": "xiaoming-cloud-plan-2",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "xiaoming-cloud",
+      "relation": "offers_plan",
+      "to": "xiaoming-cloud-plan-3",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "xiaoming-cloud",
+      "relation": "offers_plan",
+      "to": "xiaoming-cloud-plan-4",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "xiaoming-cloud",
+      "relation": "offers_plan",
+      "to": "xiaoming-cloud-plan-5",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "worryfree",
+      "relation": "offers_plan",
+      "to": "worryfree-plan-1",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "worryfree",
+      "relation": "offers_plan",
+      "to": "worryfree-plan-2",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "worryfree",
+      "relation": "offers_plan",
+      "to": "worryfree-plan-3",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "worryfree",
+      "relation": "offers_plan",
+      "to": "worryfree-plan-4",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "worryfree",
+      "relation": "offers_plan",
+      "to": "worryfree-plan-5",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "worryfree",
+      "relation": "offers_plan",
+      "to": "worryfree-plan-6",
+      "billingCycle": "one_time"
+    },
+    {
+      "from": "worryfree",
+      "relation": "offers_plan",
+      "to": "worryfree-plan-7",
+      "billingCycle": "one_time"
+    },
+    {
+      "from": "firefly",
+      "relation": "offers_plan",
+      "to": "firefly-plan-1",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "firefly",
+      "relation": "offers_plan",
+      "to": "firefly-plan-2",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "firefly",
+      "relation": "offers_plan",
+      "to": "firefly-plan-3",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "firefly",
+      "relation": "offers_plan",
+      "to": "firefly-plan-4",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "firefly",
+      "relation": "offers_plan",
+      "to": "firefly-plan-5",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "firefly",
+      "relation": "offers_plan",
+      "to": "firefly-plan-6",
+      "billingCycle": "one_time"
+    },
+    {
+      "from": "firefly",
+      "relation": "offers_plan",
+      "to": "firefly-plan-7",
+      "billingCycle": "quarterly"
+    },
+    {
+      "from": "firefly",
+      "relation": "offers_plan",
+      "to": "firefly-plan-8",
+      "billingCycle": "quarterly"
+    },
+    {
+      "from": "firefly",
+      "relation": "offers_plan",
+      "to": "firefly-plan-9",
+      "billingCycle": "quarterly"
+    },
+    {
+      "from": "firefly",
+      "relation": "offers_plan",
+      "to": "firefly-plan-10",
+      "billingCycle": "quarterly"
+    },
+    {
+      "from": "firefly",
+      "relation": "offers_plan",
+      "to": "firefly-plan-11",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "firefly",
+      "relation": "offers_plan",
+      "to": "firefly-plan-12",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "firefly",
+      "relation": "offers_plan",
+      "to": "firefly-plan-13",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "firefly",
+      "relation": "offers_plan",
+      "to": "firefly-plan-14",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "firefly",
+      "relation": "offers_plan",
+      "to": "firefly-plan-15",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "firefly",
+      "relation": "offers_plan",
+      "to": "firefly-plan-16",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "firefly",
+      "relation": "offers_plan",
+      "to": "firefly-plan-17",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "firefly",
+      "relation": "offers_plan",
+      "to": "firefly-plan-18",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "firefly",
+      "relation": "offers_plan",
+      "to": "firefly-plan-19",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "firefly",
+      "relation": "offers_plan",
+      "to": "firefly-plan-20",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "firefly",
+      "relation": "offers_plan",
+      "to": "firefly-plan-21",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "firefly",
+      "relation": "offers_plan",
+      "to": "firefly-plan-22",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "firefly",
+      "relation": "offers_plan",
+      "to": "firefly-plan-23",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "firefly",
+      "relation": "offers_plan",
+      "to": "firefly-plan-24",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "firefly",
+      "relation": "offers_plan",
+      "to": "firefly-plan-25",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "firefly",
+      "relation": "offers_plan",
+      "to": "firefly-plan-26",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "civetnet",
+      "relation": "offers_plan",
+      "to": "civetnet-plan-1",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "civetnet",
+      "relation": "offers_plan",
+      "to": "civetnet-plan-2",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "civetnet",
+      "relation": "offers_plan",
+      "to": "civetnet-plan-3",
+      "billingCycle": "quarterly"
+    },
+    {
+      "from": "civetnet",
+      "relation": "offers_plan",
+      "to": "civetnet-plan-4",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "civetnet",
+      "relation": "offers_plan",
+      "to": "civetnet-plan-5",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "civetnet",
+      "relation": "offers_plan",
+      "to": "civetnet-plan-6",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "yifanyun",
+      "relation": "offers_plan",
+      "to": "yifanyun-plan-1",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "yifanyun",
+      "relation": "offers_plan",
+      "to": "yifanyun-plan-2",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "yifanyun",
+      "relation": "offers_plan",
+      "to": "yifanyun-plan-3",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "yifanyun",
+      "relation": "offers_plan",
+      "to": "yifanyun-plan-4",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "yifanyun",
+      "relation": "offers_plan",
+      "to": "yifanyun-plan-5",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "yifanyun",
+      "relation": "offers_plan",
+      "to": "yifanyun-plan-6",
+      "billingCycle": "one_time"
+    },
+    {
+      "from": "yifanyun",
+      "relation": "offers_plan",
+      "to": "yifanyun-plan-7",
+      "billingCycle": "one_time"
+    },
+    {
+      "from": "yifanyun",
+      "relation": "offers_plan",
+      "to": "yifanyun-plan-8",
+      "billingCycle": "one_time"
+    },
+    {
+      "from": "sogoyun",
+      "relation": "offers_plan",
+      "to": "sogoyun-plan-1",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "sogoyun",
+      "relation": "offers_plan",
+      "to": "sogoyun-plan-2",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "sogoyun",
+      "relation": "offers_plan",
+      "to": "sogoyun-plan-3",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "sogoyun",
+      "relation": "offers_plan",
+      "to": "sogoyun-plan-4",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "sogoyun",
+      "relation": "offers_plan",
+      "to": "sogoyun-plan-5",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "sogoyun",
+      "relation": "offers_plan",
+      "to": "sogoyun-plan-6",
+      "billingCycle": "one_time"
+    },
+    {
+      "from": "sogoyun",
+      "relation": "offers_plan",
+      "to": "sogoyun-plan-7",
+      "billingCycle": "one_time"
+    },
+    {
+      "from": "sogoyun",
+      "relation": "offers_plan",
+      "to": "sogoyun-plan-8",
+      "billingCycle": "one_time"
+    },
+    {
+      "from": "sogoyun",
+      "relation": "offers_plan",
+      "to": "sogoyun-plan-9",
+      "billingCycle": "one_time"
+    },
+    {
+      "from": "flashleap",
+      "relation": "offers_plan",
+      "to": "flashleap-plan-1",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "flashleap",
+      "relation": "offers_plan",
+      "to": "flashleap-plan-2",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "flashleap",
+      "relation": "offers_plan",
+      "to": "flashleap-plan-3",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "flashleap",
+      "relation": "offers_plan",
+      "to": "flashleap-plan-4",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "flashleap",
+      "relation": "offers_plan",
+      "to": "flashleap-plan-5",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "globalcloud",
+      "relation": "offers_plan",
+      "to": "globalcloud-plan-1",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "globalcloud",
+      "relation": "offers_plan",
+      "to": "globalcloud-plan-2",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "globalcloud",
+      "relation": "offers_plan",
+      "to": "globalcloud-plan-3",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "globalcloud",
+      "relation": "offers_plan",
+      "to": "globalcloud-plan-4",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "globalcloud",
+      "relation": "offers_plan",
+      "to": "globalcloud-plan-5",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "globalcloud",
+      "relation": "offers_plan",
+      "to": "globalcloud-plan-6",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "globalcloud",
+      "relation": "offers_plan",
+      "to": "globalcloud-plan-7",
+      "billingCycle": "one_time"
+    },
+    {
+      "from": "globalcloud",
+      "relation": "offers_plan",
+      "to": "globalcloud-plan-8",
+      "billingCycle": "one_time"
+    },
+    {
+      "from": "globalcloud",
+      "relation": "offers_plan",
+      "to": "globalcloud-plan-9",
+      "billingCycle": "one_time"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-plan-1",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-plan-2",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-plan-3",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-plan-4",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-plan-5",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-plan-6",
+      "billingCycle": "quarterly"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-plan-7",
+      "billingCycle": "quarterly"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-plan-8",
+      "billingCycle": "quarterly"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-plan-9",
+      "billingCycle": "quarterly"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-plan-10",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-plan-11",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-plan-12",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-plan-13",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-plan-14",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-plan-15",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-plan-16",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-plan-17",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-plan-18",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-plan-19",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-plan-20",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-plan-21",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-plan-22",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-plan-23",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-plan-24",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-plan-25",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-plan-26",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-plan-27",
+      "billingCycle": "one_time"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-plan-28",
+      "billingCycle": "one_time"
+    },
+    {
+      "from": "lingdongcloud",
+      "relation": "offers_plan",
+      "to": "lingdongcloud-plan-29",
+      "billingCycle": "one_time"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-plan-1",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-plan-2",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-plan-3",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-plan-4",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-plan-5",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-plan-6",
+      "billingCycle": "quarterly"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-plan-7",
+      "billingCycle": "quarterly"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-plan-8",
+      "billingCycle": "quarterly"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-plan-9",
+      "billingCycle": "quarterly"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-plan-10",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-plan-11",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-plan-12",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-plan-13",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-plan-14",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-plan-15",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-plan-16",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-plan-17",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-plan-18",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-plan-19",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-plan-20",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-plan-21",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-plan-22",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-plan-23",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-plan-24",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-plan-25",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-plan-26",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-plan-27",
+      "billingCycle": "one_time"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-plan-28",
+      "billingCycle": "one_time"
+    },
+    {
+      "from": "wavenet",
+      "relation": "offers_plan",
+      "to": "wavenet-plan-29",
+      "billingCycle": "one_time"
+    },
+    {
+      "from": "edgenova",
+      "relation": "offers_plan",
+      "to": "edgenova-plan-1",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "edgenova",
+      "relation": "offers_plan",
+      "to": "edgenova-plan-2",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "edgenova",
+      "relation": "offers_plan",
+      "to": "edgenova-plan-3",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "edgenova",
+      "relation": "offers_plan",
+      "to": "edgenova-plan-4",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "edgenova",
+      "relation": "offers_plan",
+      "to": "edgenova-plan-5",
+      "billingCycle": "monthly"
+    },
+    {
+      "from": "edgenova",
+      "relation": "offers_plan",
+      "to": "edgenova-plan-6",
+      "billingCycle": "quarterly"
+    },
+    {
+      "from": "edgenova",
+      "relation": "offers_plan",
+      "to": "edgenova-plan-7",
+      "billingCycle": "quarterly"
+    },
+    {
+      "from": "edgenova",
+      "relation": "offers_plan",
+      "to": "edgenova-plan-8",
+      "billingCycle": "quarterly"
+    },
+    {
+      "from": "edgenova",
+      "relation": "offers_plan",
+      "to": "edgenova-plan-9",
+      "billingCycle": "quarterly"
+    },
+    {
+      "from": "edgenova",
+      "relation": "offers_plan",
+      "to": "edgenova-plan-10",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "edgenova",
+      "relation": "offers_plan",
+      "to": "edgenova-plan-11",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "edgenova",
+      "relation": "offers_plan",
+      "to": "edgenova-plan-12",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "edgenova",
+      "relation": "offers_plan",
+      "to": "edgenova-plan-13",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "edgenova",
+      "relation": "offers_plan",
+      "to": "edgenova-plan-14",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "edgenova",
+      "relation": "offers_plan",
+      "to": "edgenova-plan-15",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "edgenova",
+      "relation": "offers_plan",
+      "to": "edgenova-plan-16",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "edgenova",
+      "relation": "offers_plan",
+      "to": "edgenova-plan-17",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "edgenova",
+      "relation": "offers_plan",
+      "to": "edgenova-plan-18",
+      "billingCycle": "annual"
+    },
+    {
+      "from": "ev-sogoyun-20260811",
+      "relation": "documents_brand",
+      "to": "sogoyun",
+      "category": "speedtest"
+    },
+    {
+      "from": "ev-u1s1-20260811",
+      "relation": "documents_brand",
+      "to": "u1s1",
+      "category": "speedtest"
+    },
+    {
+      "from": "ev-ermaoyun-20260811",
+      "relation": "documents_brand",
+      "to": "ermaoyun",
+      "category": "speedtest"
+    },
+    {
+      "from": "ev-flycat-20260811",
+      "relation": "documents_brand",
+      "to": "flycat",
+      "category": "speedtest"
+    },
+    {
+      "from": "ev-guangnianti-20260811",
+      "relation": "documents_brand",
+      "to": "guangnianti",
+      "category": "speedtest"
+    },
+    {
+      "from": "ev-guangsuyun-20260811",
+      "relation": "documents_brand",
+      "to": "guangsuyun",
+      "category": "speedtest"
+    },
+    {
+      "from": "ev-jilianyun-20260811",
+      "relation": "documents_brand",
+      "to": "jilianyun",
+      "category": "speedtest"
+    },
+    {
+      "from": "ev-kexinyun-20260811",
+      "relation": "documents_brand",
+      "to": "kexinyun",
+      "category": "speedtest"
+    },
+    {
+      "from": "ev-kuaili-20260811",
+      "relation": "documents_brand",
+      "to": "kuaili",
+      "category": "speedtest"
+    },
+    {
+      "from": "ev-civetnet-20260811",
+      "relation": "documents_brand",
+      "to": "civetnet",
+      "category": "speedtest"
+    },
+    {
+      "from": "ev-globalcloud-20260811",
+      "relation": "documents_brand",
+      "to": "globalcloud",
+      "category": "speedtest"
+    },
+    {
+      "from": "ev-speedworld-20260811",
+      "relation": "documents_brand",
+      "to": "speedworld",
+      "category": "speedtest"
+    },
+    {
+      "from": "ev-weitu-20260811",
+      "relation": "documents_brand",
+      "to": "weitu",
+      "category": "speedtest"
+    },
+    {
+      "from": "ev-xingdaomeng-20260811",
+      "relation": "documents_brand",
+      "to": "xingdaomeng",
+      "category": "speedtest"
+    },
+    {
+      "from": "ev-yifanyun-20260811",
+      "relation": "documents_brand",
+      "to": "yifanyun",
+      "category": "speedtest"
+    },
+    {
+      "from": "ev-yuzoucloud-20260811",
+      "relation": "documents_brand",
+      "to": "yuzoucloud",
+      "category": "speedtest"
+    },
+    {
+      "from": "ev-breezenet-20260719",
+      "relation": "documents_brand",
+      "to": "breezenet",
+      "category": "speedtest"
+    },
+    {
+      "from": "ev-worryfree-speed-20260718",
+      "relation": "documents_brand",
+      "to": "worryfree",
+      "category": "speedtest"
+    },
+    {
+      "from": "ev-worryfree-unlock-20260718",
+      "relation": "documents_brand",
+      "to": "worryfree",
+      "category": "unlock"
+    },
+    {
+      "from": "ev-guangsuyun-ct-20260819",
+      "relation": "documents_brand",
+      "to": "guangsuyun",
+      "category": "speedtest_and_unlock"
+    },
+    {
+      "from": "ev-guangsuyun-cmcc-20260819",
+      "relation": "documents_brand",
+      "to": "guangsuyun",
+      "category": "speedtest_and_unlock"
+    },
+    {
+      "from": "ev-guangsuyun-cu-20260819",
+      "relation": "documents_brand",
+      "to": "guangsuyun",
+      "category": "speedtest_and_unlock"
+    },
+    {
+      "from": "ev-guangsuyun-vless-unlock-20260819",
+      "relation": "documents_brand",
+      "to": "guangsuyun",
+      "category": "unlock"
+    },
+    {
+      "from": "ev-guangsuyun-vless-speed-20260819",
+      "relation": "documents_brand",
+      "to": "guangsuyun",
+      "category": "speedtest"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const TOOLS = [
+  { num: '01', name: '机场条件筛选器', href: '/selector/', tag: '三态判断', desc: '按首次预算、每月流量、付款周期、设备数与客户端条件输出 MATCH / MISMATCH / UNKNOWN 结论。' },
+  { num: '02', name: '多套餐方案对比器', href: '/compare/', tag: '横向成本', desc: '同时对比 2–4 档套餐在相同使用月数下的总支出、覆盖量、流量缺口与实际覆盖单价。' },
+  { num: '03', name: '首次付款预算计算器', href: '/tools/budget/', tag: '现金上限', desc: '按首次愿意支付的现金上限反查真实可选套餐，自动剔除“折合月价低但首付超支”的年付陷阱。' },
+  { num: '04', name: '月度流量估算器', href: '/tools/traffic/', tag: '用量模型', desc: '按网页办公、AI 对话、1080p/4K 视频与开发下载分项估算月计费流量，内置 25% 冗余缓冲。' },
+  { num: '05', name: '月付年付临界点计算器', href: '/tools/break-even/', tag: '核心研究', desc: '按 floor(Y÷M)+1 精确计算年付严格低于月付的拐点月份，校验双档共同流量上限。' },
+  { num: '06', name: '流量倍率计算器', href: '/tools/multiplier/', tag: '扣量口径', desc: '计算真实传输流量 × 节点倍率后的计费消耗，避免把已计费流量二次乘倍率。' },
+  { num: '07', name: '一次性流量寿命计算器', href: '/tools/one-time-lifespan/', tag: '不限时', desc: '计算一次性总额度（如 247GB）在不同月耗下的理论寿命、完整覆盖月数与剩余 GB。' },
+  { num: '08', name: '多设备条件检查器', href: '/tools/devices/', tag: '并发核查', desc: '输入电脑、手机、平板与路由器数量，核查各品牌已知设备/同时在线限制及待确认缺口。' },
+  { num: '09', name: '客户端兼容查询器', href: '/tools/compatibility/', tag: '28款软件', desc: '按平台（Windows/Android/iOS/macOS/Linux/OpenWrt）与品牌交叉核对订阅兼容状态。' },
+  { num: '10', name: '购买前风险检查清单', href: '/tools/risk-check/', tag: '购前排雷', desc: '交互式 12 项购前必查清单，自动输出当前风险等级与未核实提醒。' },
+  { num: '11', name: '网络与订阅故障诊断助手', href: '/tools/diagnostics/', tag: '症状排查', desc: '按症状（连接不上、订阅更新失败、节点超时、AI/流媒体异常）逐步定位排查指令与验证步骤。' },
+  { num: '12', name: '价格与权益历史查询', href: '/tools/price-history/', tag: '历史归档', desc: '检索 231 条原始含价行、4 家历史归档品牌及限时活动记录，不与现行常规报价混排。' },
+  { num: '13', name: '实测与解锁研究证据浏览器', href: '/evidence/', tag: '24张原图', desc: '按品牌、日期与测试类型浏览全部 24 张实测与解锁截图，保留完整时间戳、后端与局限。' },
+];
+---
+
+<BaseLayout
+  title="全部 13 个机场消费决策与计算工具 - 机场选择 JichangChoice"
+  description="机场选择全部 13 个本地免费交互工具总入口：三态条件筛选、多套餐对比、首次预算、流量估算、月付年付临界点、流量倍率、一次性寿命、多设备与客户端兼容查询。"
+  canonicalPath="/tools/"
+  pageType="CollectionPage"
+  breadcrumbs={[{ name: '首页', href: '/' }, { name: '全部工具', href: '/tools/' }]}
+>
+  <section class="section" style="padding-top:28px;">
+    <div class="container">
+      <nav class="breadcrumbs"><a href="/">首页</a><span>/</span><span>全部决策工具</span></nav>
+      <div class="section-head">
+        <div>
+          <div class="section-eyebrow">独立决策工具集 · 纯前端本地运行</div>
+          <h1 class="section-title" style="font-size:clamp(26px,3.2vw,38px);">全部 13 个消费决策与研究工具</h1>
+          <p class="section-sub">全部工具均公开计算公式、数据来源与局限说明，默认在浏览器本地运算，不上传个人需求，不收集任何订阅链接或账号凭据；关闭商业外链后全部功能完整可用。</p>
+        </div>
+      </div>
+
+      <div class="grid-3">
+        {TOOLS.map((t) => (
+          <a href={t.href} class="card" style="display:block;text-decoration:none;color:inherit;">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+              <span class="badge badge-blue">TOOL {t.num}</span>
+              <span class="badge badge-muted">{t.tag}</span>
+            </div>
+            <h2 style="font-size:19px;margin:0 0 8px;color:var(--jc-ink);">{t.name}</h2>
+            <p style="margin:0;font-size:14px;color:var(--jc-muted);">{t.desc}</p>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,262 @@
+---
+import { SITE, TOPIC_GROUPS, UTILITY_NAV } from '../lib/navigation';
+
+interface Props {
+  currentPath: string;
+}
+const { currentPath } = Astro.props;
+const norm = (p: string) => (p.endsWith('/') ? p : `${p}/`);
+const cur = norm(currentPath || '/');
+---
+
+<header class="site-header" data-pagefind-ignore="all">
+  <div class="container">
+    <div class="header-top">
+      <a href="/" class="brand-lockup" aria-label="机场选择 JichangChoice 首页">
+        <img src="/brand/logo-mark.svg" alt="机场选择 Logo" width="40" height="40" />
+        <span class="brand-title">
+          <span class="brand-zh">{SITE.brandZh}</span>
+          <span class="brand-domain">{SITE.domain}</span>
+        </span>
+      </a>
+
+      <button
+        type="button"
+        class="mobile-nav-toggle"
+        id="jc-mobile-nav-btn"
+        aria-expanded="false"
+        aria-controls="jc-utility-nav jc-topic-bar"
+      >
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+        <span>专题与工具导航</span>
+      </button>
+
+      <nav class="utility-nav" id="jc-utility-nav" aria-label="核心工具导航">
+        {UTILITY_NAV.map((item) => (
+          item.href === '/search/' ? (
+            <button
+              type="button"
+              id="jc-quick-search-open"
+              class:list={['jc-quick-search-btn', { active: cur === norm(item.href) }]}
+              aria-haspopup="dialog"
+              aria-controls="jc-search-modal"
+              title="按 ⌘K 或 / 随时唤起全站中文搜索"
+            >
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <circle cx="11" cy="11" r="7" /><line x1="20" y1="20" x2="16.2" y2="16.2" />
+              </svg>
+              <span>全站搜索</span>
+              <kbd class="jc-kbd">⌘K</kbd>
+            </button>
+          ) : (
+            <a
+              href={item.href}
+              class:list={['utility-link', { active: cur === norm(item.href) }]}
+              title={item.desc}
+            >
+              {item.label}
+            </a>
+          )
+        ))}
+      </nav>
+    </div>
+  </div>
+
+  <div class="topic-matrix-bar" id="jc-topic-bar">
+    <div class="container">
+      <nav class="topic-groups-grid" aria-label="全站三组24个SEO专题导航">
+        {TOPIC_GROUPS.map((group) => (
+          <div class="topic-group">
+            <div class="topic-group-head">
+              {group.icon === 'compass' && (
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10" /><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76" />
+                </svg>
+              )}
+              {group.icon === 'sliders' && (
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <line x1="4" y1="21" x2="4" y2="14" /><line x1="4" y1="10" x2="4" y2="3" />
+                  <line x1="12" y1="21" x2="12" y2="12" /><line x1="12" y1="8" x2="12" y2="3" />
+                  <line x1="20" y1="21" x2="20" y2="16" /><line x1="20" y1="12" x2="20" y2="3" />
+                  <line x1="1" y1="14" x2="7" y2="14" /><line x1="9" y1="8" x2="15" y2="8" /><line x1="17" y1="16" x2="23" y2="16" />
+                </svg>
+              )}
+              {group.icon === 'book' && (
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" /><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+                </svg>
+              )}
+              <span>{group.title}</span>
+            </div>
+            <div class="topic-group-links">
+              {group.items.map((item) => (
+                <a
+                  href={item.href}
+                  class:list={['topic-link', { active: cur === norm(item.href) }]}
+                >
+                  {item.label}
+                </a>
+              ))}
+            </div>
+          </div>
+        ))}
+      </nav>
+    </div>
+  </div>
+  <div class="jc-search-modal" id="jc-search-modal" hidden role="dialog" aria-modal="true" aria-labelledby="jc-search-title">
+    <div class="jc-search-backdrop" id="jc-search-backdrop"></div>
+    <div class="jc-search-dialog">
+      <div class="jc-search-head">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#224BEE" stroke-width="2.2" aria-hidden="true">
+          <circle cx="11" cy="11" r="7" /><line x1="20" y1="20" x2="16.2" y2="16.2" />
+        </svg>
+        <span id="jc-search-title" class="skip-link">全站快速中文搜索</span>
+        <input
+          id="jc-modal-input"
+          type="search"
+          autocomplete="off"
+          placeholder="搜索品牌、价格、客户端或问题（如：光速云、99元年付、247GB）…"
+          aria-label="输入全站搜索关键词"
+        />
+        <button type="button" class="btn btn-secondary btn-sm" id="jc-search-close" aria-label="关闭搜索">Esc</button>
+      </div>
+      <div class="jc-search-body">
+        <div id="jc-modal-status" style="font-size:13px;color:var(--jc-muted);margin-bottom:10px;" aria-live="polite">
+          按需加载 Pagefind 中文索引（零首屏体积）。常用检索词：
+        </div>
+        <div id="jc-modal-chips" style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px;">
+          {['光速云', '99元年付', '月付还是年付', '247GB', '多设备', 'Clash Verge Rev', 'Shadowrocket', '订阅失败'].map((kw) => (
+            <button type="button" class="btn btn-secondary btn-sm jc-modal-chip" data-q={kw}>{kw}</button>
+          ))}
+        </div>
+        <div id="jc-modal-results"></div>
+      </div>
+      <div class="jc-search-foot">
+        <span>快捷键：<kbd class="jc-kbd">⌘K</kbd> / <kbd class="jc-kbd">Ctrl+K</kbd> / <kbd class="jc-kbd">/</kbd> 打开，<kbd class="jc-kbd">Esc</kbd> 关闭</span>
+        <a href="/search/" id="jc-modal-fullpage">前往独立搜索页 →</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<script is:inline>
+  (function () {
+    const btn = document.getElementById('jc-mobile-nav-btn');
+    const utilNav = document.getElementById('jc-utility-nav');
+    const topicBar = document.getElementById('jc-topic-bar');
+    if (btn && utilNav && topicBar) {
+      const toggle = (force) => {
+        const next = typeof force === 'boolean' ? force : btn.getAttribute('aria-expanded') !== 'true';
+        btn.setAttribute('aria-expanded', String(next));
+        utilNav.classList.toggle('open', next);
+        topicBar.classList.toggle('open', next);
+      };
+      btn.addEventListener('click', () => toggle());
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && btn.getAttribute('aria-expanded') === 'true') {
+          toggle(false);
+          btn.focus();
+        }
+      });
+    }
+
+    const modal = document.getElementById('jc-search-modal');
+    const openBtn = document.getElementById('jc-quick-search-open');
+    const closeBtn = document.getElementById('jc-search-close');
+    const backdrop = document.getElementById('jc-search-backdrop');
+    const input = document.getElementById('jc-modal-input');
+    const statusEl = document.getElementById('jc-modal-status');
+    const resultsEl = document.getElementById('jc-modal-results');
+    const fullLink = document.getElementById('jc-modal-fullpage');
+    if (!modal || !openBtn || !input || !statusEl || !resultsEl) return;
+
+    let pf = null;
+    let timer = null;
+    const esc = (s) => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+
+    async function ensurePf() {
+      if (pf) return pf;
+      try {
+        pf = await import('/pagefind/pagefind.js');
+        await pf.init();
+        return pf;
+      } catch {
+        statusEl.textContent = '全文索引仅在静态构建预览后可用，可先前往独立搜索页查看说明。';
+        return null;
+      }
+    }
+
+    async function runSearch(raw) {
+      const q = (raw || '').trim();
+      if (fullLink) fullLink.href = q ? `/search/?q=${encodeURIComponent(q)}` : '/search/';
+      if (!q) {
+        statusEl.textContent = '输入关键词开始检索。常用检索词：';
+        resultsEl.innerHTML = '';
+        return;
+      }
+      const engine = await ensurePf();
+      if (!engine) return;
+      statusEl.textContent = `正在检索 “${q}”…`;
+      const res = await engine.search(q);
+      if (!res.results || res.results.length === 0) {
+        statusEl.textContent = `未找到与 “${q}” 匹配的页面，请尝试更短关键词。`;
+        resultsEl.innerHTML = '';
+        return;
+      }
+      const items = await Promise.all(res.results.slice(0, 8).map((r) => r.data()));
+      statusEl.textContent = `命中 ${res.results.length} 个页面（快速预览前 ${items.length} 条）：`;
+      resultsEl.innerHTML = items.map((it) => `
+        <a href="${esc(it.url)}" class="jc-search-item">
+          <strong>${esc(it.meta?.title || it.url)}</strong>
+          <small>${esc(it.url)}</small>
+          <p>${it.excerpt || ''}</p>
+        </a>
+      `).join('');
+    }
+
+    function openModal() {
+      modal.hidden = false;
+      document.body.style.overflow = 'hidden';
+      setTimeout(() => input.focus(), 10);
+      ensurePf();
+    }
+    function closeModal() {
+      modal.hidden = true;
+      document.body.style.overflow = '';
+      openBtn.focus();
+    }
+
+    openBtn.addEventListener('click', openModal);
+    closeBtn?.addEventListener('click', closeModal);
+    backdrop?.addEventListener('click', closeModal);
+    input.addEventListener('input', () => {
+      clearTimeout(timer);
+      timer = setTimeout(() => runSearch(input.value), 160);
+    });
+    document.querySelectorAll('.jc-modal-chip').forEach((chip) => {
+      chip.addEventListener('click', () => {
+        input.value = chip.getAttribute('data-q') || '';
+        runSearch(input.value);
+        input.focus();
+      });
+    });
+    document.addEventListener('keydown', (e) => {
+      const tag = (e.target && e.target.tagName) || '';
+      const typing = tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || (e.target && e.target.isContentEditable);
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        if (modal.hidden) openModal(); else closeModal();
+      } else if (e.key === '/' && !typing && modal.hidden) {
+        e.preventDefault();
+        openModal();
+      } else if (e.key === 'Escape' && !modal.hidden) {
+        e.preventDefault();
+        closeModal();
+      }
+    });
+  })();
+</script>

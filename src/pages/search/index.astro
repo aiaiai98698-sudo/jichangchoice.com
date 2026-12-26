@@ -1,0 +1,121 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="全站中文全文搜索（Pagefind） - 机场选择 JichangChoice"
+  description="使用 Pagefind 本地中文全文检索搜索机场选择全站的品牌档案、套餐价格、付款临界点研究、28 款客户端、AI 工具、免费资源与软件实操教程。"
+  canonicalPath="/search/"
+  noindex={true}
+  pageType="WebPage"
+  breadcrumbs={[{ name: '首页', href: '/' }, { name: '全站搜索', href: '/search/' }]}
+>
+  <section class="section" style="padding-top:28px;">
+    <div class="container">
+      <nav class="breadcrumbs"><a href="/">首页</a><span>/</span><span>全站全文搜索</span></nav>
+      <div class="section-head">
+        <div>
+          <div class="section-eyebrow">Pagefind 静态中文全文搜索 · 离线可用</div>
+          <h1 class="section-title" style="font-size:clamp(26px,3.2vw,38px);">全站搜索</h1>
+          <p class="section-sub">支持检索品牌名、价格与流量词、客户端别名、网络术语与自然语言问题。本页不进入搜索引擎索引。</p>
+        </div>
+      </div>
+
+      <div class="card" style="margin-bottom:20px;">
+        <form id="pf-form" style="display:flex;gap:10px;flex-wrap:wrap;">
+          <label for="pf-input" class="skip-link">搜索关键词</label>
+          <input
+            id="pf-input"
+            type="search"
+            placeholder="输入关键词，例如：光速云、99元年付、月付还是年付、Clash Verge Rev、247GB、订阅失败…"
+            style="flex:1;min-width:240px;min-height:46px;padding:10px 14px;border:1px solid #C6D4E5;border-radius:10px;font-size:16px;"
+          />
+          <button type="submit" class="btn btn-primary" id="pf-submit">搜索</button>
+          <button type="button" class="btn btn-secondary" id="pf-clear">清空</button>
+        </form>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;">
+          {['机场怎么选', '光速云', '99元年付', '月付还是年付', '247GB', '多设备', 'Clash Verge Rev', 'Shadowrocket', '订阅失败'].map((kw) => (
+            <button type="button" class="btn btn-secondary btn-sm pf-chip" data-q={kw}>{kw}</button>
+          ))}
+        </div>
+      </div>
+
+      <div id="pf-status" style="margin-bottom:14px;font-size:14px;color:var(--jc-muted);" aria-live="polite">
+        请输入关键词或点击上方推荐搜索词开始检索。
+      </div>
+      <div id="pf-results" style="display:flex;flex-direction:column;gap:14px;"></div>
+    </div>
+  </section>
+</BaseLayout>
+
+<script is:inline>
+  (function () {
+    let pf = null;
+    const input = document.getElementById('pf-input');
+    const status = document.getElementById('pf-status');
+    const resultsEl = document.getElementById('pf-results');
+    const form = document.getElementById('pf-form');
+    const clearBtn = document.getElementById('pf-clear');
+
+    const esc = (s) => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+
+    async function ensurePagefind() {
+      if (pf) return pf;
+      try {
+        pf = await import('/pagefind/pagefind.js');
+        await pf.init();
+        return pf;
+      } catch (err) {
+        status.textContent = '全文索引尚未加载（请先执行 npm run build:production 或 npm run search:index 后在静态预览服务访问）。';
+        return null;
+      }
+    }
+
+    async function doSearch(raw) {
+      const q = (raw || '').trim();
+      if (!q) {
+        status.textContent = '请输入有效关键词进行搜索（当前为空查询）。';
+        resultsEl.innerHTML = '';
+        return;
+      }
+      const engine = await ensurePagefind();
+      if (!engine) return;
+      status.textContent = `正在检索 “${q}”…`;
+      const res = await engine.search(q);
+      if (!res.results || res.results.length === 0) {
+        status.textContent = `未找到与 “${q}” 匹配的公开页面，请尝试更短或更通用的中文关键词。`;
+        resultsEl.innerHTML = '';
+        return;
+      }
+      const items = await Promise.all(res.results.slice(0, 20).map((r) => r.data()));
+      status.textContent = `共命中 ${res.results.length} 个页面（展示前 ${items.length} 条）：`;
+      resultsEl.innerHTML = items
+        .map((it) => {
+          const title = esc(it.meta?.title || it.url);
+          const subLinks = (it.sub_results || [])
+            .slice(0, 3)
+            .map((sr) => `<a href="${esc(sr.url)}" style="font-size:13px;margin-right:12px;">§ ${esc(sr.title)}</a>`)
+            .join('');
+          return `<article class="card">
+            <a href="${esc(it.url)}" style="font-size:18px;font-weight:700;display:block;margin-bottom:6px;">${title}</a>
+            <div style="font-size:12.5px;color:var(--jc-ok);margin-bottom:8px;">${esc(it.url)}</div>
+            <p style="margin:0 0 8px;font-size:14px;color:var(--jc-muted);">${it.excerpt || ''}</p>
+            ${subLinks ? `<div style="padding-top:6px;border-top:1px solid var(--jc-border);">${subLinks}</div>` : ''}
+          </article>`;
+        })
+        .join('');
+    }
+
+    form?.addEventListener('submit', (e) => { e.preventDefault(); doSearch(input.value); });
+    clearBtn?.addEventListener('click', () => { input.value = ''; doSearch(''); input.focus(); });
+    document.querySelectorAll('.pf-chip').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        input.value = btn.getAttribute('data-q') || '';
+        doSearch(input.value);
+      });
+    });
+
+    const urlQ = new URLSearchParams(window.location.search).get('q');
+    if (urlQ) { input.value = urlQ; doSearch(urlQ); }
+  })();
+</script>

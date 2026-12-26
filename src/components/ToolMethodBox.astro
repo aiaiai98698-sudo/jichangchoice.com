@@ -1,0 +1,49 @@
+---
+interface Props {
+  formula: string;
+  inputs: string;
+  limits: string;
+  faqs?: Array<{ q: string; a: string }>;
+  relatedLinks: Array<{ label: string; href: string }>;
+}
+
+const { formula, inputs, limits, faqs = [], relatedLinks } = Astro.props;
+---
+
+<section class="card" style="margin-top:32px;background:#FAFBFD;" aria-label="工具计算口径、限制与延伸入口">
+  <div class="grid-3">
+    <div>
+      <h2 style="font-size:16px;margin:0 0 8px;color:var(--jc-blue-dark);">计算口径与公式</h2>
+      <p style="font-size:13.5px;margin:0;color:var(--jc-ink);line-height:1.7;">{formula}</p>
+    </div>
+    <div>
+      <h2 style="font-size:16px;margin:0 0 8px;color:var(--jc-blue-dark);">输入参数与单位说明</h2>
+      <p style="font-size:13.5px;margin:0;color:var(--jc-muted);line-height:1.7;">{inputs}</p>
+    </div>
+    <div>
+      <h2 style="font-size:16px;margin:0 0 8px;color:var(--jc-warn);">适用边界与隐私声明</h2>
+      <p style="font-size:13.5px;margin:0;color:var(--jc-muted);line-height:1.7;">{limits}</p>
+    </div>
+  </div>
+
+  {faqs.length > 0 && (
+    <div style="margin-top:20px;padding-top:18px;border-top:1px solid var(--jc-border);">
+      <h2 style="font-size:16px;margin:0 0 12px;">常见口径说明</h2>
+      <div class="grid-2">
+        {faqs.map((f) => (
+          <div>
+            <h3 style="font-size:14.5px;margin:0 0 4px;color:var(--jc-ink);">{f.q}</h3>
+            <p style="font-size:13.5px;margin:0;color:var(--jc-muted);line-height:1.65;">{f.a}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  )}
+
+  <div style="margin-top:18px;padding-top:14px;border-top:1px solid var(--jc-border);display:flex;gap:10px;flex-wrap:wrap;align-items:center;font-size:13.5px;">
+    <strong style="color:var(--jc-ink);">相关研究与工具：</strong>
+    {relatedLinks.map((lk) => (
+      <a href={lk.href} class="btn btn-secondary btn-sm">{lk.label}</a>
+    ))}
+  </div>
+</section>
